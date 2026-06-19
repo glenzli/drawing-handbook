@@ -367,7 +367,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F57%2FMalevich.black-square.jpg"
+            src="/images/downloads/Malevich.black-square.jpg"
             alt="黑色正方形"
           />
           <div className="artwork-caption">
@@ -441,7 +441,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2Fd%2Fdd%2FThe_Persistence_of_Memory.jpg"
+            src="/images/downloads/The_Persistence_of_Memory.jpg"
             alt="记忆的永恒"
           />
           <div className="artwork-caption">
@@ -491,7 +491,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F1%2F1e%2FFrida_Kahlo_%2528self_portrait%2529.jpg"
+            src="/images/downloads/Frida_Kahlo__self_portrait_.jpg"
             alt="弗里达·卡罗自画像"
           />
           <div className="artwork-caption">

@@ -677,7 +677,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fea%2FVan_Gogh_-_Starry_Night_-_Google_Art_Project.jpg%2F1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+            src="/images/downloads/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
             alt="星夜"
           />
           <div className="artwork-caption">

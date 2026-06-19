@@ -543,7 +543,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F0b%2FSandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg%2F1280px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+            src="/images/downloads/1280px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
             alt="波提切利《维纳斯的诞生》"
           />
           <div className="artwork-caption">
@@ -627,7 +627,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F48%2FThe_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg%2F1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
+              src="/images/downloads/1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
               alt="列奥纳多·达·芬奇《最后的晚餐》"
             />
             <div className="artwork-caption">
@@ -661,7 +661,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fac%2FCreaci%25C3%25B3n_de_Ad%25C3%25A1m.jpg%2F1280px-Creaci%25C3%25B3n_de_Ad%25C3%25A1m.jpg"
+            src="/images/downloads/1280px-Creaci_n_de_Ad_m.jpg"
             alt="米开朗基罗《创造亚当》"
           />
           <div className="artwork-caption">
@@ -700,7 +700,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F49%2F%2522The_School_of_Athens%2522_by_Raffaello_Sanzio_da_Urbino.jpg%2F1280px-%2522The_School_of_Athens%2522_by_Raffaello_Sanzio_da_Urbino.jpg"
+            src="/images/downloads/1280px-_The_School_of_Athens__by_Raffaello_Sanzio_da_Urbino.jpg"
             alt="拉斐尔《雅典学院》"
           />
           <div className="artwork-caption">
@@ -897,7 +897,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fae%2FEl_jard%25C3%25ADn_de_las_Delicias%252C_de_El_Bosco.jpg%2F1280px-El_jard%25C3%25ADn_de_las_Delicias%252C_de_El_Bosco.jpg"
+            src="/images/downloads/1280px-El_jard_n_de_las_Delicias__de_El_Bosco.jpg"
             alt="博斯《人间乐园》三联画"
           />
           <div className="artwork-caption">
@@ -925,7 +925,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd8%2FPieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%2528Winter%2529_-_Google_Art_Project.jpg%2F1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%2528Winter%2529_-_Google_Art_Project.jpg"
+            src="/images/downloads/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow__Winter__-_Google_Art_Project.jpg"
             alt="勃鲁盖尔《雪中猎人》"
           />
           <div className="artwork-caption">

@@ -178,7 +178,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F48%2FThe_Calling_of_Saint_Matthew-Caravaggo_%25281599-1600%2529.jpg%2F1280px-The_Calling_of_Saint_Matthew-Caravaggo_%25281599-1600%2529.jpg"
+            src="/images/downloads/1280px-The_Calling_of_Saint_Matthew-Caravaggo__1599-1600_.jpg"
             alt="卡拉瓦乔《圣马太蒙召》"
           />
           <div className="artwork-caption">
@@ -220,7 +220,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5a%2FThe_Night_Watch_-_HD.jpg%2F1280px-The_Night_Watch_-_HD.jpg"
+            src="/images/downloads/1280px-The_Night_Watch_-_HD.jpg"
             alt="伦勃朗《夜巡》"
           />
           <div className="artwork-caption">
@@ -478,7 +478,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F35%2FJacques-Louis_David%252C_Le_Serment_des_Horaces.jpg%2F1280px-Jacques-Louis_David%252C_Le_Serment_des_Horaces.jpg"
+            src="/images/downloads/1280px-Jacques-Louis_David__Le_Serment_des_Horaces.jpg"
             alt="大卫《荷拉斯兄弟之誓》"
           />
           <div className="artwork-caption">
@@ -528,7 +528,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4a%2FJean_Auguste_Dominique_Ingres%252C_La_Grande_Odalisque%252C_1814.jpg%2F1280px-Jean_Auguste_Dominique_Ingres%252C_La_Grande_Odalisque%252C_1814.jpg"
+            src="/images/downloads/1280px-Jean_Auguste_Dominique_Ingres__La_Grande_Odalisque__1814.jpg"
             alt="安格尔《大宫女》"
           />
           <div className="artwork-caption">
@@ -583,7 +583,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5d%2FEug%25C3%25A8ne_Delacroix_-_Le_28_Juillet._La_Libert%25C3%25A9_guidant_le_peuple.jpg%2F1280px-Eug%25C3%25A8ne_Delacroix_-_Le_28_Juillet._La_Libert%25C3%25A9_guidant_le_peuple.jpg"
+            src="/images/downloads/1280px-Eug_ne_Delacroix_-_Le_28_Juillet._La_Libert__guidant_le_peuple.jpg"
             alt="德拉克洛瓦《自由引导人民》"
           />
           <div className="artwork-caption">
@@ -654,7 +654,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F15%2FJEAN_LOUIS_TH%25C3%2589ODORE_G%25C3%2589RICAULT_-_La_Balsa_de_la_Medusa_%2528Museo_del_Louvre%252C_1818-19%2529.jpg%2F1280px-JEAN_LOUIS_TH%25C3%2589ODORE_G%25C3%2589RICAULT_-_La_Balsa_de_la_Medusa_%2528Museo_del_Louvre%252C_1818-19%2529.jpg"
+            src="/images/downloads/1280px-JEAN_LOUIS_TH_ODORE_G_RICAULT_-_La_Balsa_de_la_Medusa__Museo_del_Louvre__1818-19_.jpg"
             alt="席里柯《美杜莎之筏》"
           />
           <div className="artwork-caption">
@@ -851,7 +851,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1f%2FJean-Fran%25C3%25A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg%2F1280px-Jean-Fran%25C3%25A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg"
+            src="/images/downloads/1280px-Jean-Fran_ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg"
             alt="米勒《拾穗者》"
           />
           <div className="artwork-caption">

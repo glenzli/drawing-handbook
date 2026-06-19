@@ -114,7 +114,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1e%2FLascaux_painting.jpg"
+            src="/images/downloads/Lascaux_painting.jpg"
             alt="法国拉斯科洞穴壁画"
           />
           <div className="artwork-caption">
@@ -695,7 +695,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F74%2FCup_or_faces_paradox.svg"
+            src="/images/downloads/Cup_or_faces_paradox.svg"
             alt="鲁宾之壶——经典的图底关系错觉图"
           />
           <div className="artwork-caption">
@@ -899,7 +899,7 @@ export const LineAndShapeLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbc%2FThe_Rhinoceros_%2528NGA_1964.8.697%2529_enhanced.png"
+              src="/images/downloads/The_Rhinoceros__NGA_1964.8.697__enhanced.png"
               alt="丢勒《犀牛》"
             />
             <div className="artwork-caption">

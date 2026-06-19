@@ -494,7 +494,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7d%2FA_Sunday_on_La_Grande_Jatte%252C_Georges_Seurat%252C_1884.jpg%2F1280px-A_Sunday_on_La_Grande_Jatte%252C_Georges_Seurat%252C_1884.jpg"
+            src="/images/downloads/1280px-A_Sunday_on_La_Grande_Jatte__Georges_Seurat__1884.jpg"
             alt="修拉《大碗岛的星期日下午》"
           />
           <div className="artwork-caption">

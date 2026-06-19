@@ -794,7 +794,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F48%2FThe_Calling_of_Saint_Matthew-Caravaggo_%25281599-1600%2529.jpg%2F1280px-The_Calling_of_Saint_Matthew-Caravaggo_%25281599-1600%2529.jpg"
+            src="/images/downloads/1280px-The_Calling_of_Saint_Matthew-Caravaggo__1599-1600_.jpg"
             alt="卡拉瓦乔《圣马太蒙召》"
           />
           <div className="artwork-caption">

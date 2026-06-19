@@ -11,16 +11,18 @@ if (!fs.existsSync(downloadsDir)) {
 
 const files = fs.readdirSync(componentsDir).filter(f => f.endsWith('.tsx'));
 
-// Extract all wikimedia urls
-const urlMap = {}; // mapping from URL to local filename
+// Extract all wsrv.nl proxy URLs (since we already replaced them in the previous step)
+const urlMap = {}; 
 files.forEach(file => {
   const content = fs.readFileSync(path.join(componentsDir, file), 'utf-8');
-  const matches = content.match(/https:\/\/upload\.wikimedia\.org\/[^\s"']+/g);
+  // Match the full wsrv.nl URL in src="..."
+  const matches = content.match(/https:\/\/wsrv\.nl\/\?url=[^\s"']+/g);
   if (matches) {
     matches.forEach(u => {
       if (!urlMap[u]) {
-        // Create a safe local filename based on the URL's last segment
-        let name = u.split('/').pop();
+        // Create a safe local filename based on the decoded original URL
+        let original = decodeURIComponent(u.replace('https://wsrv.nl/?url=', ''));
+        let name = original.split('/').pop();
         name = decodeURIComponent(name).replace(/[^a-zA-Z0-9.\-_]/g, '_');
         urlMap[u] = name;
       }
@@ -29,18 +31,19 @@ files.forEach(file => {
 });
 
 const urlList = Object.keys(urlMap);
-console.log(`Found ${urlList.length} unique wikimedia URLs to download.`);
+console.log(`Found ${urlList.length} wsrv.nl URLs to download.`);
 
-const agent = new https.Agent({ family: 4 }); // Force IPv4 to bypass potential IPv6 routing issues to Wikimedia
+const agent = new https.Agent({ family: 4 }); 
 
 async function downloadImage(url, filename) {
   const dest = path.join(downloadsDir, filename);
   if (fs.existsSync(dest)) {
-    return true; // Already downloaded
+    return true; 
   }
   
   return new Promise((resolve) => {
     https.get(url, { agent, timeout: 15000 }, (res) => {
+      // wsrv.nl returns 200 on success, 404/403 on failure
       if (res.statusCode === 200) {
         const file = fs.createWriteStream(dest);
         res.pipe(file);
@@ -62,13 +65,13 @@ async function downloadImage(url, filename) {
 }
 
 async function run() {
-  const concurrency = 20;
+  const concurrency = 15;
   let successCount = 0;
   let failCount = 0;
 
   for (let i = 0; i < urlList.length; i += concurrency) {
     const batch = urlList.slice(i, i + concurrency);
-    console.log(`Downloading batch ${i/concurrency + 1} (${batch.length} images)...`);
+    console.log(`Downloading batch ${Math.floor(i/concurrency) + 1} (${batch.length} images)...`);
     
     const results = await Promise.all(batch.map(async (u) => {
       const success = await downloadImage(u, urlMap[u]);
@@ -80,7 +83,6 @@ async function run() {
         successCount++;
       } else {
         failCount++;
-        // Remove failed URLs from urlMap so we don't replace them in the source code
         delete urlMap[r.url];
       }
     });
@@ -97,7 +99,6 @@ async function run() {
 
     Object.keys(urlMap).forEach(u => {
       if (content.includes(u)) {
-        // Replace with local path
         content = content.replace(new RegExp(u.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g'), `/images/downloads/${urlMap[u]}`);
         changed = true;
         replacedCount++;

@@ -583,7 +583,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FMichelangelo_-_Creation_of_Adam_%2528cropped%2529.jpg%2F1280px-Michelangelo_-_Creation_of_Adam_%2528cropped%2529.jpg"
+            src="/images/downloads/1280px-Michelangelo_-_Creation_of_Adam__cropped_.jpg"
             alt="米开朗基罗《创造亚当》"
           />
           <div className="artwork-caption">

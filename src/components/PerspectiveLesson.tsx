@@ -342,7 +342,7 @@ export const PerspectiveLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F48%2FThe_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg%2F1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
+            src="/images/downloads/1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
             alt="达·芬奇《最后的晚餐》"
           />
           <div className="artwork-caption">
@@ -372,7 +372,7 @@ export const PerspectiveLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F49%2F%2522The_School_of_Athens%2522_by_Raffaello_Sanzio_da_Urbino.jpg%2F1280px-%2522The_School_of_Athens%2522_by_Raffaello_Sanzio_da_Urbino.jpg"
+            src="/images/downloads/1280px-_The_School_of_Athens__by_Raffaello_Sanzio_da_Urbino.jpg"
             alt="拉斐尔《雅典学派》"
           />
           <div className="artwork-caption">
@@ -954,7 +954,7 @@ export const PerspectiveLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2Fa%2Fa3%2FEscher%2527s_Relativity.jpg"
+            src="/images/downloads/Escher_s_Relativity.jpg"
             alt="埃舍尔《相对性》"
           />
           <div className="artwork-caption">

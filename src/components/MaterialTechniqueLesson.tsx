@@ -649,7 +649,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Faa%2FClaude_Monet_-_Water_Lilies_-_1906%252C_Ryerson.jpg"
+            src="/images/downloads/Claude_Monet_-_Water_Lilies_-_1906__Ryerson.jpg"
             alt="睡莲"
           />
           <div className="artwork-caption">
