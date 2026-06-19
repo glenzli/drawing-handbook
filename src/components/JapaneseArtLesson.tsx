@@ -259,7 +259,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3e%2FPine_Trees.jpg"
+            src="https://uploads8.wikiart.org/images/vincent-van-gogh/a-group-of-pine-trees-1889(1).jpg!Large.jpg"
             alt="长谷川等伯·松林图屏风"
           />
           <div className="artwork-caption">
@@ -577,7 +577,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff9%2FToshusai_Sharaku-_Otani_Oniji%252C_1794.jpg"
+            src="https://uploads8.wikiart.org/00134/images/toshusai-sharaku/met-dp130230.jpg!Large.jpg"
             alt="东洲斋写乐·三代目大谷�的鬼次の江戸兵衛"
           />
           <div className="artwork-caption">
@@ -715,7 +715,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Feb%2FVan_Gogh_-_Blossoming_Plum_Tree_%2528after_Hiroshige%2529_-_Google_Art_Project.jpg"
+            src="https://uploads0.wikiart.org/images/vincent-van-gogh/almond-tree-in-blossom-1888(1).jpg!Large.jpg"
             alt="梵高临摹广重·龟户梅屋铺"
           />
           <div className="artwork-caption">

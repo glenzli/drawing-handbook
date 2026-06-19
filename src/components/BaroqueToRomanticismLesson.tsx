@@ -80,7 +80,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb4%2FParmigianino_-_Madonna_with_the_Long_Neck_-_Google_Art_Project.jpg%2F800px-Parmigianino_-_Madonna_with_the_Long_Neck_-_Google_Art_Project.jpg"
+            src="https://www.artic.edu/iiif/2/22ab751d-e578-8ac1-1563-70fd4f06d5b6/full/843,/0/default.jpg"
             alt="帕尔米贾尼诺《长颈圣母》"
           />
           <div className="artwork-caption">
@@ -112,7 +112,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdd%2FEl_Greco_-_The_Opening_of_the_Fifth_Seal_-_WGA10609.jpg%2F800px-El_Greco_-_The_Opening_of_the_Fifth_Seal_-_WGA10609.jpg"
+            src="https://www.artic.edu/iiif/2/47fd1564-93f5-f30b-7786-013421133b4a/full/843,/0/default.jpg"
             alt="埃尔·格列柯《揭开第五封印》"
           />
           <div className="artwork-caption">
@@ -194,7 +194,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb2%2FJudith_Beheading_Holofernes-Caravaggio_%2528c.1598-9%2529.jpg%2F800px-Judith_Beheading_Holofernes-Caravaggio_%2528c.1598-9%2529.jpg"
+            src="https://www.artic.edu/iiif/2/5a7c5a7a-39f2-a172-9d98-2544c49d39f6/full/843,/0/default.jpg"
             alt="卡拉瓦乔《朱迪斯斩杀荷罗孚尼》"
           />
           <div className="artwork-caption">
@@ -255,7 +255,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd7%2FMeisje_met_de_parel.jpg%2F800px-Meisje_met_de_parel.jpg"
+              src="https://www.artic.edu/iiif/2/9ea39501-a7c9-efb7-9fe8-ef58e2f18967/full/843,/0/default.jpg"
               alt="维米尔《戴珍珠耳环的少女》"
             />
             <div className="artwork-caption">
@@ -270,7 +270,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FJohannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg%2F800px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg"
+              src="https://www.artic.edu/iiif/2/e3d067a8-9d40-7bfc-5dd1-476a60700ce1/full/843,/0/default.jpg"
               alt="维米尔《倒牛奶的女仆》"
             />
             <div className="artwork-caption">
@@ -312,7 +312,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F31%2FLas_Meninas%252C_by_Diego_Vel%25C3%25A1zquez%252C_from_Prado_in_Google_Earth.jpg%2F800px-Las_Meninas%252C_by_Diego_Vel%25C3%25A1zquez%252C_from_Prado_in_Google_Earth.jpg"
+            src="https://www.artic.edu/iiif/2/e3e0fcc4-6be2-775c-cd81-ea114bf8a515/full/843,/0/default.jpg"
             alt="委拉斯开兹《宫娥》"
           />
           <div className="artwork-caption">
@@ -338,7 +338,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6b%2FEcstasy_of_Saint_Teresa_September_2015-2a.jpg%2F800px-Ecstasy_of_Saint_Teresa_September_2015-2a.jpg"
+            src="https://www.artic.edu/iiif/2/107dd824-9ae2-b091-9787-5901d5e300da/full/843,/0/default.jpg"
             alt="贝尼尼《圣特蕾莎的狂喜》"
           />
           <div className="artwork-caption">
@@ -410,7 +410,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F8a%2FFragonard%252C_The_Swing_%2528detail%2529_-_Getty.jpg%2F800px-Fragonard%252C_The_Swing_%2528detail%2529_-_Getty.jpg"
+            src="https://www.artic.edu/iiif/2/543af571-f693-929d-86ee-6300482b9e13/full/843,/0/default.jpg"
             alt="弗拉戈纳尔《秋千》"
           />
           <div className="artwork-caption">
@@ -495,7 +495,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faa%2FDeath_of_Marat_by_David.jpg%2F800px-Death_of_Marat_by_David.jpg"
+            src="https://www.artic.edu/iiif/2/a3d2abff-32d3-da39-73d2-87e5b60b986c/full/843,/0/default.jpg"
             alt="大卫《马拉之死》"
           />
           <div className="artwork-caption">
@@ -609,7 +609,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FCaspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg%2F800px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+            src="https://www.artic.edu/iiif/2/fa81bfb9-5a07-5e3c-33b4-4efde68981c8/full/843,/0/default.jpg"
             alt="弗里德里希《雾海上的漫游者》"
           />
           <div className="artwork-caption">
@@ -698,7 +698,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F82%2FFrancisco_de_Goya%252C_Saturno_devorando_a_su_hijo_%25281819-1823%2529.jpg%2F800px-Francisco_de_Goya%252C_Saturno_devorando_a_su_hijo_%25281819-1823%2529.jpg"
+            src="https://www.artic.edu/iiif/2/5015cd9a-4f70-314f-0a99-4e69dd6c2b78/full/843,/0/default.jpg"
             alt="戈雅《农神吞噬其子》"
           />
           <div className="artwork-caption">

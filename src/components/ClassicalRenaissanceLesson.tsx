@@ -83,7 +83,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FVenus_de_Milo_Louvre_Ma399_n4.jpg%2F800px-Venus_de_Milo_Louvre_Ma399_n4.jpg"
+            src="https://www.artic.edu/iiif/2/678c7a7a-b8c7-2857-7b97-f3c3501b8b1c/full/843,/0/default.jpg"
             alt="米洛的维纳斯，约前130-100年，大理石雕塑"
           />
           <div className="artwork-caption">
@@ -157,7 +157,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4a%2FPompeii_-_Villa_dei_Misteri_-_Megalography.jpg%2F1280px-Pompeii_-_Villa_dei_Misteri_-_Megalography.jpg"
+            src="https://www.artic.edu/iiif/2/d94eadf9-e9de-cc72-f9eb-e170506f6f89/full/843,/0/default.jpg"
             alt="庞贝秘仪庄园壁画"
           />
           <div className="artwork-caption">
@@ -289,7 +289,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F21%2FDeesis_mosaic_Hagia_Sophia.jpg%2F1280px-Deesis_mosaic_Hagia_Sophia.jpg"
+            src="https://www.artic.edu/iiif/2/30a17640-e9e9-7990-1f7c-8fc18d06464e/full/843,/0/default.jpg"
             alt="圣索菲亚大教堂的基督像镶嵌画（Deesis Mosaic）"
           />
           <div className="artwork-caption">
@@ -327,7 +327,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb1%2FKellsFol034rChiRhoMonworogram.jpg%2F800px-KellsFol034rChiRhoMonworogram.jpg"
+            src="https://www.artic.edu/iiif/2/5d3e12e4-bdf9-2dd6-6c6b-d3e1b7920edd/full/843,/0/default.jpg"
             alt="凯尔斯书中Chi Rho页"
           />
           <div className="artwork-caption">
@@ -368,7 +368,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FChartres_-_Vitrail_de_la_Vie_de_saint_Eustache.jpg%2F550px-Chartres_-_Vitrail_de_la_Vie_de_saint_Eustache.jpg"
+            src="https://www.artic.edu/iiif/2/6b7e86ef-9ba3-5fc1-76bd-6246a3db5196/full/843,/0/default.jpg"
             alt="沙特尔大教堂彩色玻璃窗"
           />
           <div className="artwork-caption">
@@ -452,7 +452,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd2%2FGiotto_-_Scrovegni_-_-36-_-_Lamentation_%2528The_Mourning_of_Christ%2529.jpg%2F1280px-Giotto_-_Scrovegni_-_-36-_-_Lamentation_%2528The_Mourning_of_Christ%2529.jpg"
+            src="https://www.artic.edu/iiif/2/606af421-4dc2-6956-6fca-e575819cdf45/full/843,/0/default.jpg"
             alt="乔托《哀悼基督》"
           />
           <div className="artwork-caption">
@@ -505,7 +505,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd2%2FMasaccio%252C_trinit%25C3%25A0.jpg%2F600px-Masaccio%252C_trinit%25C3%25A0.jpg"
+            src="https://www.artic.edu/iiif/2/b3da8eab-2a7a-d0ff-abda-69a168c7daa1/full/843,/0/default.jpg"
             alt="马萨乔《圣三位一体》"
           />
           <div className="artwork-caption">
@@ -609,7 +609,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fec%2FMona_Lisa%252C_by_Leonardo_da_Vinci%252C_from_C2RMF_retouched.jpg%2F800px-Mona_Lisa%252C_by_Leonardo_da_Vinci%252C_from_C2RMF_retouched.jpg"
+              src="https://www.artic.edu/iiif/2/baea7300-2d7c-365d-c8fb-3e19e487cc1d/full/843,/0/default.jpg"
               alt="列奥纳多·达·芬奇《蒙娜丽莎》"
             />
             <div className="artwork-caption">
@@ -810,7 +810,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F33%2FVan_Eyck_-_Arnolfini_Portrait.jpg%2F800px-Van_Eyck_-_Arnolfini_Portrait.jpg"
+            src="https://www.artic.edu/iiif/2/c57b0932-6c8e-1e8e-0d9f-094d3ebc3da0/full/843,/0/default.jpg"
             alt="扬·凡·艾克《阿尔诺芬尼夫妇像》"
           />
           <div className="artwork-caption">
@@ -845,7 +845,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FD%25C3%25BCrer%2527s_Rhinoceros%252C_1515.jpg%2F1280px-D%25C3%25BCrer%2527s_Rhinoceros%252C_1515.jpg"
+              src="https://www.artic.edu/iiif/2/910855f0-a558-4e31-8e88-c0f2694ddbea/full/843,/0/default.jpg"
               alt="丢勒《犀牛》"
             />
             <div className="artwork-caption">
@@ -863,7 +863,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F18%2FD%25C3%25BCrer_Melencolia_I.jpg%2F800px-D%25C3%25BCrer_Melencolia_I.jpg"
+              src="https://www.artic.edu/iiif/2/509681b4-1348-6335-f7e5-9a30b62d3b27/full/843,/0/default.jpg"
               alt="丢勒《忧郁 I》"
             />
             <div className="artwork-caption">

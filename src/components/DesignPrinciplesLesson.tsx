@@ -173,7 +173,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F84%2FGustav_Klimt_-_The_Tree_of_Life_-_Google_Art_Project.jpg%2F1280px-Gustav_Klimt_-_The_Tree_of_Life_-_Google_Art_Project.jpg"
+            src="https://uploads3.wikiart.org/images/gustav-klimt/cartoon-for-the-frieze-of-the-villa-stoclet-in-brussels-right-part-of-the-tree-of-life-1909.jpg!Large.jpg"
             alt="克里姆特 - 生命之树"
           />
           <div className="artwork-caption">
@@ -189,7 +189,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F30%2FBridget_Riley._Movement_in_Squares._1961.jpg%2F800px-Bridget_Riley._Movement_in_Squares._1961.jpg"
+            src="https://uploads0.wikiart.org/images/bridget-riley/movement-in-squares-1961.jpg!Large.jpg"
             alt="Bridget Riley - Movement in Squares"
           />
           <div className="artwork-caption">
@@ -414,7 +414,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org/wikipedia/commons/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg"
+            src="https://uploads4.wikiart.org/images/claude-monet/apple-trees-in-blossom-by-the-water(1).jpg!Large.jpg"
             alt="莫奈 - 睡莲"
           />
           <div className="artwork-caption">
@@ -673,7 +673,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F22%2FDa_Vinci_Vitruve_Luc_Viatour.jpg%2F800px-Da_Vinci_Vitruve_Luc_Viatour.jpg"
+            src="https://uploads2.wikiart.org/images/leonardo-da-vinci/the-proportions-of-the-human-figure-the-vitruvian-man-1492.jpg!Large.jpg"
             alt="达·芬奇 - 维特鲁威人"
           />
           <div className="artwork-caption">
@@ -712,7 +712,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9d%2FAmedeo_Modigliani_-_Jeanne_H%25C3%25A9buterne_au_chapeau.jpg%2F800px-Amedeo_Modigliani_-_Jeanne_H%25C3%25A9buterne_au_chapeau.jpg"
+              src="https://uploads1.wikiart.org/images/amedeo-modigliani/jeanne-hebuterne-1918.jpg!Large.jpg"
               alt="莫迪利亚尼 - 戴帽的珍妮"
             />
             <div className="artwork-caption">
@@ -726,7 +726,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F13%2FEl_Greco_-_The_Vision_of_Saint_John_%25281608-1614%2529.jpg%2F800px-El_Greco_-_The_Vision_of_Saint_John_%25281608-1614%2529.jpg"
+              src="https://uploads8.wikiart.org/images/el-greco/opening-of-the-fifth-seal-the-vision-of-saint-john-the-divine(1).jpg!Large.jpg"
               alt="埃尔·格列柯 - 圣约翰的幻象"
             />
             <div className="artwork-caption">
@@ -833,7 +833,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FAlong_the_River_7-119-3.jpg%2F1920px-Along_the_River_7-119-3.jpg"
+            src="https://uploads8.wikiart.org/images/hiroshige/japanese-triptych-print-showing-japanese-and-foreign-people-walking-along-the-sumida-river.jpg!Large.jpg"
             alt="清明上河图（局部）"
           />
           <div className="artwork-caption">
@@ -868,7 +868,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1a%2FGuo_Xi_-_Early_Spring_%2528large%2529.jpg%2F800px-Guo_Xi_-_Early_Spring_%2528large%2529.jpg"
+            src="https://uploads8.wikiart.org/00206/images/guo-xi/guo-xi-early-spring-large.jpg!Large.jpg"
             alt="郭熙 - 早春图"
           />
           <div className="artwork-caption">

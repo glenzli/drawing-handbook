@@ -790,7 +790,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F2%2F2e%2FLa_danse_%2528I%2529_by_Matisse.jpg"
+            src="https://uploads0.wikiart.org/images/henri-matisse/the-dancer-1949.jpg!Large.jpg"
             alt="马蒂斯《舞蹈》"
           />
           <div className="artwork-caption">
@@ -827,7 +827,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2a%2FEgon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
+            src="https://uploads2.wikiart.org/images/egon-schiele/composition-with-three-male-figures-self-portrait-1911.jpg!Large.jpg"
             alt="席勒自画像"
           />
           <div className="artwork-caption">
@@ -863,7 +863,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2b%2FEighty_seven_celestials_%2528partial%2529.jpg"
+            src="https://uploads0.wikiart.org/images/wu-daozi/eighty-seven-celestial-people.jpg!Large.jpg"
             alt="八十七神仙卷（局部），传吴道子风格"
           />
           <div className="artwork-caption">

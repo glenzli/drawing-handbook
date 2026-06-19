@@ -54,7 +54,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fed%2FJean-Baptiste-Camille_Corot_-_Ville-d%2527Avray_-_National_Gallery_of_Art.jpg"
+            src="https://uploads4.wikiart.org/00335/images/nadar/camille-corot-nadar.jpg!Large.jpg"
             alt="柯罗 维尔达弗雷"
           />
           <div className="artwork-caption">
@@ -148,7 +148,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F59%2FMonet_-_Impression%252C_Sunrise.jpg"
+            src="https://uploads0.wikiart.org/00129/images/claude-monet/impression-sunrise.jpg!Large.jpg"
             alt="印象·日出"
           />
           <div className="artwork-caption">
@@ -235,7 +235,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Faa%2FClaude_Monet_-_Water_Lilies_-_1906%252C_Chicago.jpg"
+            src="https://uploads4.wikiart.org/images/claude-monet/apple-trees-in-blossom-by-the-water(1).jpg!Large.jpg"
             alt="睡莲"
           />
           <div className="artwork-caption">
@@ -252,7 +252,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6d%2FClaude_Monet_-_Rouen_Cathedral%252C_Facade_%2528Sunset%2529.jpg"
+            src="https://uploads7.wikiart.org/images/claude-monet/boats-at-rouen.jpg!Large.jpg"
             alt="鲁昂大教堂 (日落)"
           />
           <div className="artwork-caption">
@@ -282,7 +282,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F21%2FPierre-Auguste_Renoir%252C_Le_Moulin_de_la_Galette.jpg"
+            src="https://uploads2.wikiart.org/images/pierre-auguste-renoir/a-young-woman-1875.jpg!Large.jpg"
             alt="煎饼磨坊的舞会"
           />
           <div className="artwork-caption">
@@ -313,7 +313,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F98%2FEdgar_Degas_-_L%2527%25C3%2589toile_%2528La_danseuse_sur_la_sc%25C3%25A8ne%2529.jpg"
+            src="https://uploads2.wikiart.org/images/edgar-degas/a-ballet-seen-from-the-opera-box-1885.jpg!Large.jpg"
             alt="舞台上的舞者（明星）"
           />
           <div className="artwork-caption">
@@ -365,7 +365,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F80%2FAlfred_Sisley_-_Flood_at_Port-Marly_-_Google_Art_Project.jpg"
+            src="https://uploads0.wikiart.org/images/alfred-sisley/flood-at-port-marly-1872.jpg!Large.jpg"
             alt="马尔利港洪水"
           />
           <div className="artwork-caption">
@@ -527,7 +527,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7d%2FA_Sunday_on_La_Grande_Jatte%252C_Georges_Seurat%252C_1884.jpg"
+            src="https://uploads1.wikiart.org/images/georges-seurat/sketch-with-many-figures-for-sunday-afternoon-on-grande-jatte-1884(1).jpg!Large.jpg"
             alt="大碗岛的星期天下午"
           />
           <div className="artwork-caption">
@@ -630,7 +630,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3a%2FPaul_C%25C3%25A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg"
+            src="https://uploads6.wikiart.org/images/paul-gauguin/portrait-of-woman-against-the-cezanne-s-still-life-with-apples-1890.jpg!Large.jpg"
             alt="有苹果的静物"
           />
           <div className="artwork-caption">
@@ -696,7 +696,7 @@ export const ImpressionismLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F46%2FVincent_Willem_van_Gogh_127.jpg"
+              src="https://uploads5.wikiart.org/images/vincent-van-gogh/portrait-possibly-of-willemien-van-gogh-1881.jpg!Large.jpg"
               alt="向日葵"
             />
             <div className="artwork-caption">
@@ -712,7 +712,7 @@ export const ImpressionismLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F76%2FVincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg"
+              src="https://uploads6.wikiart.org/images/vincent-van-gogh/au-charbonnage-café-1878(1).jpg!Large.jpg"
               alt="阿尔勒的卧室"
             />
             <div className="artwork-caption">
@@ -746,7 +746,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F76%2FPaul_Gauguin_-_D%2527ou_venons-nous.jpg"
+            src="https://uploads7.wikiart.org/00129/images/paul-gauguin/where-do-we-come-from-what-are-we-where-are-we-going.jpg!Large.jpg"
             alt="我们从哪里来？我们是谁？我们往哪里去？"
           />
           <div className="artwork-caption">

@@ -45,7 +45,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F33%2FVan_Eyck_-_Arnolfini_Portrait.jpg"
+            src="https://uploads1.wikiart.org/images/jan-van-eyck/portrait-of-giovanni-arnolfini-1435.jpg!Large.jpg"
             alt="阿尔诺芬尼夫妇像"
           />
           <div className="artwork-caption">
@@ -440,7 +440,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F5c%2FJoaqu%25C3%25ADn_Sorolla_y_Bastida_-_Strolling_along_the_Seashore_-_Google_Art_Project.jpg"
+            src="https://uploads2.wikiart.org/images/joaquin-sorolla/they-still-say-that-fish-is-expensive-1894.jpg!Large.jpg"
             alt="索罗拉 海边漫步"
           />
           <div className="artwork-caption">
@@ -894,7 +894,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbd%2FRembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
+            src="https://uploads2.wikiart.org/images/rembrandt/portrait-of-rembrandt-van-rijn.jpg!Large.jpg"
             alt="伦勃朗自画像"
           />
           <div className="artwork-caption">
@@ -985,7 +985,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff0%2FJoaqu%25C3%25ADn_Sorolla_y_Bastida_-_Boys_on_the_Beach_-_Google_Art_Project.jpg"
+            src="https://uploads2.wikiart.org/images/joaquin-sorolla/they-still-say-that-fish-is-expensive-1894.jpg!Large.jpg"
             alt="索罗拉 海滩上的男孩"
           />
           <div className="artwork-caption">

@@ -265,7 +265,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb4%2FRembrandt_-_The_Jewish_Bride_%2528detail%2529.jpg"
+            src="https://uploads6.wikiart.org/images/rembrandt/a-study-for-the-great-jewish-bride.jpg!Large.jpg"
             alt="犹太新娘（局部）"
           />
           <div className="artwork-caption">
@@ -290,7 +290,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4e%2FTurner_-_The_Blue_Rigi%252C_Sunrise.jpg"
+            src="https://uploads5.wikiart.org/images/william-turner/the-blue-rigi-lake-of-lucerne-sunrise.jpg!Large.jpg"
             alt="蓝色瑞吉山，日出"
           />
           <div className="artwork-caption">
@@ -555,7 +555,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc2%2FGuo_Xi_-_Early_Spring_%2528large%2529.jpg"
+            src="https://uploads8.wikiart.org/00206/images/guo-xi/guo-xi-early-spring-large.jpg!Large.jpg"
             alt="早春图"
           />
           <div className="artwork-caption">

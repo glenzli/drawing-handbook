@@ -224,7 +224,7 @@ export const LightAndShadowLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbd%2FRembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
+            src="https://uploads2.wikiart.org/images/rembrandt/portrait-of-rembrandt-van-rijn.jpg!Large.jpg"
             alt="伦勃朗自画像展示经典的伦勃朗光照明"
           />
           <div className="artwork-caption">
@@ -470,7 +470,7 @@ export const LightAndShadowLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F60%2FClaude_Monet_-_Meules_%25281890%2529.jpg"
+            src="https://uploads6.wikiart.org/00261/images/claude-monet/1385065444-grainstack-1891-01.jpg!Large.jpg"
             alt="莫奈《干草堆》系列展示不同光线下的色彩变化"
           />
           <div className="artwork-caption">
@@ -669,7 +669,7 @@ export const LightAndShadowLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F48%2FThe_Calling_of_Saint_Matthew-Caravaggo_%25281599-1600%2529.jpg"
+            src="https://uploads1.wikiart.org/00340/images/caravaggio/the-callinf-of-saint-matthew.jpg!Large.jpg"
             alt="卡拉瓦乔《圣马太蒙召》展示暗色主义光影"
           />
           <div className="artwork-caption">
@@ -701,7 +701,7 @@ export const LightAndShadowLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F63%2FGeorges_de_La_Tour_-_The_Penitent_Magdalen_-_Google_Art_Project.jpg"
+            src="https://uploads5.wikiart.org/images/georges-braque/the-wash-stand-1942.jpg!Large.jpg"
             alt="乔治·德·拉·图尔《忏悔的抹大拉》烛光场景"
           />
           <div className="artwork-caption">
@@ -726,7 +726,7 @@ export const LightAndShadowLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F5a%2FThe_Night_Watch_-_HD.jpg"
+            src="https://uploads7.wikiart.org/00121/images/rembrandt/2.jpg!Large.jpg"
             alt="伦勃朗《夜巡》展示戏剧性群像光影"
           />
           <div className="artwork-caption">

@@ -125,7 +125,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F22%2FDa_Vinci_Vitruve_Luc_Viatour.jpg%2F800px-Da_Vinci_Vitruve_Luc_Viatour.jpg"
+            src="https://uploads.wikiart.org/images/leonardo-da-vinci/the-proportions-of-the-human-figure-the-vitruvian-man-1492.jpg"
             alt="达·芬奇《维特鲁威人》"
           />
           <div className="artwork-caption">
@@ -564,7 +564,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa0%2F%2527David%2527_by_Michelangelo_Fir_JBU013.jpg%2F800px-%2527David%2527_by_Michelangelo_Fir_JBU013.jpg"
+            src="https://uploads.wikiart.org/images/michelangelo/david.jpg"
             alt="米开朗基罗《大卫》"
           />
           <div className="artwork-caption">
@@ -1083,8 +1083,8 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4a%2FEdgar_Degas_-_The_Star_-_Google_Art_Project.jpg%2F800px-Edgar_Degas_-_The_Star_-_Google_Art_Project.jpg"
-            alt="德加《舞台上的舞者》"
+            src="https://uploads.wikiart.org/images/edgar-degas/the-star-dancer-on-stage-1878.jpg"
+            alt="德加《明星》"
           />
           <div className="artwork-caption">
             <div className="artwork-title">舞台上的舞者 (L'Étoile / The Star)</div>
@@ -1116,7 +1116,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F55%2FEgon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg%2F800px-Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
+            src="https://uploads.wikiart.org/images/egon-schiele/self-portrait-with-physalis-1912.jpg"
             alt="席勒《手持酸浆果的自画像》"
           />
           <div className="artwork-caption">
@@ -1164,7 +1164,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F5e%2FLiang_Kai-Immortal_in_Splashed_Ink.jpg"
+            src="https://uploads.wikiart.org/images/liang-kai/immortal-in-splashed-ink.jpg"
             alt="梁楷《泼墨仙人图》"
           />
           <div className="artwork-caption">

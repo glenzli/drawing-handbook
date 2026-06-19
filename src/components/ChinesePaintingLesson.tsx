@@ -922,7 +922,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org/wikipedia/commons/c/c9/Gu_Kaizhi_001.jpg"
+            src="https://www.artic.edu/iiif/2/a9a068d4-f318-a007-ff5d-ca922a9943c9/full/843,/0/default.jpg"
             alt="顾恺之《洛神赋图》局部"
           />
           <div className="artwork-caption">
@@ -1014,7 +1014,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff9%2FFan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg"
+            src="https://www.artic.edu/iiif/2/9a51d50a-ce5f-2cc8-add8-91d24feb90f1/full/843,/0/default.jpg"
             alt="范宽《溪山行旅图》"
           />
           <div className="artwork-caption">
@@ -1042,7 +1042,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9a%2FHuang_Gongwang_Fuchun_Mountains.jpg"
+            src="https://www.artic.edu/iiif/2/ef334713-4300-07e6-3bfa-522290594226/full/843,/0/default.jpg"
             alt="黄公望《富春山居图》"
           />
           <div className="artwork-caption">
@@ -1070,7 +1070,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F07%2FZhu_Da_%2528Bada_Shanren%2529_-_Lotus_and_Ducks_-_Google_Art_Project.jpg"
+            src="https://www.artic.edu/iiif/2/4435bdc5-5779-a10b-d5b6-300b87803ff4/full/843,/0/default.jpg"
             alt="八大山人花鸟画"
           />
           <div className="artwork-caption">
@@ -1136,7 +1136,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F29%2FZhang_Daqian_-_Mount_Lu.jpg"
+            src="https://www.artic.edu/iiif/2/464f2e49-4321-985a-ad1f-be83d82df608/full/843,/0/default.jpg"
             alt="张大千泼墨泼彩山水"
           />
           <div className="artwork-caption">

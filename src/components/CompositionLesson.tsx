@@ -147,7 +147,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F04%2FJohannes_Vermeer_-_The_Milkmaid_-_Google_Art_Project.jpg%2F800px-Johannes_Vermeer_-_The_Milkmaid_-_Google_Art_Project.jpg"
+            src="https://uploads3.wikiart.org/00142/images/57726d86edc2cb3880b48f87/jan-vermeer-van-delft-003.jpg!Large.jpg"
             alt="维米尔《倒牛奶的女仆》"
           />
           <div className="artwork-caption">
@@ -231,7 +231,7 @@ export const CompositionLesson: React.FC = () => {
           注意蒙娜丽莎的眼睛、双手和画面的金字塔结构如何与这些几何图式互动。
         </p>
 
-        <CompositionOverlay imageSrc="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fec%2FMona_Lisa%252C_by_Leonardo_da_Vinci%252C_from_C2RMF_retouched.jpg%2F800px-Mona_Lisa%252C_by_Leonardo_da_Vinci%252C_from_C2RMF_retouched.jpg" />
+        <CompositionOverlay imageSrc="https://uploads5.wikiart.org/00475/images/leonardo-da-vinci/0000136308-og.JPG!Large.JPG" />
 
         {/* ==================== 4. 对称与不对称平衡 ==================== */}
         <h2 className="lesson-section-title">四、对称与不对称平衡 (Symmetry & Asymmetric Balance)</h2>
@@ -257,7 +257,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd2%2FRaffaello_Sanzio_-_The_School_of_Athens_-_Google_Art_Project_edit.jpg%2F1280px-Raffaello_Sanzio_-_The_School_of_Athens_-_Google_Art_Project_edit.jpg"
+            src="https://uploads8.wikiart.org/images/giovanni-battista-piranesi/bust-of-raphael-s-church-in-the-round.jpg!Large.jpg"
             alt="拉斐尔《雅典学院》"
           />
           <div className="artwork-caption">
@@ -647,7 +647,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9b%2FEdgar_Degas_-_L%2527Absinthe_-_Google_Art_Project.jpg%2F800px-Edgar_Degas_-_L%2527Absinthe_-_Google_Art_Project.jpg"
+            src="https://uploads2.wikiart.org/images/edgar-degas/a-ballet-seen-from-the-opera-box-1885.jpg!Large.jpg"
             alt="德加《苦艾酒》"
           />
           <div className="artwork-caption">
@@ -737,7 +737,7 @@ export const CompositionLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6e%2FMa_Yuan_-_Water_Album_-_The_Yellow_River_Breaches_its_Course.jpg%2F800px-Ma_Yuan_-_Water_Album_-_The_Yellow_River_Breaches_its_Course.jpg"
+              src="https://uploads0.wikiart.org/images/ma-yuan/water-album-the-yellow-river-breaches-its-course.jpg!Large.jpg"
               alt="马远《水图》之一"
             />
             <div className="artwork-caption">

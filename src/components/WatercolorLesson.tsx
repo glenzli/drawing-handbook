@@ -923,7 +923,7 @@ export const WatercolorLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F95%2FTurner_-_The_Blue_Rigi%252C_Sunrise.jpg%2F1280px-Turner_-_The_Blue_Rigi%252C_Sunrise.jpg"
+            src="https://uploads5.wikiart.org/images/william-turner/the-blue-rigi-lake-of-lucerne-sunrise.jpg!Large.jpg"
             alt="透纳《蓝色里基山：日出》水彩画"
           />
           <div className="artwork-caption">
@@ -948,7 +948,7 @@ export const WatercolorLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F08%2FJohn_Singer_Sargent_-_The_Fountain%252C_Villa_Torlonia%252C_Frascati%252C_Italy_-_Google_Art_Project.jpg%2F1280px-John_Singer_Sargent_-_The_Fountain%252C_Villa_Torlonia%252C_Frascati%252C_Italy_-_Google_Art_Project.jpg"
+            src="https://uploads2.wikiart.org/images/john-singer-sargent/the-fountain-villa-torlonia-frascati-italy-1907.jpg!Large.jpg"
             alt="萨金特《托洛尼亚别墅的喷泉》水彩画"
           />
           <div className="artwork-caption">
@@ -972,7 +972,7 @@ export const WatercolorLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb8%2FWinslow_Homer_-_Sloop%252C_Nassau.jpg%2F1280px-Winslow_Homer_-_Sloop%252C_Nassau.jpg"
+            src="https://uploads1.wikiart.org/00289/images/winslow-homer/sloop-nassau.jpg!Large.jpg"
             alt="霍默《拿骚的单桅帆船》水彩画"
           />
           <div className="artwork-caption">
@@ -996,7 +996,7 @@ export const WatercolorLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F30%2FAndrew_Wyeth_-_Christina%2527s_World.jpg"
+            src="https://uploads1.wikiart.org/images/andrew-wyeth/christina-s-world.jpg!Large.jpg"
             alt="怀斯《克里斯蒂娜的世界》"
           />
           <div className="artwork-caption">

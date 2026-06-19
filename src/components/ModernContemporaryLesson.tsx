@@ -61,7 +61,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2Ff%2Ffb%2FWoman_with_a_Hat_by_Henri_Matisse%252C_1905.jpg"
+            src="https://uploads8.wikiart.org/images/henri-matisse/woman-in-a-hat.jpg!Large.jpg"
             alt="戴帽子的女人"
           />
           <div className="artwork-caption">
@@ -85,7 +85,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2Fa%2Fa7%2FHenri_Matisse_-_La_danse.jpg"
+            src="https://uploads0.wikiart.org/images/henri-matisse/the-dancer-1949.jpg!Large.jpg"
             alt="舞蹈"
           />
           <div className="artwork-caption">
@@ -201,7 +201,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F7%2F74%2FGuernica_%2528Picasso%2529.jpg"
+            src="https://uploads0.wikiart.org/00139/images/pablo-picasso/guernica-by-pablo-picasso.jpg!Large.jpg"
             alt="格尔尼卡"
           />
           <div className="artwork-caption">
@@ -627,7 +627,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F7%2F7e%2FCampbell%2527s_Soup_Cans_MOMA_reduced_80%2525.jpg"
+            src="https://uploads7.wikiart.org/images/andy-warhol/campbell-s-soup-can-beef.jpg!Large.jpg"
             alt="金宝汤罐头"
           />
           <div className="artwork-caption">
@@ -734,7 +734,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe4%2FSpiral-jetty-from-rozel-point.png"
+            src="https://uploads4.wikiart.org/images/robert-smithson/spiral-jetty-1970.jpg!Large.jpg"
             alt="螺旋堤"
           />
           <div className="artwork-caption">
