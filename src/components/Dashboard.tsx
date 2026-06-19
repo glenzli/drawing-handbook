@@ -21,7 +21,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ onSelectChapter }) => {
       {/* Header */}
       <header className="dashboard-header animate-in">
         <span className="dashboard-icon">🎨</span>
-        <h1 className="dashboard-title">美术知识体系</h1>
+        <h1 className="dashboard-title">绘画基础手册</h1>
         <p className="dashboard-subtitle">
           从造型基础到艺术鉴赏，涵盖色彩理论、经典画种、中西方美术史流派的系统性知识读本
         </p>
