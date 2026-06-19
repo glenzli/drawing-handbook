@@ -41,7 +41,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Light_dispersion_conceptual_waves.gif"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff5%2FLight_dispersion_conceptual_waves.gif"
             alt="白光通过棱镜分散为光谱"
           />
           <div className="artwork-caption">
@@ -432,7 +432,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Claude_Monet_-_Rouen_Cathedral%2C_Facade_%28Sunset%29.jpg/800px-Claude_Monet_-_Rouen_Cathedral%2C_Facade_%28Sunset%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F76%2FClaude_Monet_-_Rouen_Cathedral%252C_Facade_%2528Sunset%2529.jpg%2F800px-Claude_Monet_-_Rouen_Cathedral%252C_Facade_%2528Sunset%2529.jpg"
             alt="莫奈《鲁昂大教堂（日落）》"
           />
           <div className="artwork-caption">
@@ -448,7 +448,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Claude_Monet_-_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight_-_Google_Art_Project.jpg/800px-Claude_Monet_-_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F21%2FClaude_Monet_-_Rouen_Cathedral%252C_West_Fa%25C3%25A7ade%252C_Sunlight_-_Google_Art_Project.jpg%2F800px-Claude_Monet_-_Rouen_Cathedral%252C_West_Fa%25C3%25A7ade%252C_Sunlight_-_Google_Art_Project.jpg"
             alt="莫奈《鲁昂大教堂，西立面，阳光》"
           />
           <div className="artwork-caption">
@@ -494,7 +494,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg/1280px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7d%2FA_Sunday_on_La_Grande_Jatte%252C_Georges_Seurat%252C_1884.jpg%2F1280px-A_Sunday_on_La_Grande_Jatte%252C_Georges_Seurat%252C_1884.jpg"
             alt="修拉《大碗岛的星期日下午》"
           />
           <div className="artwork-caption">
@@ -716,7 +716,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/en/0/0a/Matisse-Woman-with-a-Hat.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F0%2F0a%2FMatisse-Woman-with-a-Hat.jpg"
             alt="马蒂斯《戴帽子的女人》"
           />
           <div className="artwork-caption">
@@ -741,7 +741,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/en/5/5f/No._61_%28Rust_and_Blue%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F5%2F5f%2FNo._61_%2528Rust_and_Blue%2529.jpg"
             alt="罗斯科 No. 61 (Rust and Blue)"
           />
           <div className="artwork-caption">
@@ -778,7 +778,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Zhang_Daqian_-_Lofty_Scholar_Landscape.jpg/800px-Zhang_Daqian_-_Lofty_Scholar_Landscape.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fad%2FZhang_Daqian_-_Lofty_Scholar_Landscape.jpg%2F800px-Zhang_Daqian_-_Lofty_Scholar_Landscape.jpg"
             alt="张大千山水"
           />
           <div className="artwork-caption">
@@ -804,7 +804,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken_up.jpg/1280px-Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken_up.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F94%2FTurner%252C_J._M._W._-_The_Fighting_T%25C3%25A9m%25C3%25A9raire_tugged_to_her_last_Berth_to_be_broken_up.jpg%2F1280px-Turner%252C_J._M._W._-_The_Fighting_T%25C3%25A9m%25C3%25A9raire_tugged_to_her_last_Berth_to_be_broken_up.jpg"
             alt="透纳《战舰无畏号》"
           />
           <div className="artwork-caption">

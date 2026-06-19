@@ -62,7 +62,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Human_face_fish_design_colored_pottery_basin.jpg/800px-Human_face_fish_design_colored_pottery_basin.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F40%2FHuman_face_fish_design_colored_pottery_basin.jpg%2F800px-Human_face_fish_design_colored_pottery_basin.jpg"
             alt="仰韶文化人面鱼纹彩陶盆"
           />
           <div className="artwork-caption">
@@ -110,7 +110,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Mawangdui_silk_banner_from_tomb_no1.jpg/300px-Mawangdui_silk_banner_from_tomb_no1.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa0%2FMawangdui_silk_banner_from_tomb_no1.jpg%2F300px-Mawangdui_silk_banner_from_tomb_no1.jpg"
             alt="马王堆一号墓T形帛画"
           />
           <div className="artwork-caption">
@@ -167,7 +167,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Erta1.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3f%2FErta1.jpg"
             alt="顾恺之 洛神赋图（宋摹本）局部"
           />
           <div className="artwork-caption">
@@ -310,7 +310,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Zhan_Ziqian_-_Spring_Excursion.jpg/1280px-Zhan_Ziqian_-_Spring_Excursion.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9e%2FZhan_Ziqian_-_Spring_Excursion.jpg%2F1280px-Zhan_Ziqian_-_Spring_Excursion.jpg"
             alt="展子虔 游春图"
           />
           <div className="artwork-caption">
@@ -422,7 +422,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg/590px-Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff9%2FFan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg%2F590px-Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg"
             alt="范宽 溪山行旅图"
           />
           <div className="artwork-caption">
@@ -465,7 +465,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Guo_Xi_-_Early_Spring_%28large%29.jpg/560px-Guo_Xi_-_Early_Spring_%28large%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6b%2FGuo_Xi_-_Early_Spring_%2528large%2529.jpg%2F560px-Guo_Xi_-_Early_Spring_%2528large%2529.jpg"
             alt="郭熙 早春图"
           />
           <div className="artwork-caption">
@@ -567,7 +567,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Along_the_River_During_the_Qingming_Festival_%28Landscape%29.jpg/1280px-Along_the_River_During_the_Qingming_Festival_%28Landscape%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1e%2FAlong_the_River_During_the_Qingming_Festival_%2528Landscape%2529.jpg%2F1280px-Along_the_River_During_the_Qingming_Festival_%2528Landscape%2529.jpg"
             alt="张择端 清明上河图（局部）"
           />
           <div className="artwork-caption">
@@ -626,7 +626,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Huang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum%2C_Taipei.jpg/1280px-Huang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum%2C_Taipei.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6e%2FHuang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum%252C_Taipei.jpg%2F1280px-Huang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum%252C_Taipei.jpg"
             alt="黄公望 富春山居图（局部）"
           />
           <div className="artwork-caption">
@@ -759,7 +759,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Zhu_Da_%28Bada_Shanren%29_-_Lotus_and_Ducks_-_Walters_35200.jpg/575px-Zhu_Da_%28Bada_Shanren%29_-_Lotus_and_Ducks_-_Walters_35200.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe9%2FZhu_Da_%2528Bada_Shanren%2529_-_Lotus_and_Ducks_-_Walters_35200.jpg%2F575px-Zhu_Da_%2528Bada_Shanren%2529_-_Lotus_and_Ducks_-_Walters_35200.jpg"
             alt="八大山人 荷花鸳鸯图"
           />
           <div className="artwork-caption">
@@ -849,7 +849,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Xu_Beihong_-_Tian_Heng_Five_Hundred_Retainers.jpg/1280px-Xu_Beihong_-_Tian_Heng_Five_Hundred_Retainers.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5e%2FXu_Beihong_-_Tian_Heng_Five_Hundred_Retainers.jpg%2F1280px-Xu_Beihong_-_Tian_Heng_Five_Hundred_Retainers.jpg"
             alt="徐悲鸿 田横五百士"
           />
           <div className="artwork-caption">
@@ -908,7 +908,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Wu_Guanzhong_2008_%28cropped%29.jpg/440px-Wu_Guanzhong_2008_%28cropped%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5c%2FWu_Guanzhong_2008_%2528cropped%2529.jpg%2F440px-Wu_Guanzhong_2008_%2528cropped%2529.jpg"
             alt="吴冠中"
           />
           <div className="artwork-caption">

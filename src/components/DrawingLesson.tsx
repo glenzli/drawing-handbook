@@ -672,7 +672,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg/800px-Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1d%2FLaocoon_Pio-Clementino_Inv1059-1064-1067.jpg%2F800px-Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg"
             alt="拉奥孔群像"
           />
           <div className="artwork-caption">
@@ -793,7 +793,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg/800px-Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F38%2FLeonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg%2F800px-Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg"
             alt="达·芬奇自画像"
           />
           <div className="artwork-caption">
@@ -810,7 +810,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Leonardo_da_Vinci_-_Anatomical_studies_of_the_shoulder_-_WGA12824.jpg/800px-Leonardo_da_Vinci_-_Anatomical_studies_of_the_shoulder_-_WGA12824.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F04%2FLeonardo_da_Vinci_-_Anatomical_studies_of_the_shoulder_-_WGA12824.jpg%2F800px-Leonardo_da_Vinci_-_Anatomical_studies_of_the_shoulder_-_WGA12824.jpg"
             alt="达·芬奇肩部解剖研究"
           />
           <div className="artwork-caption">
@@ -838,7 +838,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Studies_of_a_reclining_male_nude%2C_by_Michelangelo.jpg/800px-Studies_of_a_reclining_male_nude%2C_by_Michelangelo.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F76%2FStudies_of_a_reclining_male_nude%252C_by_Michelangelo.jpg%2F800px-Studies_of_a_reclining_male_nude%252C_by_Michelangelo.jpg"
             alt="米开朗基罗男性裸体习作"
           />
           <div className="artwork-caption">
@@ -866,7 +866,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Jean_Auguste_Dominique_Ingres_-_Mme_Victor_Baltard%2C_n%C3%A9e_Adeline_Lequeux%2C_and_her_Daughter%2C_Paule_-_Google_Art_Project.jpg/800px-Jean_Auguste_Dominique_Ingres_-_Mme_Victor_Baltard%2C_n%C3%A9e_Adeline_Lequeux%2C_and_her_Daughter%2C_Paule_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F46%2FJean_Auguste_Dominique_Ingres_-_Mme_Victor_Baltard%252C_n%25C3%25A9e_Adeline_Lequeux%252C_and_her_Daughter%252C_Paule_-_Google_Art_Project.jpg%2F800px-Jean_Auguste_Dominique_Ingres_-_Mme_Victor_Baltard%252C_n%25C3%25A9e_Adeline_Lequeux%252C_and_her_Daughter%252C_Paule_-_Google_Art_Project.jpg"
             alt="安格尔铅笔肖像画"
           />
           <div className="artwork-caption">
@@ -894,7 +894,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/K%C3%A4the_Kollwitz%2C_Selbstbildnis_%281924%29.jpg/800px-K%C3%A4the_Kollwitz%2C_Selbstbildnis_%281924%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F44%2FK%25C3%25A4the_Kollwitz%252C_Selbstbildnis_%25281924%2529.jpg%2F800px-K%25C3%25A4the_Kollwitz%252C_Selbstbildnis_%25281924%2529.jpg"
             alt="珂勒惠支自画像"
           />
           <div className="artwork-caption">
@@ -930,7 +930,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Xu_Beihong_-_Slave_and_Lion.jpg/800px-Xu_Beihong_-_Slave_and_Lion.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff7%2FXu_Beihong_-_Slave_and_Lion.jpg%2F800px-Xu_Beihong_-_Slave_and_Lion.jpg"
             alt="徐悲鸿奴隶与狮"
           />
           <div className="artwork-caption">

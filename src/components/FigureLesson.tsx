@@ -125,7 +125,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Da_Vinci_Vitruve_Luc_Viatour.jpg/800px-Da_Vinci_Vitruve_Luc_Viatour.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F22%2FDa_Vinci_Vitruve_Luc_Viatour.jpg%2F800px-Da_Vinci_Vitruve_Luc_Viatour.jpg"
             alt="达·芬奇《维特鲁威人》"
           />
           <div className="artwork-caption">
@@ -564,7 +564,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/%27David%27_by_Michelangelo_Fir_JBU013.jpg/800px-%27David%27_by_Michelangelo_Fir_JBU013.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa0%2F%2527David%2527_by_Michelangelo_Fir_JBU013.jpg%2F800px-%2527David%2527_by_Michelangelo_Fir_JBU013.jpg"
             alt="米开朗基罗《大卫》"
           />
           <div className="artwork-caption">
@@ -583,7 +583,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/1280px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FMichelangelo_-_Creation_of_Adam_%2528cropped%2529.jpg%2F1280px-Michelangelo_-_Creation_of_Adam_%2528cropped%2529.jpg"
             alt="米开朗基罗《创造亚当》"
           />
           <div className="artwork-caption">
@@ -1083,7 +1083,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Edgar_Degas_-_The_Star_-_Google_Art_Project.jpg/800px-Edgar_Degas_-_The_Star_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4a%2FEdgar_Degas_-_The_Star_-_Google_Art_Project.jpg%2F800px-Edgar_Degas_-_The_Star_-_Google_Art_Project.jpg"
             alt="德加《舞台上的舞者》"
           />
           <div className="artwork-caption">
@@ -1116,7 +1116,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg/800px-Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F55%2FEgon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg%2F800px-Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
             alt="席勒《手持酸浆果的自画像》"
           />
           <div className="artwork-caption">
@@ -1164,7 +1164,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Liang_Kai-Immortal_in_Splashed_Ink.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F5e%2FLiang_Kai-Immortal_in_Splashed_Ink.jpg"
             alt="梁楷《泼墨仙人图》"
           />
           <div className="artwork-caption">

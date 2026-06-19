@@ -114,7 +114,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1e%2FLascaux_painting.jpg"
             alt="法国拉斯科洞穴壁画"
           />
           <div className="artwork-caption">
@@ -695,7 +695,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/7/74/Cup_or_faces_paradox.svg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F74%2FCup_or_faces_paradox.svg"
             alt="鲁宾之壶——经典的图底关系错觉图"
           />
           <div className="artwork-caption">
@@ -790,7 +790,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/en/2/2e/La_danse_%28I%29_by_Matisse.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F2%2F2e%2FLa_danse_%2528I%2529_by_Matisse.jpg"
             alt="马蒂斯《舞蹈》"
           />
           <div className="artwork-caption">
@@ -827,7 +827,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2a%2FEgon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
             alt="席勒自画像"
           />
           <div className="artwork-caption">
@@ -863,7 +863,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Eighty_seven_celestials_%28partial%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2b%2FEighty_seven_celestials_%2528partial%2529.jpg"
             alt="八十七神仙卷（局部），传吴道子风格"
           />
           <div className="artwork-caption">
@@ -899,7 +899,7 @@ export const LineAndShapeLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://upload.wikimedia.org/wikipedia/commons/b/bc/The_Rhinoceros_%28NGA_1964.8.697%29_enhanced.png"
+              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbc%2FThe_Rhinoceros_%2528NGA_1964.8.697%2529_enhanced.png"
               alt="丢勒《犀牛》"
             />
             <div className="artwork-caption">
@@ -914,7 +914,7 @@ export const LineAndShapeLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg"
+              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3a%2FAlbrecht_D%25C3%25BCrer_-_Praying_Hands%252C_1508_-_Google_Art_Project.jpg"
               alt="丢勒《祈祷之手》"
             />
             <div className="artwork-caption">

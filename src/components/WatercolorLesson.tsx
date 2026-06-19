@@ -923,7 +923,7 @@ export const WatercolorLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Turner_-_The_Blue_Rigi%2C_Sunrise.jpg/1280px-Turner_-_The_Blue_Rigi%2C_Sunrise.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F95%2FTurner_-_The_Blue_Rigi%252C_Sunrise.jpg%2F1280px-Turner_-_The_Blue_Rigi%252C_Sunrise.jpg"
             alt="透纳《蓝色里基山：日出》水彩画"
           />
           <div className="artwork-caption">
@@ -948,7 +948,7 @@ export const WatercolorLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/John_Singer_Sargent_-_The_Fountain%2C_Villa_Torlonia%2C_Frascati%2C_Italy_-_Google_Art_Project.jpg/1280px-John_Singer_Sargent_-_The_Fountain%2C_Villa_Torlonia%2C_Frascati%2C_Italy_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F08%2FJohn_Singer_Sargent_-_The_Fountain%252C_Villa_Torlonia%252C_Frascati%252C_Italy_-_Google_Art_Project.jpg%2F1280px-John_Singer_Sargent_-_The_Fountain%252C_Villa_Torlonia%252C_Frascati%252C_Italy_-_Google_Art_Project.jpg"
             alt="萨金特《托洛尼亚别墅的喷泉》水彩画"
           />
           <div className="artwork-caption">
@@ -972,7 +972,7 @@ export const WatercolorLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Winslow_Homer_-_Sloop%2C_Nassau.jpg/1280px-Winslow_Homer_-_Sloop%2C_Nassau.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb8%2FWinslow_Homer_-_Sloop%252C_Nassau.jpg%2F1280px-Winslow_Homer_-_Sloop%252C_Nassau.jpg"
             alt="霍默《拿骚的单桅帆船》水彩画"
           />
           <div className="artwork-caption">
@@ -996,7 +996,7 @@ export const WatercolorLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/3/30/Andrew_Wyeth_-_Christina%27s_World.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F30%2FAndrew_Wyeth_-_Christina%2527s_World.jpg"
             alt="怀斯《克里斯蒂娜的世界》"
           />
           <div className="artwork-caption">
@@ -1020,7 +1020,7 @@ export const WatercolorLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/en/8/8c/Wu_Guanzhong_Erta.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F8%2F8c%2FWu_Guanzhong_Erta.jpg"
             alt="吴冠中水彩作品"
           />
           <div className="artwork-caption">

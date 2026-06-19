@@ -147,7 +147,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Johannes_Vermeer_-_The_Milkmaid_-_Google_Art_Project.jpg/800px-Johannes_Vermeer_-_The_Milkmaid_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F04%2FJohannes_Vermeer_-_The_Milkmaid_-_Google_Art_Project.jpg%2F800px-Johannes_Vermeer_-_The_Milkmaid_-_Google_Art_Project.jpg"
             alt="维米尔《倒牛奶的女仆》"
           />
           <div className="artwork-caption">
@@ -231,7 +231,7 @@ export const CompositionLesson: React.FC = () => {
           注意蒙娜丽莎的眼睛、双手和画面的金字塔结构如何与这些几何图式互动。
         </p>
 
-        <CompositionOverlay imageSrc="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/800px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg" />
+        <CompositionOverlay imageSrc="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fec%2FMona_Lisa%252C_by_Leonardo_da_Vinci%252C_from_C2RMF_retouched.jpg%2F800px-Mona_Lisa%252C_by_Leonardo_da_Vinci%252C_from_C2RMF_retouched.jpg" />
 
         {/* ==================== 4. 对称与不对称平衡 ==================== */}
         <h2 className="lesson-section-title">四、对称与不对称平衡 (Symmetry & Asymmetric Balance)</h2>
@@ -257,7 +257,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Raffaello_Sanzio_-_The_School_of_Athens_-_Google_Art_Project_edit.jpg/1280px-Raffaello_Sanzio_-_The_School_of_Athens_-_Google_Art_Project_edit.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd2%2FRaffaello_Sanzio_-_The_School_of_Athens_-_Google_Art_Project_edit.jpg%2F1280px-Raffaello_Sanzio_-_The_School_of_Athens_-_Google_Art_Project_edit.jpg"
             alt="拉斐尔《雅典学院》"
           />
           <div className="artwork-caption">
@@ -432,7 +432,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa5%2FTsunami_by_hokusai_19th_century.jpg%2F1280px-Tsunami_by_hokusai_19th_century.jpg"
             alt="葛饰北斋《神奈川冲浪里》"
           />
           <div className="artwork-caption">
@@ -647,7 +647,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Edgar_Degas_-_L%27Absinthe_-_Google_Art_Project.jpg/800px-Edgar_Degas_-_L%27Absinthe_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9b%2FEdgar_Degas_-_L%2527Absinthe_-_Google_Art_Project.jpg%2F800px-Edgar_Degas_-_L%2527Absinthe_-_Google_Art_Project.jpg"
             alt="德加《苦艾酒》"
           />
           <div className="artwork-caption">
@@ -692,7 +692,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Meisje_met_de_parel.jpg/800px-Meisje_met_de_parel.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd7%2FMeisje_met_de_parel.jpg%2F800px-Meisje_met_de_parel.jpg"
             alt="维米尔《戴珍珠耳环的少女》"
           />
           <div className="artwork-caption">
@@ -737,7 +737,7 @@ export const CompositionLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Ma_Yuan_-_Water_Album_-_The_Yellow_River_Breaches_its_Course.jpg/800px-Ma_Yuan_-_Water_Album_-_The_Yellow_River_Breaches_its_Course.jpg"
+              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6e%2FMa_Yuan_-_Water_Album_-_The_Yellow_River_Breaches_its_Course.jpg%2F800px-Ma_Yuan_-_Water_Album_-_The_Yellow_River_Breaches_its_Course.jpg"
               alt="马远《水图》之一"
             />
             <div className="artwork-caption">
@@ -754,7 +754,7 @@ export const CompositionLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Xia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg/1280px-Xia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg"
+              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4e%2FXia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg%2F1280px-Xia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg"
               alt="夏圭《溪山清远图》局部"
             />
             <div className="artwork-caption">
@@ -794,7 +794,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/The_Calling_of_Saint_Matthew-Caravaggo_%281599-1600%29.jpg/1280px-The_Calling_of_Saint_Matthew-Caravaggo_%281599-1600%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F48%2FThe_Calling_of_Saint_Matthew-Caravaggo_%25281599-1600%2529.jpg%2F1280px-The_Calling_of_Saint_Matthew-Caravaggo_%25281599-1600%2529.jpg"
             alt="卡拉瓦乔《圣马太蒙召》"
           />
           <div className="artwork-caption">

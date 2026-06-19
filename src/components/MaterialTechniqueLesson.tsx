@@ -265,7 +265,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Rembrandt_-_The_Jewish_Bride_%28detail%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb4%2FRembrandt_-_The_Jewish_Bride_%2528detail%2529.jpg"
             alt="犹太新娘（局部）"
           />
           <div className="artwork-caption">
@@ -290,7 +290,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Turner_-_The_Blue_Rigi%2C_Sunrise.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4e%2FTurner_-_The_Blue_Rigi%252C_Sunrise.jpg"
             alt="蓝色瑞吉山，日出"
           />
           <div className="artwork-caption">
@@ -555,7 +555,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/c/c2/Guo_Xi_-_Early_Spring_%28large%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc2%2FGuo_Xi_-_Early_Spring_%2528large%2529.jpg"
             alt="早春图"
           />
           <div className="artwork-caption">
@@ -649,7 +649,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Faa%2FClaude_Monet_-_Water_Lilies_-_1906%252C_Ryerson.jpg"
             alt="睡莲"
           />
           <div className="artwork-caption">
@@ -874,7 +874,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Creaci%C3%B3n_de_Ad%C3%A1m.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fac%2FCreaci%25C3%25B3n_de_Ad%25C3%25A1m.jpg"
             alt="创造亚当"
           />
           <div className="artwork-caption">

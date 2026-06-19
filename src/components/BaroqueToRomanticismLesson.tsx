@@ -80,7 +80,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Parmigianino_-_Madonna_with_the_Long_Neck_-_Google_Art_Project.jpg/800px-Parmigianino_-_Madonna_with_the_Long_Neck_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb4%2FParmigianino_-_Madonna_with_the_Long_Neck_-_Google_Art_Project.jpg%2F800px-Parmigianino_-_Madonna_with_the_Long_Neck_-_Google_Art_Project.jpg"
             alt="帕尔米贾尼诺《长颈圣母》"
           />
           <div className="artwork-caption">
@@ -112,7 +112,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/El_Greco_-_The_Opening_of_the_Fifth_Seal_-_WGA10609.jpg/800px-El_Greco_-_The_Opening_of_the_Fifth_Seal_-_WGA10609.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdd%2FEl_Greco_-_The_Opening_of_the_Fifth_Seal_-_WGA10609.jpg%2F800px-El_Greco_-_The_Opening_of_the_Fifth_Seal_-_WGA10609.jpg"
             alt="埃尔·格列柯《揭开第五封印》"
           />
           <div className="artwork-caption">
@@ -178,7 +178,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/The_Calling_of_Saint_Matthew-Caravaggo_%281599-1600%29.jpg/1280px-The_Calling_of_Saint_Matthew-Caravaggo_%281599-1600%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F48%2FThe_Calling_of_Saint_Matthew-Caravaggo_%25281599-1600%2529.jpg%2F1280px-The_Calling_of_Saint_Matthew-Caravaggo_%25281599-1600%2529.jpg"
             alt="卡拉瓦乔《圣马太蒙召》"
           />
           <div className="artwork-caption">
@@ -194,7 +194,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Judith_Beheading_Holofernes-Caravaggio_%28c.1598-9%29.jpg/800px-Judith_Beheading_Holofernes-Caravaggio_%28c.1598-9%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb2%2FJudith_Beheading_Holofernes-Caravaggio_%2528c.1598-9%2529.jpg%2F800px-Judith_Beheading_Holofernes-Caravaggio_%2528c.1598-9%2529.jpg"
             alt="卡拉瓦乔《朱迪斯斩杀荷罗孚尼》"
           />
           <div className="artwork-caption">
@@ -220,7 +220,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Night_Watch_-_HD.jpg/1280px-The_Night_Watch_-_HD.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5a%2FThe_Night_Watch_-_HD.jpg%2F1280px-The_Night_Watch_-_HD.jpg"
             alt="伦勃朗《夜巡》"
           />
           <div className="artwork-caption">
@@ -255,7 +255,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Meisje_met_de_parel.jpg/800px-Meisje_met_de_parel.jpg"
+              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd7%2FMeisje_met_de_parel.jpg%2F800px-Meisje_met_de_parel.jpg"
               alt="维米尔《戴珍珠耳环的少女》"
             />
             <div className="artwork-caption">
@@ -270,7 +270,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
           <div className="artwork-example">
             <ArtworkImage
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg/800px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg"
+              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FJohannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg%2F800px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg"
               alt="维米尔《倒牛奶的女仆》"
             />
             <div className="artwork-caption">
@@ -312,7 +312,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/800px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F31%2FLas_Meninas%252C_by_Diego_Vel%25C3%25A1zquez%252C_from_Prado_in_Google_Earth.jpg%2F800px-Las_Meninas%252C_by_Diego_Vel%25C3%25A1zquez%252C_from_Prado_in_Google_Earth.jpg"
             alt="委拉斯开兹《宫娥》"
           />
           <div className="artwork-caption">
@@ -338,7 +338,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Ecstasy_of_Saint_Teresa_September_2015-2a.jpg/800px-Ecstasy_of_Saint_Teresa_September_2015-2a.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6b%2FEcstasy_of_Saint_Teresa_September_2015-2a.jpg%2F800px-Ecstasy_of_Saint_Teresa_September_2015-2a.jpg"
             alt="贝尼尼《圣特蕾莎的狂喜》"
           />
           <div className="artwork-caption">
@@ -410,7 +410,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fragonard%2C_The_Swing_%28detail%29_-_Getty.jpg/800px-Fragonard%2C_The_Swing_%28detail%29_-_Getty.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F8a%2FFragonard%252C_The_Swing_%2528detail%2529_-_Getty.jpg%2F800px-Fragonard%252C_The_Swing_%2528detail%2529_-_Getty.jpg"
             alt="弗拉戈纳尔《秋千》"
           />
           <div className="artwork-caption">
@@ -478,7 +478,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Jacques-Louis_David%2C_Le_Serment_des_Horaces.jpg/1280px-Jacques-Louis_David%2C_Le_Serment_des_Horaces.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F35%2FJacques-Louis_David%252C_Le_Serment_des_Horaces.jpg%2F1280px-Jacques-Louis_David%252C_Le_Serment_des_Horaces.jpg"
             alt="大卫《荷拉斯兄弟之誓》"
           />
           <div className="artwork-caption">
@@ -495,7 +495,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Death_of_Marat_by_David.jpg/800px-Death_of_Marat_by_David.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faa%2FDeath_of_Marat_by_David.jpg%2F800px-Death_of_Marat_by_David.jpg"
             alt="大卫《马拉之死》"
           />
           <div className="artwork-caption">
@@ -528,7 +528,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Jean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg/1280px-Jean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4a%2FJean_Auguste_Dominique_Ingres%252C_La_Grande_Odalisque%252C_1814.jpg%2F1280px-Jean_Auguste_Dominique_Ingres%252C_La_Grande_Odalisque%252C_1814.jpg"
             alt="安格尔《大宫女》"
           />
           <div className="artwork-caption">
@@ -583,7 +583,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg/1280px-Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5d%2FEug%25C3%25A8ne_Delacroix_-_Le_28_Juillet._La_Libert%25C3%25A9_guidant_le_peuple.jpg%2F1280px-Eug%25C3%25A8ne_Delacroix_-_Le_28_Juillet._La_Libert%25C3%25A9_guidant_le_peuple.jpg"
             alt="德拉克洛瓦《自由引导人民》"
           />
           <div className="artwork-caption">
@@ -609,7 +609,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg/800px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FCaspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg%2F800px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
             alt="弗里德里希《雾海上的漫游者》"
           />
           <div className="artwork-caption">
@@ -654,7 +654,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/1280px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F15%2FJEAN_LOUIS_TH%25C3%2589ODORE_G%25C3%2589RICAULT_-_La_Balsa_de_la_Medusa_%2528Museo_del_Louvre%252C_1818-19%2529.jpg%2F1280px-JEAN_LOUIS_TH%25C3%2589ODORE_G%25C3%2589RICAULT_-_La_Balsa_de_la_Medusa_%2528Museo_del_Louvre%252C_1818-19%2529.jpg"
             alt="席里柯《美杜莎之筏》"
           />
           <div className="artwork-caption">
@@ -698,7 +698,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg/800px-Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F82%2FFrancisco_de_Goya%252C_Saturno_devorando_a_su_hijo_%25281819-1823%2529.jpg%2F800px-Francisco_de_Goya%252C_Saturno_devorando_a_su_hijo_%25281819-1823%2529.jpg"
             alt="戈雅《农神吞噬其子》"
           />
           <div className="artwork-caption">
@@ -851,7 +851,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/1280px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1f%2FJean-Fran%25C3%25A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg%2F1280px-Jean-Fran%25C3%25A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg"
             alt="米勒《拾穗者》"
           />
           <div className="artwork-caption">

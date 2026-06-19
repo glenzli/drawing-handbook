@@ -922,7 +922,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Gu_Kaizhi_001.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F5a%2FGu_Kaizhi_001.jpg"
             alt="顾恺之《洛神赋图》局部"
           />
           <div className="artwork-caption">
@@ -1014,7 +1014,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff9%2FFan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg"
             alt="范宽《溪山行旅图》"
           />
           <div className="artwork-caption">
@@ -1042,7 +1042,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Huang_Gongwang_Fuchun_Mountains.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9a%2FHuang_Gongwang_Fuchun_Mountains.jpg"
             alt="黄公望《富春山居图》"
           />
           <div className="artwork-caption">
@@ -1070,7 +1070,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/0/07/Zhu_Da_%28Bada_Shanren%29_-_Lotus_and_Ducks_-_Google_Art_Project.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F07%2FZhu_Da_%2528Bada_Shanren%2529_-_Lotus_and_Ducks_-_Google_Art_Project.jpg"
             alt="八大山人花鸟画"
           />
           <div className="artwork-caption">
@@ -1136,7 +1136,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/2/29/Zhang_Daqian_-_Mount_Lu.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F29%2FZhang_Daqian_-_Mount_Lu.jpg"
             alt="张大千泼墨泼彩山水"
           />
           <div className="artwork-caption">
