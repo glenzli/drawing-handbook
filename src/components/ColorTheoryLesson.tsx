@@ -41,7 +41,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff5%2FLight_dispersion_conceptual_waves.gif"
+            src="/images/downloads/Light_dispersion_conceptual_waves.gif"
             alt="白光通过棱镜分散为光谱"
           />
           <div className="artwork-caption">

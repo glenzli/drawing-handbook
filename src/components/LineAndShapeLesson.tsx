@@ -914,7 +914,7 @@ export const LineAndShapeLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3a%2FAlbrecht_D%25C3%25BCrer_-_Praying_Hands%252C_1508_-_Google_Art_Project.jpg"
+              src="https://uploads0.wikiart.org/images/albrecht-durer/praying-hands-1508.jpg"
               alt="丢勒《祈祷之手》"
             />
             <div className="artwork-caption">

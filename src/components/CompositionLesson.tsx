@@ -432,7 +432,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa5%2FTsunami_by_hokusai_19th_century.jpg%2F1280px-Tsunami_by_hokusai_19th_century.jpg"
+            src="/images/downloads/1280px-Tsunami_by_hokusai_19th_century.jpg"
             alt="葛饰北斋《神奈川冲浪里》"
           />
           <div className="artwork-caption">

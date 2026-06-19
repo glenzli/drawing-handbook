@@ -321,7 +321,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb4%2FVassily_Kandinsky%252C_1913_-_Composition_7.jpg"
+            src="/images/downloads/Vassily_Kandinsky__1913_-_Composition_7.jpg"
             alt="构成第七号"
           />
           <div className="artwork-caption">
@@ -545,7 +545,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F4%2F4a%2FNo._5%252C_1948.jpg"
+            src="/images/downloads/No._5__1948.jpg"
             alt="1948年第5号"
           />
           <div className="artwork-caption">
