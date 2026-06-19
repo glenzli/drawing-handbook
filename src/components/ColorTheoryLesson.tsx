@@ -432,7 +432,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F76%2FClaude_Monet_-_Rouen_Cathedral%252C_Facade_%2528Sunset%2529.jpg%2F800px-Claude_Monet_-_Rouen_Cathedral%252C_Facade_%2528Sunset%2529.jpg"
+            src="https://uploads0.wikiart.org/images/claude-monet/rouen-cathedral-at-sunset.jpg"
             alt="莫奈《鲁昂大教堂（日落）》"
           />
           <div className="artwork-caption">
@@ -448,7 +448,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F21%2FClaude_Monet_-_Rouen_Cathedral%252C_West_Fa%25C3%25A7ade%252C_Sunlight_-_Google_Art_Project.jpg%2F800px-Claude_Monet_-_Rouen_Cathedral%252C_West_Fa%25C3%25A7ade%252C_Sunlight_-_Google_Art_Project.jpg"
+            src="https://uploads7.wikiart.org/images/claude-monet/rouen-cathedral-west-facade-sunlight-1894.jpg"
             alt="莫奈《鲁昂大教堂，西立面，阳光》"
           />
           <div className="artwork-caption">
@@ -716,7 +716,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F0%2F0a%2FMatisse-Woman-with-a-Hat.jpg"
+            src="https://uploads4.wikiart.org/images/henri-matisse/woman-with-hat-1905.jpg"
             alt="马蒂斯《戴帽子的女人》"
           />
           <div className="artwork-caption">
@@ -741,7 +741,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F5%2F5f%2FNo._61_%2528Rust_and_Blue%2529.jpg"
+            src="https://uploads3.wikiart.org/00158/images/mark-rothko/1.jpg"
             alt="罗斯科 No. 61 (Rust and Blue)"
           />
           <div className="artwork-caption">
@@ -778,7 +778,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fad%2FZhang_Daqian_-_Lofty_Scholar_Landscape.jpg%2F800px-Zhang_Daqian_-_Lofty_Scholar_Landscape.jpg"
+            src="https://images.metmuseum.org/CRDImages/as/original/DP154694.jpg"
             alt="张大千山水"
           />
           <div className="artwork-caption">
@@ -804,7 +804,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F94%2FTurner%252C_J._M._W._-_The_Fighting_T%25C3%25A9m%25C3%25A9raire_tugged_to_her_last_Berth_to_be_broken_up.jpg%2F1280px-Turner%252C_J._M._W._-_The_Fighting_T%25C3%25A9m%25C3%25A9raire_tugged_to_her_last_Berth_to_be_broken_up.jpg"
+            src="https://uploads0.wikiart.org/images/william-turner/the-fighting-temeraire-tugged-to-her-last-berth-to-be-broken-up-1839.jpg"
             alt="透纳《战舰无畏号》"
           />
           <div className="artwork-caption">

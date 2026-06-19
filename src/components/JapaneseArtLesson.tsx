@@ -149,7 +149,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4a%2FGenji_emaki_KASHIWAGI.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org/wikipedia/commons/3/35/Genji_Emaki_Kashiwagi_Ms.png"
             alt="源氏物语绘卷·柏木章段"
           />
           <div className="artwork-caption">

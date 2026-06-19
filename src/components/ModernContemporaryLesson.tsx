@@ -154,7 +154,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F4%2F4c%2FLes_Demoiselles_d%2527Avignon.jpg"
+            src="https://uploads0.wikiart.org/images/pablo-picasso/the-girls-of-avignon-1907.jpg"
             alt="亚维农少女"
           />
           <div className="artwork-caption">

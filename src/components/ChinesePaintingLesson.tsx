@@ -922,7 +922,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F5a%2FGu_Kaizhi_001.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org/wikipedia/commons/c/c9/Gu_Kaizhi_001.jpg"
             alt="顾恺之《洛神赋图》局部"
           />
           <div className="artwork-caption">

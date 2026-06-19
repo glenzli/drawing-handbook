@@ -414,7 +414,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa4%2FClaude_Monet_-_Water_Lilies_-_1906%252C_Ryerson.jpg%2F1280px-Claude_Monet_-_Water_Lilies_-_1906%252C_Ryerson.jpg"
+            src="https://wsrv.nl/?url=upload.wikimedia.org/wikipedia/commons/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg"
             alt="莫奈 - 睡莲"
           />
           <div className="artwork-caption">
