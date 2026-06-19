@@ -692,7 +692,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd7%2FMeisje_met_de_parel.jpg%2F800px-Meisje_met_de_parel.jpg"
+            src="https://uploads2.wikiart.org/images/johannes-vermeer/girl-with-a-pearl-earring-1665.jpg"
             alt="维米尔《戴珍珠耳环的少女》"
           />
           <div className="artwork-caption">
@@ -754,7 +754,7 @@ export const CompositionLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4e%2FXia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg%2F1280px-Xia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg"
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Xia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg/1280px-Xia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg"
               alt="夏圭《溪山清远图》局部"
             />
             <div className="artwork-caption">

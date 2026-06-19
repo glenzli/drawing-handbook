@@ -206,7 +206,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0f%2F1665_Girl_with_a_Pearl_Earring.jpg"
+            src="https://uploads2.wikiart.org/images/johannes-vermeer/girl-with-a-pearl-earring-1665.jpg"
             alt="维米尔，戴珍珠耳环的少女，约1665年"
           />
           <div className="artwork-caption">
@@ -507,7 +507,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3f%2FDuccio_di_Buoninsegna_-_Madonna_and_Child_%2528no._593%2529_-_Google_Art_Project.jpg"
+              src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Duccio_di_Buoninsegna_-_Madonna_and_Child_(no._593)_-_Google_Art_Project.jpg"
               alt="杜乔，圣母子，约1300年"
             />
             <div className="artwork-caption">
@@ -520,7 +520,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6a%2FRaffaello_Sanzio_-_Madonna_Sistina_-_Google_Art_Project.jpg"
+              src="https://uploads5.wikiart.org/images/raphael/sistine-madonna-1514.jpg"
               alt="拉斐尔，西斯廷圣母，约1512年"
             />
             <div className="artwork-caption">

@@ -672,7 +672,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1d%2FLaocoon_Pio-Clementino_Inv1059-1064-1067.jpg%2F800px-Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg"
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg/800px-Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg"
             alt="拉奥孔群像"
           />
           <div className="artwork-caption">
@@ -894,7 +894,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F44%2FK%25C3%25A4the_Kollwitz%252C_Selbstbildnis_%25281924%2529.jpg%2F800px-K%25C3%25A4the_Kollwitz%252C_Selbstbildnis_%25281924%2529.jpg"
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Käthe_Kollwitz,_Selbstbildnis_(1924).jpg/800px-Käthe_Kollwitz,_Selbstbildnis_(1924).jpg"
             alt="珂勒惠支自画像"
           />
           <div className="artwork-caption">

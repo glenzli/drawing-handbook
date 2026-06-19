@@ -612,7 +612,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F67%2FPaul_C%25C3%25A9zanne_-_Mont_Sainte-Victoire_-_Google_Art_Project.jpg"
+            src="https://uploads0.wikiart.org/images/paul-cezanne/mont-sainte-victoire-1895.jpg"
             alt="圣维克多山"
           />
           <div className="artwork-caption">

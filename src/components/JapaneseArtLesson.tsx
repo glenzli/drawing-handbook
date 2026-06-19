@@ -149,7 +149,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org/wikipedia/commons/3/35/Genji_Emaki_Kashiwagi_Ms.png"
+            src="https://upload.wikimedia.org/wikipedia/commons/3/35/Genji_Emaki_Kashiwagi_Ms.png"
             alt="源氏物语绘卷·柏木章段"
           />
           <div className="artwork-caption">
@@ -197,7 +197,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa4%2FChouju_sumou.jpg"
+            src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Chouju_sumou.jpg"
             alt="鸟兽人物戏画·相扑场景"
           />
           <div className="artwork-caption">
@@ -357,7 +357,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fec%2FFujinraijin-tawaraya.jpg"
+            src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Fujinraijin-tawaraya.jpg"
             alt="俵屋宗达·风神雷神图屏风"
           />
           <div className="artwork-caption">
@@ -388,7 +388,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4f%2FIrises_screen_2.jpg"
+            src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Irises_screen_2.jpg"
             alt="尾形光琳·燕子花图屏风"
           />
           <div className="artwork-caption">
@@ -535,7 +535,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4a%2FHiroshige-53-Stations-Hoeido-46-Shono-MFA-06.1152.jpg"
+            src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Hiroshige-53-Stations-Hoeido-46-Shono-MFA-06.1152.jpg"
             alt="歌川广重·东海道五十三次·�的庄野白雨"
           />
           <div className="artwork-caption">
@@ -1033,7 +1033,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc5%2FFoujita-auportrait-1929.jpg"
+            src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Foujita-auportrait-1929.jpg"
             alt="藤田嗣治自画像"
           />
           <div className="artwork-caption">

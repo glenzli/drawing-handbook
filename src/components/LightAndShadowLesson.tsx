@@ -752,7 +752,7 @@ export const LightAndShadowLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F20%2FJohannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg"
+            src="https://uploads0.wikiart.org/images/johannes-vermeer/the-milkmaid-1658.jpg"
             alt="维米尔《倒牛奶的女仆》展示窗光照明"
           />
           <div className="artwork-caption">

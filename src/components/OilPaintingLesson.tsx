@@ -926,7 +926,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd7%2FMeisje_met_de_parel.jpg"
+            src="https://uploads2.wikiart.org/images/johannes-vermeer/girl-with-a-pearl-earring-1665.jpg"
             alt="戴珍珠耳环的少女"
           />
           <div className="artwork-caption">
@@ -1018,7 +1018,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1e%2FGerhard_Richter%252C_Krems.jpg"
+            src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Gerhard_Richter,_Krems.jpg"
             alt="里希特抽象画"
           />
           <div className="artwork-caption">

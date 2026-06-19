@@ -247,7 +247,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc5%2FEdvard_Munch%252C_1893%252C_The_Scream%252C_oil%252C_tempera_and_pastel_on_cardboard%252C_91_x_73_cm%252C_National_Gallery_of_Norway.jpg"
+            src="https://uploads6.wikiart.org/images/edvard-munch/the-scream-1893(2).jpg"
             alt="呐喊"
           />
           <div className="artwork-caption">

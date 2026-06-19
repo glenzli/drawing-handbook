@@ -135,7 +135,7 @@ export const PerspectiveLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd2%2FMasaccio%252C_trinit%25C3%25A0.jpg%2F800px-Masaccio%252C_trinit%25C3%25A0.jpg"
+            src="https://uploads2.wikiart.org/images/masaccio/the-holy-trinity.jpg"
             alt="马萨乔《圣三位一体》"
           />
           <div className="artwork-caption">

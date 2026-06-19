@@ -874,7 +874,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fac%2FCreaci%25C3%25B3n_de_Ad%25C3%25A1m.jpg"
+            src="https://uploads5.wikiart.org/images/michelangelo/the-creation-of-adam-1510.jpg"
             alt="创造亚当"
           />
           <div className="artwork-caption">

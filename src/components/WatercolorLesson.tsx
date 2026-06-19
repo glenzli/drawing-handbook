@@ -1020,7 +1020,7 @@ export const WatercolorLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fen%2F8%2F8c%2FWu_Guanzhong_Erta.jpg"
+            src="https://upload.wikimedia.org/wikipedia/en/8/8c/Wu_Guanzhong_Erta.jpg"
             alt="吴冠中水彩作品"
           />
           <div className="artwork-caption">

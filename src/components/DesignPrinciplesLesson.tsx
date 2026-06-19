@@ -232,7 +232,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe0%2FCaravaggio_-_La_vocazione_di_san_Matteo.jpg%2F1280px-Caravaggio_-_La_vocazione_di_san_Matteo.jpg"
+            src="https://uploads1.wikiart.org/00340/images/caravaggio/the-callinf-of-saint-matthew.jpg"
             alt="卡拉瓦乔 - 圣马太蒙召"
           />
           <div className="artwork-caption">
@@ -570,7 +570,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F07%2F%25E9%25A9%25AC%25E8%25BF%259C_%25E5%25AF%2592%25E6%25B1%259F%25E7%258B%25AC%25E9%2592%2593%25E5%259B%25BE.jpg"
+            src="https://upload.wikimedia.org/wikipedia/commons/0/07/马远_寒江独钓图.jpg"
             alt="马远 - 寒江独钓图"
           />
           <div className="artwork-caption">
@@ -898,7 +898,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://wsrv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff7%2FShitao-autoportrait.jpg%2F800px-Shitao-autoportrait.jpg"
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Shitao-autoportrait.jpg/800px-Shitao-autoportrait.jpg"
             alt="石涛自画像"
           />
           <div className="artwork-caption">
