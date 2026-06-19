@@ -1,6 +1,7 @@
 import React from 'react';
 import { ColorWheel } from './ColorWheel';
 import { ColorMixer } from './ColorMixer';
+import { ArtworkImage } from './ArtworkImage';
 
 export const ColorTheoryLesson: React.FC = () => {
   return (
@@ -39,7 +40,7 @@ export const ColorTheoryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Light_dispersion_conceptual_waves.gif"
             alt="白光通过棱镜分散为光谱"
           />
@@ -227,7 +228,7 @@ export const ColorTheoryLesson: React.FC = () => {
         <h2 className="lesson-section-title">三、色轮 (The Color Wheel)</h2>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/color_wheel_diagram.png"
             alt="12色色轮"
             className="artwork-img"
@@ -397,7 +398,7 @@ export const ColorTheoryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/color_temperature_contrast.png"
             alt="色彩冷暖示意图"
             className="artwork-img"
@@ -430,7 +431,7 @@ export const ColorTheoryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Claude_Monet_-_Rouen_Cathedral%2C_Facade_%28Sunset%29.jpg/800px-Claude_Monet_-_Rouen_Cathedral%2C_Facade_%28Sunset%29.jpg"
             alt="莫奈《鲁昂大教堂（日落）》"
           />
@@ -446,7 +447,7 @@ export const ColorTheoryLesson: React.FC = () => {
         </div>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Claude_Monet_-_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight_-_Google_Art_Project.jpg/800px-Claude_Monet_-_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight_-_Google_Art_Project.jpg"
             alt="莫奈《鲁昂大教堂，西立面，阳光》"
           />
@@ -492,7 +493,7 @@ export const ColorTheoryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg/1280px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg"
             alt="修拉《大碗岛的星期日下午》"
           />
@@ -714,7 +715,7 @@ export const ColorTheoryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/0/0a/Matisse-Woman-with-a-Hat.jpg"
             alt="马蒂斯《戴帽子的女人》"
           />
@@ -739,7 +740,7 @@ export const ColorTheoryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/5/5f/No._61_%28Rust_and_Blue%29.jpg"
             alt="罗斯科 No. 61 (Rust and Blue)"
           />
@@ -776,7 +777,7 @@ export const ColorTheoryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Zhang_Daqian_-_Lofty_Scholar_Landscape.jpg/800px-Zhang_Daqian_-_Lofty_Scholar_Landscape.jpg"
             alt="张大千山水"
           />
@@ -802,7 +803,7 @@ export const ColorTheoryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken_up.jpg/1280px-Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken_up.jpg"
             alt="透纳《战舰无畏号》"
           />

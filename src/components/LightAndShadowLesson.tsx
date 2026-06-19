@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 export const LightAndShadowLesson: React.FC = () => {
   return (
@@ -222,7 +223,7 @@ export const LightAndShadowLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
             alt="伦勃朗自画像展示经典的伦勃朗光照明"
           />
@@ -360,7 +361,7 @@ export const LightAndShadowLesson: React.FC = () => {
         </div>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/five_values_sphere.png"
             alt="球体明暗五调子示意"
             className="artwork-img"
@@ -468,7 +469,7 @@ export const LightAndShadowLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/6/60/Claude_Monet_-_Meules_%281890%29.jpg"
             alt="莫奈《干草堆》系列展示不同光线下的色彩变化"
           />
@@ -626,7 +627,7 @@ export const LightAndShadowLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/chiaroscuro_lighting.png"
             alt="明暗对照法"
             className="artwork-img"
@@ -667,7 +668,7 @@ export const LightAndShadowLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/4/48/The_Calling_of_Saint_Matthew-Caravaggo_%281599-1600%29.jpg"
             alt="卡拉瓦乔《圣马太蒙召》展示暗色主义光影"
           />
@@ -699,7 +700,7 @@ export const LightAndShadowLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/6/63/Georges_de_La_Tour_-_The_Penitent_Magdalen_-_Google_Art_Project.jpg"
             alt="乔治·德·拉·图尔《忏悔的抹大拉》烛光场景"
           />
@@ -724,7 +725,7 @@ export const LightAndShadowLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/5/5a/The_Night_Watch_-_HD.jpg"
             alt="伦勃朗《夜巡》展示戏剧性群像光影"
           />
@@ -750,7 +751,7 @@ export const LightAndShadowLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg"
             alt="维米尔《倒牛奶的女仆》展示窗光照明"
           />

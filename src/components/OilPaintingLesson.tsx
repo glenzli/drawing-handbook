@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 export const OilPaintingLesson: React.FC = () => {
   return (
@@ -43,7 +44,7 @@ export const OilPaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg"
             alt="阿尔诺芬尼夫妇像"
           />
@@ -438,7 +439,7 @@ export const OilPaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Strolling_along_the_Seashore_-_Google_Art_Project.jpg"
             alt="索罗拉 海边漫步"
           />
@@ -550,7 +551,7 @@ export const OilPaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/oil_painting_techniques.png"
             alt="四种油画技法"
             className="artwork-img"
@@ -892,7 +893,7 @@ export const OilPaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
             alt="伦勃朗自画像"
           />
@@ -924,7 +925,7 @@ export const OilPaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Meisje_met_de_parel.jpg"
             alt="戴珍珠耳环的少女"
           />
@@ -956,7 +957,7 @@ export const OilPaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
             alt="星月夜"
           />
@@ -983,7 +984,7 @@ export const OilPaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Boys_on_the_Beach_-_Google_Art_Project.jpg"
             alt="索罗拉 海滩上的男孩"
           />
@@ -1016,7 +1017,7 @@ export const OilPaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Gerhard_Richter%2C_Krems.jpg"
             alt="里希特抽象画"
           />

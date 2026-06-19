@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 export const HowToReadPaintingLesson: React.FC = () => {
   return (
@@ -204,7 +205,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">3.2 形式分析实例：维米尔《戴珍珠耳环的少女》</h3>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/0/0f/1665_Girl_with_a_Pearl_Earring.jpg"
             alt="维米尔，戴珍珠耳环的少女，约1665年"
           />
@@ -303,7 +304,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">4.1 潘诺夫斯基的三个层次</h3>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/panofsky_iconography.png"
             alt="潘诺夫斯基图像学三层次"
             className="artwork-img"
@@ -339,7 +340,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
             alt="波提切利，维纳斯的诞生，约1485年"
           />
@@ -444,7 +445,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">5.2 经典案例：毕加索《格尔尼卡》</h3>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/7/74/Guernica.jpg"
             alt="毕加索，格尔尼卡，1937年"
           />
@@ -505,7 +506,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
 
         <div className="artwork-grid">
           <div className="artwork-example">
-            <img
+            <ArtworkImage
               src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Duccio_di_Buoninsegna_-_Madonna_and_Child_%28no._593%29_-_Google_Art_Project.jpg"
               alt="杜乔，圣母子，约1300年"
             />
@@ -518,7 +519,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
             </div>
           </div>
           <div className="artwork-example">
-            <img
+            <ArtworkImage
               src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Raffaello_Sanzio_-_Madonna_Sistina_-_Google_Art_Project.jpg"
               alt="拉斐尔，西斯廷圣母，约1512年"
             />
@@ -688,7 +689,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/5/5a/The_Night_Watch_-_HD.jpg"
             alt="伦勃朗，夜巡，1642年"
           />

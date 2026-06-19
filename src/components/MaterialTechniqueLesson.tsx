@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 export const MaterialTechniqueLesson: React.FC = () => {
   return (
@@ -263,7 +264,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Rembrandt_-_The_Jewish_Bride_%28detail%29.jpg"
             alt="犹太新娘（局部）"
           />
@@ -288,7 +289,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Turner_-_The_Blue_Rigi%2C_Sunrise.jpg"
             alt="蓝色瑞吉山，日出"
           />
@@ -553,7 +554,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
         </ul>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/c/c2/Guo_Xi_-_Early_Spring_%28large%29.jpg"
             alt="早春图"
           />
@@ -647,7 +648,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
         </ul>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg"
             alt="睡莲"
           />
@@ -872,7 +873,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Creaci%C3%B3n_de_Ad%C3%A1m.jpg"
             alt="创造亚当"
           />

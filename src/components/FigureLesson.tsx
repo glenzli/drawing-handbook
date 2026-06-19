@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 /**
  * Chapter 7 — 人体与动态 (Figure & Gesture)
@@ -43,7 +44,7 @@ export const FigureLesson: React.FC = () => {
         <h2 className="lesson-section-title">一、人体比例</h2>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/human_proportions.png"
             alt="人体比例·八头身"
             className="artwork-img"
@@ -123,7 +124,7 @@ export const FigureLesson: React.FC = () => {
         </ul>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Da_Vinci_Vitruve_Luc_Viatour.jpg/800px-Da_Vinci_Vitruve_Luc_Viatour.jpg"
             alt="达·芬奇《维特鲁威人》"
           />
@@ -562,7 +563,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/%27David%27_by_Michelangelo_Fir_JBU013.jpg/800px-%27David%27_by_Michelangelo_Fir_JBU013.jpg"
             alt="米开朗基罗《大卫》"
           />
@@ -581,7 +582,7 @@ export const FigureLesson: React.FC = () => {
         </div>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/1280px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg"
             alt="米开朗基罗《创造亚当》"
           />
@@ -737,7 +738,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/gesture_action_line.png"
             alt="动态线与重心"
             className="artwork-img"
@@ -956,7 +957,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/face_proportions.png"
             alt="三庭五眼面部比例"
             className="artwork-img"
@@ -1081,7 +1082,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Edgar_Degas_-_The_Star_-_Google_Art_Project.jpg/800px-Edgar_Degas_-_The_Star_-_Google_Art_Project.jpg"
             alt="德加《舞台上的舞者》"
           />
@@ -1114,7 +1115,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg/800px-Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
             alt="席勒《手持酸浆果的自画像》"
           />
@@ -1162,7 +1163,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Liang_Kai-Immortal_in_Splashed_Ink.jpg"
             alt="梁楷《泼墨仙人图》"
           />

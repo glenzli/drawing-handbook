@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 /**
  * Chapter 17 — 日本美术与东西方交汇
@@ -147,7 +148,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Genji_emaki_KASHIWAGI.jpg"
             alt="源氏物语绘卷·柏木章段"
           />
@@ -195,7 +196,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Chouju_sumou.jpg"
             alt="鸟兽人物戏画·相扑场景"
           />
@@ -257,7 +258,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Pine_Trees.jpg"
             alt="长谷川等伯·松林图屏风"
           />
@@ -355,7 +356,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Fujinraijin-tawaraya.jpg"
             alt="俵屋宗达·风神雷神图屏风"
           />
@@ -386,7 +387,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Irises_screen_2.jpg"
             alt="尾形光琳·燕子花图屏风"
           />
@@ -495,7 +496,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Tsunami_by_hokusai_19th_century.jpg"
             alt="葛饰北斋·神奈川冲浪里"
           />
@@ -533,7 +534,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Hiroshige-53-Stations-Hoeido-46-Shono-MFA-06.1152.jpg"
             alt="歌川广重·东海道五十三次·�的庄野白雨"
           />
@@ -575,7 +576,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Toshusai_Sharaku-_Otani_Oniji%2C_1794.jpg"
             alt="东洲斋写乐·三代目大谷�的鬼次の江戸兵衛"
           />
@@ -713,7 +714,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Van_Gogh_-_Blossoming_Plum_Tree_%28after_Hiroshige%29_-_Google_Art_Project.jpg"
             alt="梵高临摹广重·龟户梅屋铺"
           />
@@ -1031,7 +1032,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Foujita-auportrait-1929.jpg"
             alt="藤田嗣治自画像"
           />

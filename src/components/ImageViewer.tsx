@@ -1,5 +1,6 @@
 import React, { useRef, useState, useCallback } from 'react';
 import { ZoomIn, ZoomOut, RotateCcw } from 'lucide-react';
+import { ArtworkImage } from './ArtworkImage';
 
 interface ImageViewerProps {
   src: string;
@@ -61,7 +62,7 @@ export const ImageViewer: React.FC<ImageViewerProps> = ({
       onPointerUp={handlePointerUp}
       onPointerLeave={handlePointerUp}
     >
-      <img
+      <ArtworkImage
         src={src}
         alt={alt}
         style={{

@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 export const ModernContemporaryLesson: React.FC = () => {
   return (
@@ -59,7 +60,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/f/fb/Woman_with_a_Hat_by_Henri_Matisse%2C_1905.jpg"
             alt="戴帽子的女人"
           />
@@ -83,7 +84,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/a/a7/Henri_Matisse_-_La_danse.jpg"
             alt="舞蹈"
           />
@@ -152,7 +153,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/4/4c/Les_Demoiselles_d%27Avignon.jpg"
             alt="亚维农少女"
           />
@@ -199,7 +200,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/7/74/Guernica_%28Picasso%29.jpg"
             alt="格尔尼卡"
           />
@@ -245,7 +246,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg"
             alt="呐喊"
           />
@@ -319,7 +320,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Vassily_Kandinsky%2C_1913_-_Composition_7.jpg"
             alt="构成第七号"
           />
@@ -365,7 +366,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/5/57/Malevich.black-square.jpg"
             alt="黑色正方形"
           />
@@ -439,7 +440,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg"
             alt="记忆的永恒"
           />
@@ -489,7 +490,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/1/1e/Frida_Kahlo_%28self_portrait%29.jpg"
             alt="弗里达·卡罗自画像"
           />
@@ -543,7 +544,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/4/4a/No._5%2C_1948.jpg"
             alt="1948年第5号"
           />
@@ -625,7 +626,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/7/7e/Campbell%27s_Soup_Cans_MOMA_reduced_80%25.jpg"
             alt="金宝汤罐头"
           />
@@ -732,7 +733,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Spiral-jetty-from-rozel-point.png"
             alt="螺旋堤"
           />

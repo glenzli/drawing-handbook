@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 /**
  * Chapter 2 — 透视原理 (Perspective)
@@ -46,7 +47,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Tomb_of_Nebamun.jpg/1280px-Tomb_of_Nebamun.jpg"
             alt="内巴蒙墓室壁画中的宴饮场景"
           />
@@ -133,7 +134,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Masaccio%2C_trinit%C3%A0.jpg/800px-Masaccio%2C_trinit%C3%A0.jpg"
             alt="马萨乔《圣三位一体》"
           />
@@ -302,7 +303,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/one_point_perspective.png"
             alt="一点透视示意图"
             className="artwork-img"
@@ -340,7 +341,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg/1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
             alt="达·芬奇《最后的晚餐》"
           />
@@ -370,7 +371,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/1280px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
             alt="拉斐尔《雅典学派》"
           />
@@ -411,7 +412,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/two_point_perspective.png"
             alt="两点透视示意图"
             className="artwork-img"
@@ -494,7 +495,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/three_point_perspective.png"
             alt="三点透视示意图"
             className="artwork-img"
@@ -520,7 +521,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/three_point_perspective_bird.png"
             alt="三点透视俯视示意图"
             className="artwork-img"
@@ -570,7 +571,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/atmospheric_perspective.png"
             alt="大气透视示意图"
             className="artwork-img"
@@ -626,7 +627,7 @@ export const PerspectiveLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">6.3 大师范例：《岩间圣母》</h3>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Leonardo_da_Vinci_-_Virgin_of_the_Rocks_%28Louvre%29.jpg/800px-Leonardo_da_Vinci_-_Virgin_of_the_Rocks_%28Louvre%29.jpg"
             alt="达·芬奇《岩间圣母》（卢浮宫版本）"
           />
@@ -732,7 +733,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/scattered_perspective_scroll.png"
             alt="散点透视示意图"
             className="artwork-img"
@@ -769,7 +770,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Along_the_River_During_the_Qingming_Festival_%28Partial%29.jpg/1280px-Along_the_River_During_the_Qingming_Festival_%28Partial%29.jpg"
             alt="清明上河图（局部）"
           />
@@ -917,7 +918,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Giovanni_Battista_Piranesi_-_Le_Carceri_d%27Invenzione_-_Second_Edition_-_1761_-_07_-_The_Drawbridge.jpg/800px-Giovanni_Battista_Piranesi_-_Le_Carceri_d%27Invenzione_-_Second_Edition_-_1761_-_07_-_The_Drawbridge.jpg"
             alt="皮拉内西《虚构的监狱》之吊桥"
           />
@@ -952,7 +953,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/a/a3/Escher%27s_Relativity.jpg"
             alt="埃舍尔《相对性》"
           />
@@ -989,7 +990,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Canaletto_-_The_Grand_Canal_and_the_Church_of_the_Salute.jpg/1280px-Canaletto_-_The_Grand_Canal_and_the_Church_of_the_Salute.jpg"
             alt="卡纳莱托《大运河与安康圣母教堂》"
           />

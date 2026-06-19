@@ -1,5 +1,6 @@
 import React from 'react';
 import { CompositionOverlay } from './CompositionOverlay';
+import { ArtworkImage } from './ArtworkImage';
 
 export const CompositionLesson: React.FC = () => {
   return (
@@ -145,7 +146,7 @@ export const CompositionLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">2.4 三分法在经典画作中的体现</h3>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Johannes_Vermeer_-_The_Milkmaid_-_Google_Art_Project.jpg/800px-Johannes_Vermeer_-_The_Milkmaid_-_Google_Art_Project.jpg"
             alt="维米尔《倒牛奶的女仆》"
           />
@@ -236,7 +237,7 @@ export const CompositionLesson: React.FC = () => {
         <h2 className="lesson-section-title">四、对称与不对称平衡 (Symmetry & Asymmetric Balance)</h2>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/composition_balance.png"
             alt="构图的对称与不对称平衡"
             className="artwork-img"
@@ -255,7 +256,7 @@ export const CompositionLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Raffaello_Sanzio_-_The_School_of_Athens_-_Google_Art_Project_edit.jpg/1280px-Raffaello_Sanzio_-_The_School_of_Athens_-_Google_Art_Project_edit.jpg"
             alt="拉斐尔《雅典学院》"
           />
@@ -430,7 +431,7 @@ export const CompositionLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">5.4 案例：《神奈川冲浪里》的视觉动线</h3>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg"
             alt="葛饰北斋《神奈川冲浪里》"
           />
@@ -457,7 +458,7 @@ export const CompositionLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/composition_rules.png"
             alt="六种经典构图模式"
             className="artwork-img"
@@ -645,7 +646,7 @@ export const CompositionLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">7.4 德加：摄影术对构图的革命</h3>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Edgar_Degas_-_L%27Absinthe_-_Google_Art_Project.jpg/800px-Edgar_Degas_-_L%27Absinthe_-_Google_Art_Project.jpg"
             alt="德加《苦艾酒》"
           />
@@ -690,7 +691,7 @@ export const CompositionLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Meisje_met_de_parel.jpg/800px-Meisje_met_de_parel.jpg"
             alt="维米尔《戴珍珠耳环的少女》"
           />
@@ -735,7 +736,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-grid">
           <div className="artwork-example">
-            <img
+            <ArtworkImage
               src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Ma_Yuan_-_Water_Album_-_The_Yellow_River_Breaches_its_Course.jpg/800px-Ma_Yuan_-_Water_Album_-_The_Yellow_River_Breaches_its_Course.jpg"
               alt="马远《水图》之一"
             />
@@ -752,7 +753,7 @@ export const CompositionLesson: React.FC = () => {
             </div>
           </div>
           <div className="artwork-example">
-            <img
+            <ArtworkImage
               src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Xia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg/1280px-Xia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg"
               alt="夏圭《溪山清远图》局部"
             />
@@ -792,7 +793,7 @@ export const CompositionLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/The_Calling_of_Saint_Matthew-Caravaggo_%281599-1600%29.jpg/1280px-The_Calling_of_Saint_Matthew-Caravaggo_%281599-1600%29.jpg"
             alt="卡拉瓦乔《圣马太蒙召》"
           />

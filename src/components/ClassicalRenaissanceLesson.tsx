@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 /**
  * Chapter 12 — 古典到文艺复兴 (Classical to Renaissance)
@@ -81,7 +82,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Venus_de_Milo_Louvre_Ma399_n4.jpg/800px-Venus_de_Milo_Louvre_Ma399_n4.jpg"
             alt="米洛的维纳斯，约前130-100年，大理石雕塑"
           />
@@ -155,7 +156,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Pompeii_-_Villa_dei_Misteri_-_Megalography.jpg/1280px-Pompeii_-_Villa_dei_Misteri_-_Megalography.jpg"
             alt="庞贝秘仪庄园壁画"
           />
@@ -287,7 +288,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </ol>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Deesis_mosaic_Hagia_Sophia.jpg/1280px-Deesis_mosaic_Hagia_Sophia.jpg"
             alt="圣索菲亚大教堂的基督像镶嵌画（Deesis Mosaic）"
           />
@@ -325,7 +326,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/KellsFol034rChiRhoMonworogram.jpg/800px-KellsFol034rChiRhoMonworogram.jpg"
             alt="凯尔斯书中Chi Rho页"
           />
@@ -366,7 +367,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Chartres_-_Vitrail_de_la_Vie_de_saint_Eustache.jpg/550px-Chartres_-_Vitrail_de_la_Vie_de_saint_Eustache.jpg"
             alt="沙特尔大教堂彩色玻璃窗"
           />
@@ -450,7 +451,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Giotto_-_Scrovegni_-_-36-_-_Lamentation_%28The_Mourning_of_Christ%29.jpg/1280px-Giotto_-_Scrovegni_-_-36-_-_Lamentation_%28The_Mourning_of_Christ%29.jpg"
             alt="乔托《哀悼基督》"
           />
@@ -503,7 +504,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Masaccio%2C_trinit%C3%A0.jpg/600px-Masaccio%2C_trinit%C3%A0.jpg"
             alt="马萨乔《圣三位一体》"
           />
@@ -541,7 +542,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/1280px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
             alt="波提切利《维纳斯的诞生》"
           />
@@ -607,7 +608,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-grid">
           <div className="artwork-example">
-            <img
+            <ArtworkImage
               src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/800px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"
               alt="列奥纳多·达·芬奇《蒙娜丽莎》"
             />
@@ -625,7 +626,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
             </div>
           </div>
           <div className="artwork-example">
-            <img
+            <ArtworkImage
               src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg/1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
               alt="列奥纳多·达·芬奇《最后的晚餐》"
             />
@@ -659,7 +660,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Creaci%C3%B3n_de_Ad%C3%A1m.jpg/1280px-Creaci%C3%B3n_de_Ad%C3%A1m.jpg"
             alt="米开朗基罗《创造亚当》"
           />
@@ -698,7 +699,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/1280px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
             alt="拉斐尔《雅典学院》"
           />
@@ -808,7 +809,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg/800px-Van_Eyck_-_Arnolfini_Portrait.jpg"
             alt="扬·凡·艾克《阿尔诺芬尼夫妇像》"
           />
@@ -843,7 +844,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-grid">
           <div className="artwork-example">
-            <img
+            <ArtworkImage
               src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/D%C3%BCrer%27s_Rhinoceros%2C_1515.jpg/1280px-D%C3%BCrer%27s_Rhinoceros%2C_1515.jpg"
               alt="丢勒《犀牛》"
             />
@@ -861,7 +862,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
             </div>
           </div>
           <div className="artwork-example">
-            <img
+            <ArtworkImage
               src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/D%C3%BCrer_Melencolia_I.jpg/800px-D%C3%BCrer_Melencolia_I.jpg"
               alt="丢勒《忧郁 I》"
             />
@@ -895,7 +896,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/El_jard%C3%ADn_de_las_Delicias%2C_de_El_Bosco.jpg/1280px-El_jard%C3%ADn_de_las_Delicias%2C_de_El_Bosco.jpg"
             alt="博斯《人间乐园》三联画"
           />
@@ -923,7 +924,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg"
             alt="勃鲁盖尔《雪中猎人》"
           />

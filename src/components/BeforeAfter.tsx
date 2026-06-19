@@ -1,5 +1,6 @@
 import { useRef, useState, useCallback } from 'react';
 import { MoveHorizontal } from 'lucide-react';
+import { ArtworkImage } from './ArtworkImage';
 
 interface BeforeAfterProps {
   beforeSrc: string;
@@ -55,7 +56,7 @@ export const BeforeAfter: React.FC<BeforeAfterProps> = ({
       onPointerLeave={handlePointerUp}
     >
       {/* After image (full background) */}
-      <img
+      <ArtworkImage
         src={afterSrc}
         alt={afterLabel}
         style={{ width: '100%', height: '100%', objectFit: 'cover' }}
@@ -66,7 +67,7 @@ export const BeforeAfter: React.FC<BeforeAfterProps> = ({
         className="before-after-overlay"
         style={{ width: `${position}%` }}
       >
-        <img
+        <ArtworkImage
           src={beforeSrc}
           alt={beforeLabel}
           style={{

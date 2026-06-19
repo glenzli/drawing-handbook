@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 /**
  * Chapter 1 — 线条与形状 (Line & Shape)
@@ -112,7 +113,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg"
             alt="法国拉斯科洞穴壁画"
           />
@@ -664,7 +665,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/negative_space_rubin.png"
             alt="正负形示意图"
             className="artwork-img"
@@ -693,7 +694,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/7/74/Cup_or_faces_paradox.svg"
             alt="鲁宾之壶——经典的图底关系错觉图"
           />
@@ -788,7 +789,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/2/2e/La_danse_%28I%29_by_Matisse.jpg"
             alt="马蒂斯《舞蹈》"
           />
@@ -825,7 +826,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
             alt="席勒自画像"
           />
@@ -861,7 +862,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Eighty_seven_celestials_%28partial%29.jpg"
             alt="八十七神仙卷（局部），传吴道子风格"
           />
@@ -897,7 +898,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="artwork-grid">
           <div className="artwork-example">
-            <img
+            <ArtworkImage
               src="https://upload.wikimedia.org/wikipedia/commons/b/bc/The_Rhinoceros_%28NGA_1964.8.697%29_enhanced.png"
               alt="丢勒《犀牛》"
             />
@@ -912,7 +913,7 @@ export const LineAndShapeLesson: React.FC = () => {
             </div>
           </div>
           <div className="artwork-example">
-            <img
+            <ArtworkImage
               src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg"
               alt="丢勒《祈祷之手》"
             />

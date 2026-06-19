@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 /**
  * Chapter 11 — 中国画 (Chinese Painting)
@@ -306,7 +307,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/ink_five_tones.png"
             alt="墨分五色"
             className="artwork-img"
@@ -920,7 +921,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Gu_Kaizhi_001.jpg"
             alt="顾恺之《洛神赋图》局部"
           />
@@ -1012,7 +1013,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">9.1 范宽：《溪山行旅图》</h3>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg"
             alt="范宽《溪山行旅图》"
           />
@@ -1040,7 +1041,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">9.2 黄公望：《富春山居图》</h3>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Huang_Gongwang_Fuchun_Mountains.jpg"
             alt="黄公望《富春山居图》"
           />
@@ -1068,7 +1069,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">9.3 八大山人：孤愤与禅意</h3>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/0/07/Zhu_Da_%28Bada_Shanren%29_-_Lotus_and_Ducks_-_Google_Art_Project.jpg"
             alt="八大山人花鸟画"
           />
@@ -1134,7 +1135,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/2/29/Zhang_Daqian_-_Mount_Lu.jpg"
             alt="张大千泼墨泼彩山水"
           />

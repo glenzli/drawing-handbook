@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArtworkImage } from './ArtworkImage';
 
 export const WatercolorLesson: React.FC = () => {
   return (
@@ -522,7 +523,7 @@ export const WatercolorLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="/images/watercolor_techniques.png"
             alt="六种水彩基本技法"
             className="artwork-img"
@@ -921,7 +922,7 @@ export const WatercolorLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Turner_-_The_Blue_Rigi%2C_Sunrise.jpg/1280px-Turner_-_The_Blue_Rigi%2C_Sunrise.jpg"
             alt="透纳《蓝色里基山：日出》水彩画"
           />
@@ -946,7 +947,7 @@ export const WatercolorLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/John_Singer_Sargent_-_The_Fountain%2C_Villa_Torlonia%2C_Frascati%2C_Italy_-_Google_Art_Project.jpg/1280px-John_Singer_Sargent_-_The_Fountain%2C_Villa_Torlonia%2C_Frascati%2C_Italy_-_Google_Art_Project.jpg"
             alt="萨金特《托洛尼亚别墅的喷泉》水彩画"
           />
@@ -970,7 +971,7 @@ export const WatercolorLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Winslow_Homer_-_Sloop%2C_Nassau.jpg/1280px-Winslow_Homer_-_Sloop%2C_Nassau.jpg"
             alt="霍默《拿骚的单桅帆船》水彩画"
           />
@@ -994,7 +995,7 @@ export const WatercolorLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/commons/3/30/Andrew_Wyeth_-_Christina%27s_World.jpg"
             alt="怀斯《克里斯蒂娜的世界》"
           />
@@ -1018,7 +1019,7 @@ export const WatercolorLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <img
+          <ArtworkImage
             src="https://upload.wikimedia.org/wikipedia/en/8/8c/Wu_Guanzhong_Erta.jpg"
             alt="吴冠中水彩作品"
           />
