@@ -496,8 +496,8 @@ export const PerspectiveLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="/images/three_point_perspective.png"
-            alt="三点透视示意图"
+            src="/images/three_point_perspective_worm.png"
+            alt="三点透视仰视示意图（蛙眼视角）"
             className="artwork-img"
             loading="lazy"
           />
