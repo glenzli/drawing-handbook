@@ -37,9 +37,17 @@ export const ArtworkImage: React.FC<ArtworkImageProps> = ({ src, alt = '', class
     );
   }
 
+  let finalSrc = src;
+  // If the src is an absolute path from the root (e.g. "/images/..."), prepend the Vite BASE_URL
+  if (src && src.startsWith('/') && !src.startsWith('//')) {
+    const base = import.meta.env.BASE_URL || '/';
+    // Remove the leading slash from src so it doesn't double up with the trailing slash of BASE_URL
+    finalSrc = `${base}${src.slice(1)}`;
+  }
+
   return (
     <img
-      src={src}
+      src={finalSrc}
       alt={alt}
       className={className}
       onError={() => setHasError(true)}
