@@ -22,7 +22,6 @@ const PERSPECTIVE_TYPES: { id: PerspectiveType; label: string; description: stri
 
 export const PerspectiveOverlay: React.FC<PerspectiveOverlayProps> = ({
   imageSrc,
-  imageAlt: _imageAlt = '',
   width = 700,
   height = 450,
 }) => {

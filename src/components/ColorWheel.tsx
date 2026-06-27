@@ -107,7 +107,7 @@ export const ColorWheel: React.FC<ColorWheelProps> = ({
     ctx.fillStyle = '#6b6866';
     ctx.font = `400 ${size * 0.042}px "Inter", sans-serif`;
     ctx.fillText(`${hue}°`, cx, cy + 14);
-  }, [hue, saturation, lightness, size, activeRelation, relatedHues, showRelationships]);
+  }, [hue, saturation, lightness, size, relatedHues, showRelationships]);
 
   useEffect(() => {
     drawWheel();

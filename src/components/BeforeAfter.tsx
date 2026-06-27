@@ -71,7 +71,7 @@ export const BeforeAfter: React.FC<BeforeAfterProps> = ({
           src={beforeSrc}
           alt={beforeLabel}
           style={{
-            width: containerRef.current ? containerRef.current.offsetWidth : '100%',
+            width: `${10000 / Math.max(position, 1)}%`,
             height: '100%',
             objectFit: 'cover',
           }}

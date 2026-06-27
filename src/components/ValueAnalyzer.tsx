@@ -8,7 +8,6 @@ interface ValueAnalyzerProps {
 
 export const ValueAnalyzer: React.FC<ValueAnalyzerProps> = ({
   imageSrc,
-  imageAlt: _imageAlt = '分析图像',
 }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const histCanvasRef = useRef<HTMLCanvasElement>(null);
@@ -69,7 +68,7 @@ export const ValueAnalyzer: React.FC<ValueAnalyzerProps> = ({
     const pixels = data.data;
 
     for (let i = 0; i < pixels.length; i += 4) {
-      let r = pixels[i], g = pixels[i + 1], b = pixels[i + 2];
+      const r = pixels[i], g = pixels[i + 1], b = pixels[i + 2];
 
       if (showGrayscale || posterize) {
         let lum = rgbToLuminance(r, g, b);

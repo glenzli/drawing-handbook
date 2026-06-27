@@ -1,73 +1,83 @@
-# React + TypeScript + Vite
+# 绘画基础手册
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+一本面向美术初学者和自学者的交互式绘画知识手册。
 
-Currently, two official plugins are available:
+它把绘画入门中容易散落的知识整理成一条清晰路径：从线条、形体、透视、光影、色彩开始，逐步进入构图、人体、常见画种、中西方美术史和艺术鉴赏方法。目标不是替代画室训练，而是提供一份可以随时查阅、反复回看的基础知识地图。
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+在线访问：[https://glenzli.github.io/drawing-handbook/](https://glenzli.github.io/drawing-handbook/)
 
-## React Compiler
+![绘画基础手册预览](docs/readme-preview.jpg)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 适合谁
 
-## Expanding the ESLint configuration
+- 刚开始学画，希望先建立完整知识框架的人。
+- 自学绘画、设计、插画或艺术史时，需要一份系统参考的人。
+- 看画时想理解“为什么这样画”“画面好在哪里”的读者。
+- 想复习透视、光影、色彩、构图等基础概念的创作者。
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 内容体系
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+手册按 6 篇、20 章组织：
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+| 篇章 | 主题 |
+| --- | --- |
+| 造型基础 | 线条与形状、透视原理、光影与明暗、色彩理论 |
+| 构图与设计 | 构图法则、视觉设计原理、人体与动态 |
+| 画种与媒介 | 素描、水彩、油画与丙烯、中国画 |
+| 西方美术史流派 | 古典到文艺复兴、巴洛克到浪漫主义、印象派与后印象派、现代主义与当代 |
+| 东方美术史 | 中国美术史、日本美术与东西方交汇 |
+| 鉴赏方法论 | 如何读一幅画、材料与技法鉴别、美术术语词典 |
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 交互内容
+
+除了文字和图例，手册还包含一些用于理解概念的小工具：
+
+- 色轮与色彩关系：观察互补色、类似色、三角色等配色结构。
+- 调色模拟器：用常见颜料名模拟两种颜色混合后的变化。
+- 透视辅助线：在图像上理解视平线、灭点和透视网格。
+- 构图叠加分析：查看三分法、黄金分割、对角线、三角形等构图骨架。
+- 明暗分析器：把图像转为灰度或色阶，观察黑白灰结构。
+- 前后对比滑块：用于比较图像处理、结构分析或示例变化。
+
+## 阅读建议
+
+如果你是零基础，可以按章节顺序阅读，先掌握造型基础，再进入构图、媒介和艺术史。
+
+如果你已经有绘画经验，可以把它当作索引式手册：遇到具体问题时直接查对应章节，例如“透视怎么判断”“画面为什么显得散”“冷暖色到底怎么用”。
+
+如果你主要想提升看画能力，可以优先阅读“西方美术史流派”“东方美术史”和“鉴赏方法论”三部分，再回到前面的造型与色彩章节补基础。
+
+## 内容维护
+
+课程目录数据在 `src/lib/curriculum.ts`，每个章节内容在 `src/components/*Lesson.tsx`。新增或调整内容时，优先保持章节结构清楚、图片来源稳定、术语解释简明。
+
+图片资源主要放在 `public/images/`。外部图片链接可以用下面的命令做可达性检查：
+
+```bash
+npm run check:images
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+历史上用于批量下载、修复代理地址、替换图片组件的一次性迁移脚本已经清理；当前只保留可重复使用的外链检查脚本。
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 本地运行
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
+
+本地开发地址通常类似：
+
+```text
+http://localhost:5173/drawing-handbook/
+```
+
+常用维护命令：
+
+```bash
+npm run build
+npm run lint
+npm run preview
+```
+
+项目基于 React、TypeScript 和 Vite 构建，并通过 GitHub Pages 自动部署。若仓库名或 Pages 路径变化，需要同步调整 `vite.config.ts` 中的 `base`。
