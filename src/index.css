@@ -422,10 +422,11 @@ body {
   display: flex;
   align-items: center;
   padding: var(--space-sm) var(--space-lg);
-  background: rgba(10, 10, 15, 0.85);
-  backdrop-filter: blur(16px) saturate(1.4);
-  -webkit-backdrop-filter: blur(16px) saturate(1.4);
-  border-bottom: 1px solid var(--border-subtle);
+  background: rgba(250, 248, 244, 0.92);
+  backdrop-filter: blur(18px) saturate(1.15);
+  -webkit-backdrop-filter: blur(18px) saturate(1.15);
+  border-bottom: 1px solid rgba(60, 50, 38, 0.10);
+  box-shadow: 0 6px 22px rgba(60, 50, 38, 0.06);
   min-height: 52px;
 }
 
@@ -434,11 +435,12 @@ body {
   align-items: center;
   gap: var(--space-xs);
   padding: var(--space-xs) var(--space-md);
-  background: transparent;
-  border: 1px solid var(--border-default);
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(60, 50, 38, 0.16);
   border-radius: var(--radius-full);
   color: var(--text-secondary);
   font-size: var(--text-sm);
+  font-weight: 600;
   font-family: var(--font-sans);
   cursor: pointer;
   transition: all var(--duration-fast) var(--ease-out);
@@ -447,8 +449,9 @@ body {
 
 .btn-back:hover {
   color: var(--text-primary);
-  background: var(--bg-elevated);
-  border-color: var(--border-emphasis);
+  background: rgba(255, 255, 255, 0.86);
+  border-color: rgba(176, 136, 70, 0.38);
+  box-shadow: 0 2px 10px rgba(60, 50, 38, 0.08);
 }
 
 .btn-back .icon-inline {
@@ -461,17 +464,18 @@ body {
   display: flex;
   align-items: center;
   gap: var(--space-sm);
-  color: var(--text-muted);
+  color: var(--text-secondary);
   font-size: var(--text-sm);
+  font-weight: 500;
 }
 
 .nav-chapter-number {
-  font-weight: 600;
-  color: var(--text-secondary);
+  font-weight: 700;
+  color: var(--text-primary);
 }
 
 .nav-separator {
-  color: var(--border-emphasis);
+  color: rgba(176, 136, 70, 0.72);
 }
 
 /* ========================================================
