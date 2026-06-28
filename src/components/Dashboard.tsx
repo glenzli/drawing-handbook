@@ -18,13 +18,19 @@ const PART_ACCENT_VARS: Record<string, string> = {
 export const Dashboard: React.FC<DashboardProps> = ({ onSelectChapter }) => {
   return (
     <div className="dashboard">
-      {/* Header */}
-      <header className="dashboard-header animate-in">
-        <span className="dashboard-icon">🎨</span>
-        <h1 className="dashboard-title">绘画基础手册</h1>
-        <p className="dashboard-subtitle">
-          从造型基础到艺术鉴赏，涵盖色彩理论、经典画种、中西方美术史流派的系统性知识读本
-        </p>
+      <header className="dashboard-hero animate-in">
+        <div className="dashboard-hero-copy">
+          <div className="dashboard-kicker">Drawing Handbook</div>
+          <h1 className="dashboard-title">绘画基础手册</h1>
+          <p className="dashboard-subtitle">
+            从造型基础到艺术鉴赏，连接线条、透视、光影、色彩、画种媒介与中西方美术史。
+          </p>
+          <div className="dashboard-meta" aria-label="课程规模">
+            <span>6 篇</span>
+            <span>20 章</span>
+            <span>基础到鉴赏</span>
+          </div>
+        </div>
       </header>
 
       {/* Parts & Chapters */}
