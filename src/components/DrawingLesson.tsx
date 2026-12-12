@@ -586,6 +586,13 @@ export const DrawingLesson: React.FC = () => {
           </p>
         </div>
 
+        <h3 className="lesson-subsection-title">合画一组静物</h3>
+        <p className="lesson-paragraph">
+          摆一只瓶子和一个梨，让梨挡住一部分瓶身。把铅笔横过来，先量出瓶口到桌面的高度，
+          再把这段距离与梨的高度相比。先在纸上定好两个形体的位置，再打开示范核对。
+        </p>
+        <ProcessPlate kind="still" />
+
         {/* ================================================================
             SECTION 6 — 石膏像写生 (Plaster Cast Drawing)
             ================================================================ */}

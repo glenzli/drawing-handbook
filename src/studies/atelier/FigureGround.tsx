@@ -14,7 +14,7 @@ const views = [
 export function FigureGround() {
   const [view, setView] = useState(0);
   const [trace, setTrace] = useState(false);
-  return <figure className="study-plate atelier" aria-label="鲁宾之壶的图底转换">
+  return <figure className="study-plate atelier" data-study="vase" aria-label="鲁宾之壶的图底转换">
     <svg viewBox="0 0 620 324" role="img" aria-label="白色花瓶与两张相向的侧脸共用轮廓">
       <rect width="620" height="324" fill={view===2 ? '#c7d4ce':'#fffdf8'} />
       {[false,true].map(mirror => <g key={String(mirror)} transform={mirror ? 'translate(620 0) scale(-1 1)' : undefined}>

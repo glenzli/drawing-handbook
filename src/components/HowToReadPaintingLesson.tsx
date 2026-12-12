@@ -591,7 +591,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
           与西方油画的<span className="term">瞬时性的观看<span className="term-en">Instantaneous Viewing</span></span>形成对比。
         </p>
 
-        <p className="lesson-tip-box"><a href="#chinese-art-history/study">展读《清明上河图》与《富春山居图》</a>。两次展卷中，分别是哪一处让你放慢了速度？</p>
+        <p className="lesson-tip-box">分别展读<a href="#chinese-art-history/study">《清明上河图》</a>与<a href="#chinese-art-history/fuchun">《富春山居图》</a>。两次展卷中，分别是哪一处让你放慢了速度？</p>
 
         <h3 className="lesson-subsection-title">7.2 题款与钤印：文字与图像的共生</h3>
         <p className="lesson-paragraph">

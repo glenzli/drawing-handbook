@@ -287,9 +287,7 @@ export const PerspectiveLesson: React.FC = () => {
         </p>
 
         <p className="lesson-paragraph">
-          回到<a href="#perspective/study" onClick={e => {
-            if (location.hash === e.currentTarget.hash) document.getElementById('perspective-study')?.scrollIntoView()
-          }}>门廊写生</a>，选择“两点透视”。望向门廊前角，
+          回到<a href="#perspective/study">门廊写生</a>，选择“两点透视”。望向门廊前角，
           左墙的两道檐线向左收拢，正面的两道向右收拢。两组边各有自己的灭点。
           试着沿一条檐线向纸外比画，留意它与视平线的距离怎样缩小。
         </p>

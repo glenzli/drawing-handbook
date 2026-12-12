@@ -38,7 +38,7 @@ export function MonetStudy() {
   const [reveal, setReveal] = useState(false);
   const selected = marks[mark];
   return (
-    <section className="study-plate pigment-study" aria-label="莫奈睡莲局部比色">
+    <section className="study-plate pigment-study" data-study="monet" aria-label="莫奈睡莲局部比色">
       <div className="study-head">
         <span className="study-kicker">色彩研习 · 三</span>
         <h4>莫奈的睡莲，花瓣有多白？</h4>

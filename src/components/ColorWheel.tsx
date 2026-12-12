@@ -48,7 +48,7 @@ export function ColorWheel({ size = 300, initialHue = 0, showRelationships = tru
   }
 
   return (
-    <section className="study-plate pigment-study" aria-label="色轮与色彩关系">
+    <section className="study-plate pigment-study" data-study="wheel" aria-label="色轮与色彩关系">
       <div className="study-head">
         <span className="study-kicker">色彩研习 · 二</span>
         <h4>红色的对面是什么颜色？</h4>

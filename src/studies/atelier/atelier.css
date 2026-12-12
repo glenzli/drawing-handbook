@@ -60,3 +60,12 @@
   .detail-study .study-controls button { font-size:13px; padding:6px; }
   .detail-study .study-controls button svg { display:none; }
 }
+
+.process-space { aspect-ratio:820/480; margin-bottom:208px; background:#f8f5ec; }
+.atelier .study-controls .follow { border-color:#ad7252; color:#803b21; }
+@media(max-width:540px){
+  .process-space { margin-bottom:340px; }
+  .atelier .process .steps button { padding-inline:3px; }
+  .atelier .process .follow { order:2; margin-left:auto; }
+  .atelier .process a { margin-left:0; margin-right:auto; flex-basis:48%; }
+}

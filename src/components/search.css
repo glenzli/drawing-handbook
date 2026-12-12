@@ -1,0 +1,51 @@
+.studio-header, .studio-header .book-search, .studio-header button {
+  display:flex; align-items:center; gap:8px;
+}
+.studio-header { justify-content:space-between; gap:6px; flex-wrap:wrap; }
+.studio-header button {
+  font-size:14px; border:none; gap:5px; padding:8px; background:none; color:var(--text-muted); border-radius:5px;
+}
+.studio-header button svg { width:16px; height:16px; }
+.studio-header button.all-practice { color:var(--accent-dim); }
+.studio-header button:hover { background:var(--bg-elevated); }
+.search-dialog {
+  padding:0; margin:auto; width:min(680px,94vw); color:var(--text-primary); background:var(--bg-surface);
+  border:1px solid var(--border-default); border-radius:12px; max-height:none;
+}
+.search-dialog::backdrop { background:#12141877; }
+.search-panel { height:min(690px,84dvh); display:flex; flex-direction:column; }
+.search-line, .search-filters { display:flex; align-items:center; gap:8px; padding:12px 20px; }
+.search-line { border-bottom:1px solid var(--border-subtle); color:var(--text-muted); }
+.search-line input {
+  flex:1; min-width:0; color:var(--text-primary); font-size:17px; background:transparent; border:0; padding:6px;
+}
+.search-line input:focus-visible { outline:none; }
+.search-line:focus-within { box-shadow:inset 0 -2px var(--accent); }
+.search-panel button {
+  border:none; background:none; color:var(--text-secondary); border-radius:6px;
+  display:inline-flex; align-items:center; justify-content:center; min-height:34px; font-size:14px; padding:5px 10px;
+}
+.search-panel button:hover { background:var(--bg-elevated); }
+.search-panel button[aria-pressed=true] { background:var(--accent-glow); color:var(--accent-dim); }
+.search-summary { font-size:13px; color:var(--text-muted); padding:0 22px 10px; border-bottom:1px solid var(--border-subtle); }
+.search-results { overflow-y:auto; flex:1; padding-bottom:14px; overscroll-behavior:contain; }
+.search-results a {
+  display:block; color:var(--text-primary); padding:12px 22px; border-bottom:1px solid var(--border-subtle);
+  line-height:1.65; text-decoration:none; overflow-wrap:anywhere;
+}
+.search-results a:is(:hover,:focus-visible) { background:var(--bg-elevated); outline-offset:-2px; }
+.search-results small { color:var(--text-muted); display:block; font-size:12px; margin-bottom:2px; }
+.search-results mark { background:var(--accent-glow); color:var(--accent-dim); }
+.search-results p, button.more-results { margin:18px; }
+@media(max-width:580px){
+  .studio-header .open-search span { display:none; }
+  .studio-header .open-search svg { width:19px; height:19px; }
+  .studio-header button.all-practice { font-size:13px; padding:6px 0; }
+  .studio-header .book-search { gap:4px; }
+  .search-dialog { margin:0 auto; width:100vw; max-width:none; border:0; border-radius:0; }
+  .search-panel { height:100dvh; padding-bottom:env(safe-area-inset-bottom); }
+  .search-line { padding:10px 12px; }
+  .search-filters { padding:8px; gap:3px; justify-content:space-between; }
+  .search-filters button { flex:1; font-size:13px; padding:6px 0; }
+  .search-summary, .search-results a { padding-inline:14px; }
+}

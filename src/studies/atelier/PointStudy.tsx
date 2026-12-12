@@ -26,6 +26,6 @@ export function PointStudy() {
       <label>近看<input type="range" value={distance} aria-label="模拟观看距离" onChange={e=>setDistance(+e.target.value)}/>远看</label>
       <button onClick={()=>setDistance(38)}>复位</button>
     </div>
-    <figcaption className="study-note">这是独立的并色示意。色点本身没有变色。用两支彩铅在纸上点一小片色点，退后几步，再与混合后平涂的色样相比。 <a href="#color-theory/s6">回看色彩混合</a></figcaption>
+    <figcaption className="study-note">这是独立的并色示意。色点本身没有变色。用两支彩铅在纸上点一小片色点，退后几步，再与混合后平涂的色样相比。 <a href="#color-theory/mix">回看色彩混合</a></figcaption>
   </figure>;
 }

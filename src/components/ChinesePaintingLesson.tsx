@@ -1044,7 +1044,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">9.2 黄公望：《富春山居图》</h3>
 
         <div className="artwork-example">
-          <a className="scroll-link" href="#chinese-art-history/s5">在第十六章展开《富春山居图》 →</a>
+          <a className="scroll-link" href="#chinese-art-history/fuchun">在第十六章展开《富春山居图》 →</a>
           <div className="artwork-caption">
             <div className="artwork-title">富春山居图（无用师卷）</div>
             <div className="artwork-meta">黄公望（元代，1269-1354） · 纸本墨笔 · 33×636.9cm · 台北故宫博物院</div>

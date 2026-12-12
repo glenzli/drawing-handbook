@@ -25,7 +25,7 @@ export function Scroll({ landscape = false }: { landscape?: boolean }) {
   const grab = useRef<{ x: number; at: number } | null>(null);
   const alt = landscape ? '黄公望，富春山居图无用师卷' : '张择端，清明上河图';
   const src = import.meta.env.BASE_URL + 'images/studies/' + (landscape ? 'fuchun' : 'qingming') + '.webp';
-  return <figure className="study-plate atelier" data-study="">
+  return <figure className="study-plate atelier" data-study={landscape?'fuchun':''}>
     <header className="study-head"><span className="study-kicker">手卷细读</span>
       <h4>{title}</h4><p>卷首在右。把画面向右拖，让左边的下一段徐徐展开。也可以用下方的滑尺和段落按钮。</p>
     </header>

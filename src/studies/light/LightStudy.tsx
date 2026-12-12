@@ -243,7 +243,7 @@ export function ToneComparison() {
 
   if (!samples) return null // The opening plate already shows the print illustration.
   return (
-    <figure className="study-plate light-study">
+    <figure className="study-plate light-study" data-study="cloth">
       <div className="study-head">
         <div>
           <div className="study-kicker">定点比较 · 五调子</div>

@@ -128,7 +128,7 @@ export function SupperStudy() {
   const [stage, setStage] = useState(0)
   const [vx, vy] = [638, 316]
   return (
-    <figure className="study-plate perspective-study" id="supper-study">
+    <figure className="study-plate perspective-study" data-study="supper" id="supper-study">
       <div className="study-head">
         <div className="study-kicker">名作读图</div>
         <strong>《最后的晚餐》中的隐线</strong>

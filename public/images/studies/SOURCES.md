@@ -2,6 +2,8 @@
 
 [石膏球和墨竹演示](./drawing-studies.gif)由本书的 [铅笔](../../../src/studies/atelier/marks.ts)与[毛笔](../../../src/studies/atelier/brush.ts)程序逐笔绘制。
 
+[首页练习缩略图](./previews/)来自书内演示的实际画面，由透视、光影、素描、墨竹和油画程序生成。
+
 以下为教学用的 WebP 图版。链接指向 Wikimedia Commons 各文件的记录，可查看原图、作者、馆藏、数字化来源和各自的许可说明。画家、作品与媒介另见书中图注。
 
 | 本地图版 | 原文件与署名记录 |

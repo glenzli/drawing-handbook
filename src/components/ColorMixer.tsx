@@ -32,7 +32,7 @@ export function ColorMixer() {
   const mixed = mixColors(first, second, ratio / 100);
 
   return (
-    <section className="study-plate pigment-study" aria-label="屏幕调色与并置">
+    <section className="study-plate pigment-study" data-study="mix" aria-label="屏幕调色与并置">
       <div className="study-head">
         <span className="study-kicker">色彩研习 · 四</span>
         <h4>把两笔色并排画下，会看到什么？</h4>
