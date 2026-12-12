@@ -1,0 +1,58 @@
+.gesture-study {
+  color: #302e28;
+  font-size: .94rem;
+  container: gesture / inline-size;
+}
+.gesture-study .study-head strong {
+  display: block;
+  font: 600 1.28rem/1.5 var(--font-serif);
+  margin: 4px 0;
+}
+.gesture-study .study-head p { font-size: .93em; color: #655c50; }
+.gesture-sheet {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding-block: 14px 5px;
+  background: linear-gradient(117deg, #fbf7ed, #f3ecdd);
+  color: #635340;
+  font: 600 .93rem/1.6 var(--font-serif);
+  text-align: center;
+  user-select: none;
+}
+.gesture-sheet > div + div { border-left: 1px solid #dcd1bf; }
+.gesture-model { display: block; width: min(100%, 251px); margin: auto; }
+.gesture-sheet > div:last-child .gesture-model { cursor: ew-resize; touch-action: pan-y pinch-zoom; }
+.gesture-study .gesture-tools { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.gesture-shift, .gesture-layers, .gesture-tools label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gesture-shift label { flex: 1; white-space: nowrap; }
+.gesture-shift input { flex: 1; width: 100%; height: 36px; cursor: ew-resize; }
+.gesture-study button {
+  padding: 4px 13px;
+  background: transparent;
+  border: 1px solid #d8cdbd;
+  min-height: 38px;
+  border-radius: 6px;
+  color: inherit;
+  font: inherit;
+}
+.gesture-study button:hover { background: #f6f1e6; }
+.gesture-study button[aria-pressed="true"] { color: #fff; background: #3e655e; border-color: #3e655e; }
+.gesture-layers { flex-wrap: wrap; gap: 2px 20px; }
+.gesture-layers label { cursor: pointer; min-height: 36px; }
+.gesture-study input { accent-color: #205e57; }
+.gesture-layers input { width: 17px; height: 17px; cursor: pointer; }
+.gesture-layers .guide-plumb input { accent-color: #943920; }
+.gesture-layers .guide-gesture input { accent-color: #a05710; }
+.gesture-study :focus-visible { outline: 2px solid #9c4a31; outline-offset: 3px; }
+@container gesture (max-width: 460px) {
+  .gesture-shift { flex-wrap: wrap; gap: 5px; }
+  .gesture-shift label { flex-basis: 100%; }
+  .gesture-shift button { flex: 1; padding-inline: 4px; }
+  .gesture-layers { font-size: 14px; justify-content: space-between; gap: 3px; }
+  .gesture-layers label { gap: 4px; }
+  .gesture-study .study-head strong { font-size: 1.15rem; }
+}

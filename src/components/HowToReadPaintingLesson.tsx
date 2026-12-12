@@ -1,3 +1,4 @@
+import { ValueAnalyzer } from './ValueAnalyzer';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -206,7 +207,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads2.wikiart.org/images/johannes-vermeer/girl-with-a-pearl-earring-1665.jpg"
+            src="/images/studies/pearl.webp"
             alt="维米尔，戴珍珠耳环的少女，约1665年"
           />
           <div className="artwork-caption">
@@ -341,7 +342,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads3.wikiart.org/00142/images/sandro-botticelli/lamentation-over-the-dead-christ.jpg!Large.jpg"
+            src="/images/downloads/1280px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
             alt="波提切利，维纳斯的诞生，约1485年"
           />
           <div className="artwork-caption">
@@ -356,7 +357,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">4.2 西方艺术常见象征符号表</h3>
         <p className="lesson-paragraph">
-          在文艺复兴至巴洛克时期的欧洲绑画中，大量象征符号被反复使用，形成了一套约定俗成的
+          在文艺复兴至巴洛克时期的欧洲绘画中，大量象征符号被反复使用，形成了一套约定俗成的
           <span className="term">视觉词汇<span className="term-en">Visual Vocabulary</span></span>。
           了解这些符号，能极大地提升你对古典绘画的理解能力。
         </p>
@@ -445,10 +446,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">5.2 经典案例：毕加索《格尔尼卡》</h3>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads8.wikiart.org/images/robert-silvers/guernica-photomosaic-mounted-on-aluminum.jpg!Large.jpg"
-            alt="毕加索，格尔尼卡，1937年"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">格尔尼卡 (Guernica)</div>
             <div className="artwork-meta">巴勃罗·毕加索 (Pablo Picasso) · 1937 · 布面油画 · 349.3 × 776.6 cm · 索菲亚王后国家艺术中心，马德里</div>
@@ -507,20 +505,20 @@ export const HowToReadPaintingLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Duccio_di_Buoninsegna_-_Madonna_and_Child_(no._593)_-_Google_Art_Project.jpg"
+              src="/images/studies/duccio.webp"
               alt="杜乔，圣母子，约1300年"
             />
             <div className="artwork-caption">
               <div className="artwork-title">圣母子 (Madonna and Child)</div>
               <div className="artwork-meta">杜乔·迪·博尼塞尼亚 · 约 1300 · 木板蛋彩 · 大都会博物馆</div>
               <div className="artwork-description">
-                拜占庭-哥特式风格：金色背景象征天国之光，人物庄严而扁平，强调神圣的超越性而非世俗的真实感。
+                沿金色背景看向母子的手。孩子伸手去碰面纱，画面下沿的小矮墙又将两人同观者隔开。
               </div>
             </div>
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://uploads5.wikiart.org/images/raphael/sistine-madonna-1514.jpg"
+              src="/images/studies/sistine.webp"
               alt="拉斐尔，西斯廷圣母，约1512年"
             />
             <div className="artwork-caption">
@@ -535,11 +533,9 @@ export const HowToReadPaintingLesson: React.FC = () => {
         </div>
 
         <p className="lesson-paragraph">
-          比较这两幅画，变化一目了然：从<b>金色背景到云端天空</b>（从象征空间到幻觉空间）；
-          从<b>扁平庄严到立体温柔</b>（从超越性到人性化）；从<b>固定的正面像到自然的姿态</b>
-          （从图像崇拜到人文主义）。这些形式上的变化并非纯粹的"技术进步"——它们反映的是
-          <b>整个西方文化对"神圣"的理解从中世纪到文艺复兴的根本性转变</b>：
-          神不再是遥不可及的金色图像，而是可以通过人性之美来接近和理解的存在。
+          把两幅画下沿的矮墙与栏板对齐看。一边的孩子伸手触碰母亲，另一边的母子迎向观者。
+          背景从金地换成云层，人物与我们之间的距离感也随之改变。
+          试着遮住拉斐尔画面下方的两个小天使，再看圣母的脚步。哪一处最能让你感到她正朝你走来？
         </p>
 
         <h3 className="lesson-subsection-title">6.2 中西方风景画的比较</h3>
@@ -572,7 +568,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
         <h2 className="lesson-section-title">七、中国画的特殊读法</h2>
 
         <p className="lesson-paragraph">
-          上述分析方法主要源自西方艺术理论传统，它们在应用于中国传统绑画时需要进行重要的调整。
+          上述分析方法主要源自西方艺术理论传统，它们在应用于中国传统绘画时需要进行重要的调整。
           中国画有其独特的视觉逻辑、评价体系和审美范畴——
           用分析油画的方式来分析水墨画，就像用英语语法去分析古文一样，会导致严重的误读。
           以下是阅读中国画时需要特别注意的几个方面。
@@ -583,7 +579,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
           西方绘画通常是挂在墙上的<b>架上画</b>，观者站在对面，一眼览尽全画。
           但中国画的重要形式——<span className="term">手卷<span className="term-en">Handscroll</span></span>——
           要求完全不同的观看方式：它被设计为<b>在手中展开</b>，一次只展露约 60 厘米的画面，
-          观者通过左手收卷、右手放开，<b>在时间中逐步展开空间</b>。
+          观者从右端开始，左手逐步展卷，右手收拢已经看过的部分，<b>在时间中逐步展开空间</b>。
           这种观看方式更接近于<b>阅读一篇长文</b>或<b>漫步一段旅程</b>——
           画面不是一个固定的瞬间，而是一段流动的体验。
         </p>
@@ -595,9 +591,11 @@ export const HowToReadPaintingLesson: React.FC = () => {
           与西方油画的<span className="term">瞬时性的观看<span className="term-en">Instantaneous Viewing</span></span>形成对比。
         </p>
 
+        <p className="lesson-tip-box"><a href="#chinese-art-history/study">展读《清明上河图》与《富春山居图》</a>。两次展卷中，分别是哪一处让你放慢了速度？</p>
+
         <h3 className="lesson-subsection-title">7.2 题款与钤印：文字与图像的共生</h3>
         <p className="lesson-paragraph">
-          在西方绑画传统中，画面上通常不出现文字（签名除外）。但在中国画中，
+          在西方绘画传统中，画面上通常不出现文字（签名除外）。但在中国画中，
           <span className="term">题款<span className="term-en">Inscription</span></span>和
           <span className="term">钤印<span className="term-en">Seals</span></span>
           是画面不可分割的组成部分。题款可以是画家自题的诗文，也可以是后代收藏者、鉴赏者的题跋。
@@ -688,20 +686,8 @@ export const HowToReadPaintingLesson: React.FC = () => {
           也是一幅充满谜团和争议的杰作。让我们逐步拆解它。
         </p>
 
-        <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads7.wikiart.org/00121/images/rembrandt/2.jpg!Large.jpg"
-            alt="伦勃朗，夜巡，1642年"
-          />
-          <div className="artwork-caption">
-            <div className="artwork-title">夜巡 (De Nachtwacht / The Night Watch)</div>
-            <div className="artwork-meta">伦勃朗·凡·莱因 (Rembrandt van Rijn) · 1642 · 布面油画 · 363 × 437 cm · 荷兰国立博物馆，阿姆斯特丹</div>
-            <div className="artwork-description">
-              本名《弗朗斯·班宁·科克队长及其连队的出巡》，因画面长期蒙尘而被误认为夜景，
-              "夜巡"之名由此而来。19 世纪清洗后才发现画面实为白天场景。
-            </div>
-          </div>
-        </div>
+        <ValueAnalyzer />
+        <p className="lesson-paragraph">伦勃朗，《夜巡》，1642 年，布面油画，阿姆斯特丹国立博物馆。先按自己的观看顺序记下三个细节，再读下文。</p>
 
         <h3 className="lesson-subsection-title">8.1 第一印象</h3>
         <p className="lesson-paragraph">

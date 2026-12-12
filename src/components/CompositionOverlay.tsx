@@ -1,261 +1,51 @@
-import React, { useRef, useEffect, useState, useCallback } from 'react';
+import { useState } from 'react';
+import '../studies/atelier/atelier.css';
 
-type OverlayType = 'rule-of-thirds' | 'golden-ratio' | 'golden-spiral' | 'diagonal' | 'triangle' | 'dynamic-symmetry';
-
-interface CompositionOverlayProps {
-  imageSrc: string;
-  width?: number;
-  height?: number;
-}
-
-const OVERLAY_TYPES: { id: OverlayType; label: string; description: string }[] = [
-  { id: 'rule-of-thirds', label: '三分法', description: '将画面等分为 3×3 九宫格，交叉点为视觉焦点' },
-  { id: 'golden-ratio', label: '黄金分割', description: '以 1:1.618 比例分割画面，更自然的视觉平衡' },
-  { id: 'golden-spiral', label: '黄金螺旋', description: '基于斐波那契数列的螺旋曲线，引导视觉动线' },
-  { id: 'diagonal', label: '对角线', description: '利用对角线创造动感和纵深' },
-  { id: 'triangle', label: '三角形', description: '稳定的三角形构图框架' },
-  { id: 'dynamic-symmetry', label: '动态对称', description: '基于 √2 矩形的对角线网格系统' },
+const modes = [
+  ['原作','先在纸上记下眼睛、双手与肩线的位置。'],
+  ['三分法','眼睛在上三分线的哪一侧？比较眼睛到画框上沿和下沿的距离。'],
+  ['黄金分割','对照三分法。两套网格只有少许偏移，别急于推断画家使用了哪一种。'],
+  ['黄金螺旋','螺旋每旋转四分之一圈，半径缩小到原来的约 0.618 倍。试着镜像，比较两种走向。'],
+  ['对角线','顺着手臂的斜线走，再看看画框自身的两条对角线。'],
+  ['三角形','试着从头部沿两肩向下，找出画面中形似三角的轮廓。'],
+  ['动态对称','实线是对角线，虚线是从各顶点向另一条对角线作的垂线。观察交点的分布。'],
 ];
+const phi = (1+Math.sqrt(5))/2;
+const height = 1908 / 1280 * 100;
+const spiral = Array.from({length:361},(_,i)=>{
+  const angle = Math.PI*i/40;
+  const radius = 63 * phi**(-i/20);
+  return [50 + Math.sin(angle)*radius, 62 + Math.cos(angle)*radius].join(',');
+}).join(' ');
 
-const PHI = 1.618033988749895;
-
-export const CompositionOverlay: React.FC<CompositionOverlayProps> = ({
-  imageSrc,
-  width = 700,
-  height = 470,
-}) => {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [overlayType, setOverlayType] = useState<OverlayType>('rule-of-thirds');
-  const [imageLoaded, setImageLoaded] = useState(false);
-  const [opacity, setOpacity] = useState(70);
-  const [mirror, setMirror] = useState(false);
-  const imageRef = useRef<HTMLImageElement | null>(null);
-
-  useEffect(() => {
-    const img = new Image();
-    img.crossOrigin = 'anonymous';
-    img.onload = () => {
-      imageRef.current = img;
-      setImageLoaded(true);
-    };
-    img.src = imageSrc;
-  }, [imageSrc]);
-
-  const draw = useCallback(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d')!;
-    const w = canvas.width;
-    const h = canvas.height;
-
-    ctx.clearRect(0, 0, w, h);
-
-    // Draw image
-    if (imageRef.current && imageLoaded) {
-      ctx.globalAlpha = 0.55;
-      ctx.drawImage(imageRef.current, 0, 0, w, h);
-      ctx.globalAlpha = 1;
-    } else {
-      ctx.fillStyle = '#1a1a26';
-      ctx.fillRect(0, 0, w, h);
-    }
-
-    const lineAlpha = opacity / 100;
-    const lineColor = `rgba(200, 169, 110, ${lineAlpha})`;
-    const accentColor = `rgba(126, 184, 201, ${lineAlpha})`;
-
-    ctx.strokeStyle = lineColor;
-    ctx.lineWidth = 1.5;
-
-    const drawLine = (x1: number, y1: number, x2: number, y2: number, color?: string) => {
-      ctx.beginPath();
-      ctx.moveTo(x1, y1);
-      ctx.lineTo(x2, y2);
-      ctx.strokeStyle = color || lineColor;
-      ctx.stroke();
-    };
-
-    const drawDot = (x: number, y: number, r: number = 4) => {
-      ctx.beginPath();
-      ctx.arc(x, y, r, 0, Math.PI * 2);
-      ctx.fillStyle = accentColor;
-      ctx.fill();
-    };
-
-    if (overlayType === 'rule-of-thirds') {
-      const x1 = w / 3, x2 = (2 * w) / 3;
-      const y1 = h / 3, y2 = (2 * h) / 3;
-      drawLine(x1, 0, x1, h);
-      drawLine(x2, 0, x2, h);
-      drawLine(0, y1, w, y1);
-      drawLine(0, y2, w, y2);
-      // Power points
-      [x1, x2].forEach(x => [y1, y2].forEach(y => drawDot(x, y, 5)));
-    }
-
-    else if (overlayType === 'golden-ratio') {
-      const gx1 = w / PHI, gx2 = w - w / PHI;
-      const gy1 = h / PHI, gy2 = h - h / PHI;
-      drawLine(gx1, 0, gx1, h);
-      drawLine(gx2, 0, gx2, h);
-      drawLine(0, gy1, w, gy1);
-      drawLine(0, gy2, w, gy2);
-      [gx1, gx2].forEach(x => [gy1, gy2].forEach(y => drawDot(x, y, 5)));
-    }
-
-    else if (overlayType === 'golden-spiral') {
-      // Draw Fibonacci spiral approximation
-      ctx.strokeStyle = accentColor;
-      ctx.lineWidth = 2;
-
-      let sx = mirror ? w : 0;
-      let sy = 0;
-      let sw = w;
-      let sh = h;
-      const dir = mirror ? -1 : 1;
-
-      for (let i = 0; i < 8; i++) {
-        ctx.beginPath();
-        const quadrant = i % 4;
-
-        if (quadrant === 0) {
-          const nw = sw / PHI;
-          ctx.arc(sx + nw * dir, sy + sh, Math.min(sh, Math.abs(sw - nw)), -Math.PI / 2, 0);
-          // Draw rectangle divider
-          ctx.stroke();
-          drawLine(sx + nw * dir, sy, sx + nw * dir, sy + sh, lineColor);
-          sx = sx + nw * dir;
-          sw = sw - nw;
-        } else if (quadrant === 1) {
-          const nh = sh / PHI;
-          ctx.arc(sx + sw * dir, sy + nh, Math.min(Math.abs(sw), sh - nh), Math.PI, Math.PI / 2, true);
-          ctx.stroke();
-          drawLine(sx, sy + nh, sx + sw * dir, sy + nh, lineColor);
-          sh = nh;
-        } else if (quadrant === 2) {
-          const nw = sw / PHI;
-          ctx.arc(sx + (sw - nw) * dir, sy, Math.min(sh, Math.abs(nw)), Math.PI / 2, Math.PI);
-          ctx.stroke();
-          drawLine(sx + (sw - nw) * dir, sy, sx + (sw - nw) * dir, sy + sh, lineColor);
-          sw = sw - nw;
-        } else {
-          const nh = sh / PHI;
-          ctx.arc(sx, sy + (sh - nh), Math.min(Math.abs(sw), nh), 0, -Math.PI / 2, true);
-          ctx.stroke();
-          drawLine(sx, sy + (sh - nh), sx + sw * dir, sy + (sh - nh), lineColor);
-          sy = sy + (sh - nh);
-          sh = nh;
-        }
-      }
-      ctx.lineWidth = 1.5;
-    }
-
-    else if (overlayType === 'diagonal') {
-      drawLine(0, 0, w, h);
-      drawLine(w, 0, 0, h);
-      // Reciprocal diagonals
-      ctx.setLineDash([6, 4]);
-      drawLine(0, 0, w / 2, h, accentColor);
-      drawLine(w, 0, w / 2, h, accentColor);
-      drawLine(0, h, w / 2, 0, accentColor);
-      drawLine(w, h, w / 2, 0, accentColor);
-      ctx.setLineDash([]);
-    }
-
-    else if (overlayType === 'triangle') {
-      // Central triangle
-      drawLine(w / 2, h * 0.1, w * 0.15, h * 0.85);
-      drawLine(w / 2, h * 0.1, w * 0.85, h * 0.85);
-      drawLine(w * 0.15, h * 0.85, w * 0.85, h * 0.85);
-      // Inverted (dashed)
-      ctx.setLineDash([6, 4]);
-      drawLine(w / 2, h * 0.9, w * 0.15, h * 0.15, accentColor);
-      drawLine(w / 2, h * 0.9, w * 0.85, h * 0.15, accentColor);
-      drawLine(w * 0.15, h * 0.15, w * 0.85, h * 0.15, accentColor);
-      ctx.setLineDash([]);
-    }
-
-    else if (overlayType === 'dynamic-symmetry') {
-      // Baroque diagonal + sinister diagonal
-      drawLine(0, 0, w, h);
-      drawLine(w, 0, 0, h);
-      // Reciprocals from corners to opposite diagonal midpoints
-      const mx = w / 2, my = h / 2;
-      ctx.setLineDash([4, 3]);
-      drawLine(0, h, w, my, accentColor);
-      drawLine(0, 0, w, my, accentColor);
-      drawLine(w, h, 0, my, accentColor);
-      drawLine(w, 0, 0, my, accentColor);
-      ctx.setLineDash([]);
-      drawDot(mx, my, 5);
-    }
-
-    // Label
-    const info = OVERLAY_TYPES.find(o => o.id === overlayType);
-    if (info) {
-      ctx.fillStyle = 'rgba(0, 0, 0, 0.6)';
-      ctx.fillRect(8, h - 28, ctx.measureText(info.label).width + 16, 22);
-      ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
-      ctx.font = '12px Inter, sans-serif';
-      ctx.fillText(info.label, 16, h - 12);
-    }
-  }, [overlayType, imageLoaded, opacity, mirror]);
-
-  useEffect(() => {
-    draw();
-  }, [draw]);
-
-  return (
-    <div className="interactive-widget">
-      <div className="widget-title">
-        <span className="widget-icon">🖼️</span>
-        构图叠加分析
-      </div>
-      <div className="widget-description">
-        在画作上叠加不同的构图辅助线，分析画面的视觉结构
-      </div>
-
-      <div className="perspective-controls">
-        {OVERLAY_TYPES.map(ot => (
-          <button
-            key={ot.id}
-            className={`perspective-type-btn ${overlayType === ot.id ? 'active' : ''}`}
-            onClick={() => setOverlayType(ot.id)}
-            title={ot.description}
-          >
-            {ot.label}
-          </button>
-        ))}
-        {overlayType === 'golden-spiral' && (
-          <button
-            className={`perspective-type-btn ${mirror ? 'active' : ''}`}
-            onClick={() => setMirror(!mirror)}
-          >
-            镜像
-          </button>
-        )}
-      </div>
-
-      <div className="canvas-container" style={{ maxWidth: width }}>
-        <canvas ref={canvasRef} width={width} height={height} />
-      </div>
-
-      <div className="slider-control" style={{ marginTop: '12px' }}>
-        <span className="slider-label">线条透明度</span>
-        <input
-          className="slider-input"
-          type="range"
-          min={20}
-          max={100}
-          value={opacity}
-          onChange={e => setOpacity(Number(e.target.value))}
-        />
-        <span className="slider-value">{opacity}%</span>
-      </div>
-
-      <div className="color-info-text" style={{ marginTop: '6px' }}>
-        {OVERLAY_TYPES.find(o => o.id === overlayType)?.description}
-      </div>
+export function CompositionOverlay() {
+  const [mode,setMode] = useState(1);
+  const [mirror,setMirror] = useState(false);
+  const [alpha,setAlpha] = useState(90);
+  const split = mode === 1 ? 1/3 : 1/(phi+1);
+  const t = 100**2 / (100**2 + height**2);
+  return <figure className="study-plate atelier" data-study="">
+    <header className="study-head"><span className="study-kicker">构图观察</span><h4>《蒙娜丽莎》的画面骨架</h4>
+      <p>保留原画比例。每次只添一组线，比较画面边界与人物的关系。</p></header>
+    <div className="painting-grid">
+      <img src={import.meta.env.BASE_URL + 'images/studies/mona.webp'} alt="达·芬奇《蒙娜丽莎》" loading="lazy" />
+      <svg viewBox={'0 0 100 ' + height} fill="none" stroke="#ffefb9" strokeWidth=".45" opacity={alpha/100} aria-hidden="true">
+        {[split,1-split].map(k => (mode === 1 || mode === 2) && <g key={k}>
+          <path d={'M'+100*k+' 0V'+height+' M0 '+height*k+'H100'} />
+          {[split,1-split].map(j=><circle key={j} cx={100*k} cy={height*j} r="1.2" fill="#bd4f30" />)}
+        </g>)}
+        {mode===3 && <polyline transform={mirror ? 'translate(100 0) scale(-1 1)' : undefined} points={spiral} />}
+        {(mode===4 || mode===6) && <path d={'M0 0L100 '+height+'M100 0L0 '+height}/>}
+        {mode===5 && <polygon points="51,11 7,136 94,136" />}
+        {mode===6 && [0,100].flatMap(x=>[0,height].map(y=>
+          <line key={x+'-'+y} x1={x} y1={y} x2={x+(100-2*x)*(1-t)} y2={y+(height-2*y)*t} strokeDasharray="2 1" />))}
+      </svg>
     </div>
-  );
-};
+    <div className="study-controls">
+      <div className="steps">{modes.map(([label],i)=><button key={i} aria-pressed={mode===i} onClick={()=>setMode(i)}>{label}</button>)}</div>
+      {mode===3 && <button aria-pressed={mirror} onClick={()=>setMirror(!mirror)}>镜像</button>}
+      {mode!==0 && <label>辅助线浓度<input type="range" min="0" max="100" value={alpha} onChange={e=>setAlpha(+e.target.value)}/>{alpha}%</label>}
+    </div>
+    <figcaption className="study-note">{modes[mode][1]}</figcaption>
+  </figure>;
+}

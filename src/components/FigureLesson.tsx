@@ -1,3 +1,4 @@
+import { GestureStudy } from '../studies/gesture/GestureStudy';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -125,7 +126,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads.wikiart.org/images/leonardo-da-vinci/the-proportions-of-the-human-figure-the-vitruvian-man-1492.jpg"
+            src="/images/studies/vitruvian.webp"
             alt="达·芬奇《维特鲁威人》"
           />
           <div className="artwork-caption">
@@ -563,10 +564,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads.wikiart.org/images/michelangelo/david.jpg"
-            alt="米开朗基罗《大卫》"
-          />
+          <a className="scroll-link" href="https://www.galleriaaccademiafirenze.it/en/artworks/david-michelangelo/" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">大卫 (David)</div>
             <div className="artwork-meta">米开朗基罗 · 1501-1504 · 大理石 · 高 5.17 米 · 佛罗伦萨学院美术馆</div>
@@ -623,16 +621,18 @@ export const FigureLesson: React.FC = () => {
           判断站立人物平衡性的最简单方法是使用
           <span className="term">铅垂线<span className="term-en">Plumb Line</span></span>。
           从站立人物的<b>颈窝</b>（两锁骨之间的凹陷处，又称胸骨上窝）垂直向下画一条直线，
-          这条线应该落在<b>承重脚的脚跟附近</b>（单脚承重时）或<b>两脚之间</b>（双脚均匀承重时）。
-          如果铅垂线落在支撑面之外，人物就处于失衡状态——除非你要表达的正是奔跑、跳跃或倒下的瞬间。
+          对照它落在地面上的位置与两脚的关系。直立时它能帮助我们估计身体偏向哪一侧。
+          颈窝只是看得见的参照点。静止站立时应看全身重心的投影与支撑面的关系，尤其要考虑躯干倾斜、伸臂和负重。
         </p>
 
         <p className="lesson-paragraph">
           <b>实际操作：</b>在画速写时，你可以在纸上先轻轻画一条垂直的铅垂线，
           然后围绕这条线来构建人物的姿态。这条线不一定出现在最终画面中，
           但它是确保人物看起来"站得稳"的隐形骨架。当人物背着重物、扛着包或弯腰时，
-          身体会自动调整姿态使重心保持在支撑面上方——画家需要捕捉这种微妙的补偿动作。
+          人物常需要改变姿态来保持平衡——画家需要捕捉这种微妙的补偿动作。
         </p>
+
+        <GestureStudy />
 
         <h3 className="lesson-subsection-title">4.2 对立平衡 (Contrapposto)</h3>
 
@@ -652,9 +652,8 @@ export const FigureLesson: React.FC = () => {
 
         <p className="lesson-paragraph">
           Contrapposto 的发现是古希腊艺术从僵硬的古风时期（<em>Archaic</em>）
-          过渡到生动的古典时期（<em>Classical</em>）的标志性转折。在公元前 5 世纪之前，
-          希腊雕塑中的人物都以正面对称、双腿并拢的僵硬姿态站立（所谓的 <em>Kouros</em> 式）。
-          波利克里托斯通过《持矛者》首次系统地展示了 contrapposto 的力量——
+          过渡到生动的古典时期（<em>Classical</em>）的标志性转折。在较早的希腊青年立像（<em>Kouros</em>）中，常可见一脚在前，躯干仍趋于正面对称。
+          波利克里托斯通过《持矛者》展示了 contrapposto 的力量——
           人物不再是一尊对称的柱子，而成为了充满生命感的有机体。
         </p>
 
@@ -1082,10 +1081,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads.wikiart.org/images/edgar-degas/the-star-dancer-on-stage-1878.jpg"
-            alt="德加《明星》"
-          />
+          <a className="scroll-link" href="https://www.musee-orsay.fr/fr/oeuvres/ballet-2084" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">舞台上的舞者 (L'Étoile / The Star)</div>
             <div className="artwork-meta">埃德加·德加 · 约 1878 · 粉彩 · 奥赛博物馆</div>
@@ -1115,10 +1111,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads.wikiart.org/images/egon-schiele/self-portrait-with-physalis-1912.jpg"
-            alt="席勒《手持酸浆果的自画像》"
-          />
+          <a className="scroll-link" href="https://onlinecollection.leopoldmuseum.org/en/object/528-self-portrait-with-chinese-lantern-plant/" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">手持酸浆果的自画像 (Self-Portrait with Physalis)</div>
             <div className="artwork-meta">埃贡·席勒 · 1912 · 油画与不透明水彩 · 利奥波德博物馆</div>
@@ -1164,7 +1157,7 @@ export const FigureLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads.wikiart.org/images/liang-kai/immortal-in-splashed-ink.jpg"
+            src="/images/studies/immortal.webp"
             alt="梁楷《泼墨仙人图》"
           />
           <div className="artwork-caption">

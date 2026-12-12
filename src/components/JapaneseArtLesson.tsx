@@ -1,3 +1,4 @@
+import { DetailStudy } from '../studies/atelier/DetailStudy';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -148,15 +149,12 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/3/35/Genji_Emaki_Kashiwagi_Ms.png"
-            alt="源氏物语绘卷·柏木章段"
-          />
+          <a className="scroll-link" href="https://www.tokugawa-art-museum.jp/collections/%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AA%9E%E7%B5%B5%E5%B7%BB%E3%80%80%E6%9F%8F%E6%9C%A8%E4%B8%89/" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">《源氏物语绘卷》柏木章段</div>
             <div className="artwork-meta">佚名 · 约1130年代 · 纸本着色 · 德川美术馆</div>
             <div className="artwork-description">
-              典型的"吹抜屋台"构图：屋顶被移去，观者从上方45度角俯瞰室内。
+              典型的"吹抜屋台"构图：屋顶被移去，观者从斜上方俯瞰室内。
               人物面部采用"引目钩鼻"（Hikime Kagihana）程式——以细线画出眼睛、
               钩状短线画鼻子，表情几乎不变，但通过姿态、衣饰和周围环境暗示人物的情感。
               这种克制而含蓄的情感表达方式正是"物哀"美学的视觉化体现。
@@ -187,9 +185,9 @@ export const JapaneseArtLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">2.3 其他重要绘卷</h3>
         <p className="lesson-paragraph">
           除《源氏物语绘卷》外，日本绘卷史上还有多部杰作：
-          <b>《�的《信贵山缘起绘卷》</b>（约12世纪）以生动的叙事和动感的构图
-          描绘了信贵山高僧命�的神迹故事；
-          <b>《�的《伴大纳言绘词》</b>描绘了平安宫廷的政治阴谋；
+          <b>《信贵山缘起绘卷》</b>（约12世纪）以生动的叙事和动感的构图
+          描绘了信贵山高僧命莲的神迹故事；
+          <b>《伴大纳言绘词》</b>描绘了平安宫廷的政治阴谋；
           而<b>《鸟兽人物戏画》</b>（Chōjū-giga, 约12世纪）更是被誉为"日本漫画的鼻祖"——
           以流畅的墨线描绘兔子、青蛙、猴子像人类一样嬉戏、相扑、做法事，
           充满幽默感和讽刺意味。
@@ -197,12 +195,12 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Chouju_sumou.jpg"
+            src="/images/studies/chouju.webp"
             alt="鸟兽人物戏画·相扑场景"
           />
           <div className="artwork-caption">
             <div className="artwork-title">《鸟兽人物戏画》甲卷（局部）</div>
-            <div className="artwork-meta">传·�的鸟羽僧正觉猷 · 约12世纪 · 纸本墨画 · 高山寺</div>
+            <div className="artwork-meta">传鸟羽僧正觉猷 · 约12世纪 · 纸本墨画 · 高山寺</div>
             <div className="artwork-description">
               兔子与青蛙进行相扑比赛的著名场景。全卷不着任何颜色，纯以流畅的墨线描绘，
               动物的动态表现极为生动自然。这种以拟人化动物进行社会讽刺的手法，
@@ -259,11 +257,11 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads8.wikiart.org/images/vincent-van-gogh/a-group-of-pine-trees-1889(1).jpg!Large.jpg"
+            src="/images/studies/pine.webp"
             alt="长谷川等伯·松林图屏风"
           />
           <div className="artwork-caption">
-            <div className="artwork-title">《松林图屏风》（右隻）</div>
+            <div className="artwork-title">《松林图屏风》（左隻）</div>
             <div className="artwork-meta">长谷川等伯 · 约1595年 · 纸本墨画六曲一双屏风 · 东京国立博物馆</div>
             <div className="artwork-description">
               松树在晨雾中若隐若现，浓淡不一的墨色营造出深邃的空间感。
@@ -357,7 +355,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Fujinraijin-tawaraya.jpg"
+            src="/images/studies/wind.webp"
             alt="俵屋宗达·风神雷神图屏风"
           />
           <div className="artwork-caption">
@@ -388,7 +386,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Irises_screen_2.jpg"
+            src="/images/studies/irises.webp"
             alt="尾形光琳·燕子花图屏风"
           />
           <div className="artwork-caption">
@@ -478,7 +476,7 @@ export const JapaneseArtLesson: React.FC = () => {
         <div className="lesson-info-box">
           <p><b>锦绘的技术革新</b></p>
           <p>
-            1765年，�的<b>铃木春信</b>（Suzuki Harunobu）发展出
+            1765年，<b>铃木春信</b>（Suzuki Harunobu）发展出
             <span className="term">锦绘<span className="term-en">Nishiki-e — Brocade Pictures</span></span>
             ——全彩多色套印版画。在此之前的浮世绘多为单色墨摺或简单的双三色印刷。
             锦绘使用十种以上颜色分版套印，还发展出<b>空摺</b>（Karazuri, 不着色的凹凸压印）、
@@ -496,10 +494,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="/images/downloads/Tsunami_by_hokusai_19th_century.jpg"
-            alt="葛饰北斋·神奈川冲浪里"
-          />
+          <DetailStudy work="wave" />
           <div className="artwork-caption">
             <div className="artwork-title">《神奈川冲浪里》（富嶽三十六景之一）</div>
             <div className="artwork-meta">葛饰北斋 · 约1831年 · 木版多色摺 · 多处收藏</div>
@@ -508,8 +503,7 @@ export const JapaneseArtLesson: React.FC = () => {
               远处的富士山在巨浪的框架中静静矗立——动与静、大与小、近与远的极致对比。
               北斋使用了当时新引进的<b>普鲁士蓝</b>（Berlin Blue / Bero-ai）颜料，
               赋予画面标志性的湛蓝色调。这种蓝色后来被称为"北斋蓝"（Hokusai Blue）。
-              画面构图的黄金比例、运动感的冻结瞬间和装饰性的线条韵律，
-              都深刻影响了后来的印象派和Art Nouveau艺术家。
+              画面上许多小弧线重复了大浪的弯曲方向。顺着它们看，视线仿佛也被卷了进去。
             </div>
           </div>
         </div>
@@ -535,8 +529,8 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Hiroshige-53-Stations-Hoeido-46-Shono-MFA-06.1152.jpg"
-            alt="歌川广重·东海道五十三次·�的庄野白雨"
+            src="/images/studies/shono.webp"
+            alt="歌川广重·东海道五十三次·庄野白雨"
           />
           <div className="artwork-caption">
             <div className="artwork-title">《东海道五十三次·庄野 白雨》</div>
@@ -576,10 +570,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads8.wikiart.org/00134/images/toshusai-sharaku/met-dp130230.jpg!Large.jpg"
-            alt="东洲斋写乐·三代目大谷�的鬼次の江戸兵衛"
-          />
+          <a className="scroll-link" href="https://www.metmuseum.org/art/collection/search/37358" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">《三代目大谷鬼次の奴江戸兵衛》</div>
             <div className="artwork-meta">东洲斋写乐 · 1794年 · 木版多色摺·云母摺 · 多处收藏</div>
@@ -714,10 +705,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads0.wikiart.org/images/vincent-van-gogh/almond-tree-in-blossom-1888(1).jpg!Large.jpg"
-            alt="梵高临摹广重·龟户梅屋铺"
-          />
+          <ArtworkImage src="/images/studies/plum.webp" alt="梵高，盛开的梅树（仿广重）" />
           <div className="artwork-caption">
             <div className="artwork-title">《盛开的梅树（仿广重）》</div>
             <div className="artwork-meta">文森特·梵高 · 1887年 · 布面油画 · 梵高博物馆（阿姆斯特丹）</div>
@@ -878,7 +866,7 @@ export const JapaneseArtLesson: React.FC = () => {
               <tr>
                 <td>代表人物</td>
                 <td>横山大观、竹内栖凤、上村松园</td>
-                <td>黑田清辉、藤田嗣治、�的安井曾太郎</td>
+                <td>黑田清辉、藤田嗣治、安井曾太郎</td>
               </tr>
             </tbody>
           </table>
@@ -1032,10 +1020,7 @@ export const JapaneseArtLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Foujita-auportrait-1929.jpg"
-            alt="藤田嗣治自画像"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">《自画像》</div>
             <div className="artwork-meta">藤田嗣治 · 1929年 · 布面油画 · 东京国立近代美术馆</div>

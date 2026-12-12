@@ -139,7 +139,7 @@ export const CompositionLesson: React.FC = () => {
           <p>
             <b>先学会规则，再学会打破规则。</b>有意识的"破格"与无意识的"乱放"截然不同。
             大师打破三分法时，他们清楚地知道自己在做什么、为什么这么做。
-            建议在前 100 幅练习中严格遵守三分法，之后再开始有目的的实验。
+            给同一个题材画三张构图小稿，把主体分别放在中央、三分线和边缘，比较效果。
           </p>
         </div>
 
@@ -147,16 +147,15 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads3.wikiart.org/00142/images/57726d86edc2cb3880b48f87/jan-vermeer-van-delft-003.jpg!Large.jpg"
+            src="/images/studies/milkmaid.webp"
             alt="维米尔《倒牛奶的女仆》"
           />
           <div className="artwork-caption">
             <div className="artwork-title">倒牛奶的女仆 (The Milkmaid)</div>
             <div className="artwork-meta">约翰内斯·维米尔 · 约1658年 · 布面油画 · 阿姆斯特丹国立博物馆</div>
             <div className="artwork-description">
-              女仆的头部和倒奶的双手精确地落在左侧三分线与上方三分线的交叉点附近。
-              右侧三分之二的空间用墙面和桌面的静物填充，创造出从左到右的视觉流动。
-              窗户的光线从左上方进入，沿三分法网格对角线引导视线至倒奶的动作中心。
+              先找窗框的方向，再顺着左边的光线看向女仆的脸和双手。
+              把画面分成九格，看看白墙在哪些格子里留出了安静的空间。
             </div>
           </div>
         </div>
@@ -210,8 +209,8 @@ export const CompositionLesson: React.FC = () => {
         </p>
         <ul className="lesson-list">
           <li><b>测量偏差</b>：在复杂的画面中，通过微调测量起点和终点，几乎可以在任何地方"找到"黄金比例。这是一种<b>确认偏误</b>（Confirmation Bias）。</li>
-          <li><b>缺乏文献证据</b>：在文艺复兴画家的手稿和笔记中，几乎没有明确提及使用 φ 值来安排构图的记录。达芬奇确实为卢卡·帕乔利的《神圣比例》画过插图，但这不意味着他将其系统性地应用于绑画。</li>
-          <li><b>三分法的近似</b>：三分法的分割比 1:2（= 0.5）和黄金比例的分割比 1:1.618（≈ 0.618）相差仅约 12%。在实际画面中，这个差异极其微小，肉眼几乎无法分辨。</li>
+          <li><b>缺乏文献证据</b>：在文艺复兴画家的手稿和笔记中，几乎没有明确提及使用 φ 值来安排构图的记录。达芬奇确实为卢卡·帕乔利的《神圣比例》画过插图，但这不意味着他将其系统性地应用于绘画。</li>
+          <li><b>三分法的近似</b>：三分线距边缘约为全宽的 33.3%，较近的黄金分割线约为 38.2%。可以在下图切换比较。</li>
           <li><b>审美偏好研究不一致</b>：有些心理学实验显示人们确实偏好黄金矩形，但也有大量实验无法复制这一结果。</li>
         </ul>
 
@@ -231,7 +230,7 @@ export const CompositionLesson: React.FC = () => {
           注意蒙娜丽莎的眼睛、双手和画面的金字塔结构如何与这些几何图式互动。
         </p>
 
-        <CompositionOverlay imageSrc="https://uploads5.wikiart.org/00475/images/leonardo-da-vinci/0000136308-og.JPG!Large.JPG" />
+        <CompositionOverlay />
 
         {/* ==================== 4. 对称与不对称平衡 ==================== */}
         <h2 className="lesson-section-title">四、对称与不对称平衡 (Symmetry & Asymmetric Balance)</h2>
@@ -257,11 +256,11 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads8.wikiart.org/images/giovanni-battista-piranesi/bust-of-raphael-s-church-in-the-round.jpg!Large.jpg"
-            alt="拉斐尔《雅典学院》"
+            src="/images/downloads/1280px-_The_School_of_Athens__by_Raffaello_Sanzio_da_Urbino.jpg"
+            alt="拉斐尔《雅典学派》"
           />
           <div className="artwork-caption">
-            <div className="artwork-title">雅典学院 (The School of Athens)</div>
+            <div className="artwork-title">雅典学派 (The School of Athens)</div>
             <div className="artwork-meta">拉斐尔 · 1509-1511年 · 湿壁画 · 梵蒂冈宗座宫</div>
             <div className="artwork-description">
               拉斐尔用严格的中心对称架构了这幅巨作：柏拉图与亚里士多德站在正中央的消失点上，
@@ -553,7 +552,7 @@ export const CompositionLesson: React.FC = () => {
                 <td>左右镜像</td>
                 <td>庄严、仪式、秩序</td>
                 <td>建筑、宗教画、官方肖像</td>
-                <td>拉斐尔《雅典学院》</td>
+                <td>拉斐尔《雅典学派》</td>
               </tr>
               <tr>
                 <td><b>十字形</b></td>
@@ -647,7 +646,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads2.wikiart.org/images/edgar-degas/a-ballet-seen-from-the-opera-box-1885.jpg!Large.jpg"
+            src="/images/studies/absinthe.webp"
             alt="德加《苦艾酒》"
           />
           <div className="artwork-caption">
@@ -692,7 +691,7 @@ export const CompositionLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads2.wikiart.org/images/johannes-vermeer/girl-with-a-pearl-earring-1665.jpg"
+            src="/images/studies/pearl.webp"
             alt="维米尔《戴珍珠耳环的少女》"
           />
           <div className="artwork-caption">
@@ -753,10 +752,7 @@ export const CompositionLesson: React.FC = () => {
             </div>
           </div>
           <div className="artwork-example">
-            <ArtworkImage
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Xia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg/1280px-Xia_Gui_-_Twelve_Views_of_Landscape_-_Nelson-Atkins.jpg"
-              alt="夏圭《溪山清远图》局部"
-            />
+            <span className="art-text-only">作品笔记</span>
             <div className="artwork-caption">
               <div className="artwork-title">溪山清远图 (Pure and Remote Views of Streams and Mountains)</div>
               <div className="artwork-meta">夏圭 · 南宋 · 纸本水墨 · 台北故宫博物院</div>

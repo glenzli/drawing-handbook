@@ -1,280 +1,175 @@
-import React, { useRef, useEffect, useState, useCallback } from 'react';
+import { useRef, useState } from 'react'
+import { RotateCcw } from 'lucide-react'
+import { Arcade } from '../studies/perspective/Arcade'
+import { HEIGHT, WIDTH, projectView, type View } from '../studies/perspective/projection'
+import '../studies/perspective/perspective.css'
 
-type PerspectiveType = 'one-point' | 'two-point' | 'three-point';
+const views = [
+  { label: '一点透视', yaw: 0, pitch: 0, eye: 1.6 },
+  { label: '两点透视', yaw: 32, pitch: 0, eye: 1.6 },
+  { label: '三点仰视', yaw: 32, pitch: 13, eye: 0.6 },
+  { label: '三点俯视', yaw: 42, pitch: -18, eye: 6 },
+]
+const sliders = [
+  { key: 'yaw', label: '转角', min: 0, max: 65, step: 1 },
+  { key: 'eye', label: '眼高', min: 0.5, max: 6, step: 0.1 },
+  { key: 'pitch', label: '仰俯', min: -18, max: 18, step: 1 },
+] as const
 
-interface PerspectiveOverlayProps {
-  imageSrc: string;
-  imageAlt?: string;
-  width?: number;
-  height?: number;
-}
+const plate = `0 0 ${WIDTH} ${HEIGHT}`
 
-interface Point {
-  x: number;
-  y: number;
-}
+export function PerspectiveOverlay() {
+  const [camera, setCamera] = useState<View>(views[1])
+  const [guides, setGuides] = useState(true)
+  const [simple, setSimple] = useState(false)
+  const drag = useRef<{ start: number; yaw: number } | null>(null)
+  const view = projectView(camera)
+  const { yaw, pitch, eye } = camera
 
-const PERSPECTIVE_TYPES: { id: PerspectiveType; label: string; description: string }[] = [
-  { id: 'one-point', label: '一点透视', description: '一个灭点在视平线上' },
-  { id: 'two-point', label: '两点透视', description: '两个灭点在视平线上' },
-  { id: 'three-point', label: '三点透视', description: '两个灭点在视平线上，一个在上方或下方' },
-];
-
-export const PerspectiveOverlay: React.FC<PerspectiveOverlayProps> = ({
-  imageSrc,
-  width = 700,
-  height = 450,
-}) => {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [type, setType] = useState<PerspectiveType>('one-point');
-  const [horizonY, setHorizonY] = useState(50); // percentage
-  const [showGrid, setShowGrid] = useState(true);
-  const [imageLoaded, setImageLoaded] = useState(false);
-  const imageRef = useRef<HTMLImageElement | null>(null);
-
-  // Vanishing points (as percentage of canvas dimensions)
-  const [vp1, setVp1] = useState<Point>({ x: 50, y: 50 });
-  const [vp2, setVp2] = useState<Point>({ x: 85, y: 50 });
-  const [vp3, setVp3] = useState<Point>({ x: 50, y: 10 });
-  const [dragging, setDragging] = useState<'vp1' | 'vp2' | 'vp3' | 'horizon' | null>(null);
-
-  // Load image
-  useEffect(() => {
-    const img = new Image();
-    img.crossOrigin = 'anonymous';
-    img.onload = () => {
-      imageRef.current = img;
-      setImageLoaded(true);
-    };
-    img.src = imageSrc;
-  }, [imageSrc]);
-
-  // Draw overlay
-  const draw = useCallback(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d')!;
-    const w = canvas.width;
-    const h = canvas.height;
-
-    ctx.clearRect(0, 0, w, h);
-
-    // Draw image background
-    if (imageRef.current && imageLoaded) {
-      ctx.globalAlpha = 0.6;
-      ctx.drawImage(imageRef.current, 0, 0, w, h);
-      ctx.globalAlpha = 1;
-    } else {
-      // Placeholder grid
-      ctx.fillStyle = '#1a1a26';
-      ctx.fillRect(0, 0, w, h);
-    }
-
-    const hY = (horizonY / 100) * h;
-    const p1 = { x: (vp1.x / 100) * w, y: hY };
-    const p2 = { x: (vp2.x / 100) * w, y: hY };
-    const p3 = { x: (vp3.x / 100) * w, y: (vp3.y / 100) * h };
-
-    // Draw horizon line
-    ctx.beginPath();
-    ctx.moveTo(0, hY);
-    ctx.lineTo(w, hY);
-    ctx.strokeStyle = 'rgba(126, 184, 201, 0.7)';
-    ctx.lineWidth = 2;
-    ctx.setLineDash([8, 4]);
-    ctx.stroke();
-    ctx.setLineDash([]);
-
-    // Label
-    ctx.fillStyle = 'rgba(126, 184, 201, 0.9)';
-    ctx.font = '11px Inter, sans-serif';
-    ctx.fillText('视平线 (Horizon Line)', 8, hY - 6);
-
-    // Draw perspective lines
-    const lineColor = 'rgba(200, 169, 110, 0.5)';
-    const vpColor = 'rgba(200, 169, 110, 0.9)';
-
-    const drawVanishingLines = (vp: Point, count: number) => {
-      ctx.strokeStyle = lineColor;
-      ctx.lineWidth = 1;
-
-      for (let i = 0; i < count; i++) {
-        const t = i / (count - 1);
-
-        // Lines radiating to edges of canvas
-        // Top edge
-        ctx.beginPath();
-        ctx.moveTo(vp.x, vp.y);
-        ctx.lineTo(t * w, 0);
-        ctx.stroke();
-
-        // Bottom edge
-        ctx.beginPath();
-        ctx.moveTo(vp.x, vp.y);
-        ctx.lineTo(t * w, h);
-        ctx.stroke();
-      }
-    };
-
-    const drawVPDot = (p: Point, label: string) => {
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, 6, 0, Math.PI * 2);
-      ctx.fillStyle = vpColor;
-      ctx.fill();
-      ctx.strokeStyle = 'white';
-      ctx.lineWidth = 2;
-      ctx.stroke();
-
-      ctx.fillStyle = 'white';
-      ctx.font = 'bold 11px Inter, sans-serif';
-      ctx.fillText(label, p.x + 10, p.y - 8);
-    };
-
-    if (showGrid) {
-      if (type === 'one-point') {
-        drawVanishingLines(p1, 12);
-        drawVPDot(p1, 'VP');
-      } else if (type === 'two-point') {
-        drawVanishingLines(p1, 8);
-        drawVanishingLines(p2, 8);
-        drawVPDot(p1, 'VP₁');
-        drawVPDot(p2, 'VP₂');
-      } else {
-        drawVanishingLines(p1, 6);
-        drawVanishingLines(p2, 6);
-
-        // Third VP lines (vertical convergence)
-        ctx.strokeStyle = 'rgba(168, 201, 126, 0.4)';
-        for (let i = 0; i < 8; i++) {
-          const t = i / 7;
-          ctx.beginPath();
-          ctx.moveTo(p3.x, p3.y);
-          ctx.lineTo(t * w, h);
-          ctx.stroke();
-        }
-
-        drawVPDot(p1, 'VP₁');
-        drawVPDot(p2, 'VP₂');
-
-        // VP3 dot
-        ctx.beginPath();
-        ctx.arc(p3.x, p3.y, 6, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(168, 201, 126, 0.9)';
-        ctx.fill();
-        ctx.strokeStyle = 'white';
-        ctx.lineWidth = 2;
-        ctx.stroke();
-        ctx.fillStyle = 'white';
-        ctx.fillText('VP₃', p3.x + 10, p3.y - 8);
-      }
-    }
-  }, [type, horizonY, vp1, vp2, vp3, showGrid, imageLoaded]);
-
-  useEffect(() => {
-    draw();
-  }, [draw]);
-
-  // Handle pointer events for dragging VPs
-  const handlePointerDown = useCallback((e: React.PointerEvent) => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const rect = canvas.getBoundingClientRect();
-    const mx = ((e.clientX - rect.left) / rect.width) * 100;
-    const my = ((e.clientY - rect.top) / rect.height) * 100;
-
-    const isNear = (p: Point, threshold = 3) =>
-      Math.abs(p.x - mx) < threshold && Math.abs(p.y - my) < threshold;
-
-    if (type === 'three-point' && isNear(vp3, 4)) {
-      setDragging('vp3');
-    } else if ((type === 'two-point' || type === 'three-point') && isNear({ x: vp2.x, y: horizonY }, 4)) {
-      setDragging('vp2');
-    } else if (isNear({ x: vp1.x, y: horizonY }, 4)) {
-      setDragging('vp1');
-    }
-
-    (e.target as HTMLElement).setPointerCapture(e.pointerId);
-  }, [type, vp1, vp2, vp3, horizonY]);
-
-  const handlePointerMove = useCallback((e: React.PointerEvent) => {
-    if (!dragging) return;
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const rect = canvas.getBoundingClientRect();
-    const mx = ((e.clientX - rect.left) / rect.width) * 100;
-    const my = ((e.clientY - rect.top) / rect.height) * 100;
-
-    if (dragging === 'vp1') setVp1({ x: mx, y: my });
-    else if (dragging === 'vp2') setVp2({ x: mx, y: my });
-    else if (dragging === 'vp3') setVp3({ x: mx, y: my });
-  }, [dragging]);
-
-  const handlePointerUp = useCallback(() => {
-    setDragging(null);
-  }, []);
+  const observation = !yaw && !pitch
+    ? '正对门廊平视。顺着向里延伸的地砖缝看，只有一组线向视平线上的灭点收拢。'
+    : !yaw
+      ? '正对门廊仰俯时，檐口仍水平，只有纵深线和竖线各有一个有限灭点。改变转角，再找第三组。'
+      : !pitch
+        ? '转过一个角度平视。沿地砖的两组边线寻找两个灭点，再升降眼高，看视平线穿过门扇的哪一处。'
+        : `斜看门廊，再${pitch > 0 ? '抬头，竖线向上收拢，视平线下降' : '低头，竖线向下收拢，视平线上升'}。试把仰俯调回 0°，观察立柱。`
 
   return (
-    <div className="interactive-widget">
-      <div className="widget-title">
-        <span className="widget-icon">📐</span>
-        透视线叠加工具
+    <figure className="study-plate perspective-study" id="perspective-study" aria-label="门廊透视写生">
+      <div className="study-head">
+        <div className="study-kicker">透视写生</div>
+        <strong>绕着一座门廊看</strong>
+        <p>左右拖动画面，或使用下方的滑杆。每次只改变一项，看哪组线跟着变。</p>
       </div>
-      <div className="widget-description">
-        选择透视类型，拖拽灭点 (VP) 观察透视线变化。拖动滑块调整视平线高度。
-      </div>
-
-      {/* Perspective type selector */}
-      <div className="perspective-controls">
-        {PERSPECTIVE_TYPES.map(pt => (
+      <div className="ps-presets" role="group" aria-label="取景预设">
+        {views.map(setting => (
           <button
-            key={pt.id}
-            className={`perspective-type-btn ${type === pt.id ? 'active' : ''}`}
-            onClick={() => setType(pt.id)}
-            title={pt.description}
-          >
-            {pt.label}
-          </button>
+            type="button" key={setting.label}
+            aria-pressed={setting.yaw === yaw && setting.pitch === pitch && setting.eye === eye}
+            onClick={() => setCamera(setting)}
+          >{setting.label}</button>
         ))}
-        <button
-          className={`perspective-type-btn ${showGrid ? 'active' : ''}`}
-          onClick={() => setShowGrid(!showGrid)}
-        >
-          {showGrid ? '隐藏辅助线' : '显示辅助线'}
+      </div>
+      <svg className="ps-scene" viewBox={plate} role="img" aria-label={observation}
+        onPointerDown={event => {
+          if (!event.isPrimary || event.button !== 0) return
+          event.currentTarget.setPointerCapture(event.pointerId)
+          drag.current = { start: event.clientX, yaw }
+        }}
+        onPointerMove={event => {
+          if (!drag.current || !event.currentTarget.hasPointerCapture(event.pointerId)) return
+          const dx = (event.clientX - drag.current.start) / event.currentTarget.getBoundingClientRect().width
+          const next = Math.max(0, Math.min(65, Math.round(drag.current.yaw + dx * 95)))
+          setCamera(prev => prev.yaw === next ? prev : { ...prev, yaw: next })
+        }}
+        onLostPointerCapture={() => { drag.current = null }}>
+        <Arcade view={view} guides={guides} simple={simple} />
+      </svg>
+      <div className="ps-legend">
+        <label>
+          <input type="checkbox" checked={guides} onChange={e => setGuides(e.target.checked)} />
+          辅助线
+        </label>
+        <label>
+          <input type="checkbox" checked={simple} onChange={e => setSimple(e.target.checked)} />
+          只看结构
+        </label>
+        <span>{guides ? '横虚线为视平线，箭头指向画外灭点' : '先目测，再打开辅助线核对'}</span>
+        <button type="button" onClick={() => { setCamera(views[1]); setGuides(true); setSimple(false) }}>
+          <RotateCcw size={14} aria-hidden="true" />复位
         </button>
       </div>
+      <div className="study-controls ps-sliders">
+        {sliders.map(({ key, label, min, max, step }) => {
+          const value = key === 'eye' ? `${eye.toFixed(1)} 米` : `${camera[key]}°`
+          return (
+            <label key={key}>
+              <span>{label}</span>
+              <input
+                type="range" min={min} max={max} step={step} value={camera[key]}
+                aria-label={label} aria-valuetext={value}
+                onChange={e => setCamera({ ...camera, [key]: e.target.valueAsNumber })}
+              />
+              <span>{value}</span>
+            </label>
+          )
+        })}
+      </div>
+      <figcaption className="study-note" aria-live="polite">
+        {observation}{simple && ' 盒子背面被遮住的棱用短虚线表示。'}
+        {view.widened && ' 为保留完整轮廓，取景范围已自动放宽。'}
+      </figcaption>
+    </figure>
+  )
+}
 
-      {/* Canvas */}
-      <div className="canvas-container" style={{ maxWidth: width }}>
-        <canvas
-          ref={canvasRef}
-          width={width}
-          height={height}
-          style={{ cursor: dragging ? 'grabbing' : 'grab' }}
-          onPointerDown={handlePointerDown}
-          onPointerMove={handlePointerMove}
-          onPointerUp={handlePointerUp}
-          onPointerLeave={handlePointerUp}
+// Both diagrams use the same geometry as the study, with the camera raised
+// independently of the tilt so that the top becomes visible in the second view.
+export function ElevationPair() {
+  return (
+    <figure className="ps-elevations">
+      {views.slice(2).map(setting => (
+        <div key={setting.label}>
+          <svg viewBox={plate} role="img" aria-label={setting.label + '门廊'}>
+            <Arcade view={projectView(setting)} guides />
+          </svg>
+          <p>{setting.pitch > 0 ? '低处仰望，竖线向上收拢' : '高处俯看，竖线向下收拢'}</p>
+        </div>
+      ))}
+    </figure>
+  )
+}
+
+// Sampled from the ceiling boundaries and upper tapestry edges on the
+// untrimmed 1280 × 640 reproduction. The strokes are approximate, not a scan.
+const marks = [[334, 1, 0.33], [959, 1, 0.33], [151, 71, 0.55], [1128, 67, 0.55]]
+
+export function SupperStudy() {
+  const [stage, setStage] = useState(0)
+  const [vx, vy] = [638, 316]
+  return (
+    <figure className="study-plate perspective-study" id="supper-study">
+      <div className="study-head">
+        <div className="study-kicker">名作读图</div>
+        <strong>《最后的晚餐》中的隐线</strong>
+        <p>列奥纳多·达·芬奇 · 约 1495—1498 年 · 米兰圣母感恩教堂</p>
+      </div>
+      <div className="ps-fresco">
+        <img
+          src={import.meta.env.BASE_URL + 'images/downloads/1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg'}
+          width="1280" height="640" loading="lazy" alt="达·芬奇《最后的晚餐》，长桌后的人物和食堂的格架天花"
         />
+        <svg viewBox="0 0 1280 640" aria-hidden="true">
+          {stage > 0 && marks.map(([x, y, extent], i) => {
+            const end = `${x + extent * (vx - x)} ${y + extent * (vy - y)}`
+            return (
+              <g key={i} stroke={i < 2 ? '#ffe4ae' : '#84eee0'} strokeLinecap="round" strokeWidth="4">
+                <path d={`M${x} ${y}L${end}`} />
+                {stage > 1 && <path className="ps-trace" d={`M${end}L${vx} ${vy}`} pathLength="1" />}
+              </g>
+            )
+          })}
+          {stage === 3 && (
+            <g stroke="white" strokeWidth="3.5">
+              <path strokeDasharray="15 10" d={`M0 ${vy}h1280`} />
+              <circle cx={vx} cy={vy} r="15" fill="#9c4a31" />
+            </g>
+          )}
+        </svg>
       </div>
-
-      {/* Horizon slider */}
-      <div className="slider-control" style={{ marginTop: '12px' }}>
-        <span className="slider-label">视平线</span>
-        <input
-          className="slider-input"
-          type="range"
-          min={10}
-          max={90}
-          value={horizonY}
-          onChange={e => setHorizonY(Number(e.target.value))}
-        />
-        <span className="slider-value">{horizonY}%</span>
+      <div className="study-controls ps-stages" role="group" aria-label="找出画中灭点">
+        {['看原作', '找边线', '延长线', '视平线'].map((label, i) =>
+          <button key={label} type="button" aria-pressed={stage === i} onClick={() => setStage(i)}>{label}</button>
+        )}
       </div>
-
-      <div className="color-info-text" style={{ marginTop: '6px' }}>
-        {PERSPECTIVE_TYPES.find(p => p.id === type)?.description}
-        {dragging && ' · 拖拽中…'}
-      </div>
-    </div>
-  );
-};
+      <figcaption className="study-note" aria-live="polite">
+        {[
+          '先用手指比一比天花板两侧的边线。它们如果继续延伸，会在哪里相交？',
+          '取天花板两侧的纵深边和壁毯的上缘。远墙的窗楣横跨画面，不属于这组线。',
+          '把四条边向室内延长，交会处靠近基督头部。覆线按复制图概括，交点取近似位置。',
+          '过交会处作水平线。切回原作，在纸上用四五笔概括整个房间，再安放人物。',
+        ][stage]}
+      </figcaption>
+    </figure>
+  )
+}

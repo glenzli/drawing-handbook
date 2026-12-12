@@ -1,3 +1,4 @@
+import { PointStudy } from '../studies/atelier/PointStudy';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -53,10 +54,7 @@ export const ImpressionismLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads4.wikiart.org/00335/images/nadar/camille-corot-nadar.jpg!Large.jpg"
-            alt="柯罗 维尔达弗雷"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">维尔达弗雷 (Ville-d'Avray)</div>
             <div className="artwork-meta">让-巴蒂斯特·卡米耶·柯罗 · 约1867 · 布面油画 · 华盛顿国家美术馆</div>
@@ -235,7 +233,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads4.wikiart.org/images/claude-monet/apple-trees-in-blossom-by-the-water(1).jpg!Large.jpg"
+            src="/images/downloads/Claude_Monet_-_Water_Lilies_-_1906__Ryerson.jpg"
             alt="睡莲"
           />
           <div className="artwork-caption">
@@ -252,16 +250,14 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads7.wikiart.org/images/claude-monet/boats-at-rouen.jpg!Large.jpg"
-            alt="鲁昂大教堂 (日落)"
+            src="/images/studies/rouen.webp"
+            alt="鲁昂大教堂系列"
           />
           <div className="artwork-caption">
-            <div className="artwork-title">鲁昂大教堂，正面（日落）(Rouen Cathedral, Facade (Sunset))</div>
-            <div className="artwork-meta">克劳德·莫奈 · 1892-1894 · 布面油画 · 马蒙丹-莫奈美术馆</div>
+            <div className="artwork-title">鲁昂大教堂系列（Rouen Cathedral）</div>
+            <div className="artwork-meta">克劳德·莫奈 · 1894 · 布面油画</div>
             <div className="artwork-description">
-              莫奈从同一个窗口观察鲁昂大教堂，在不同时间段反复绘制。在这幅日落版本中，
-              哥特式建筑的石雕细节完全溶解在橙金色的光辉中，教堂变成了一面承载光线的屏幕。
-              建筑的"实体"让位于光的"氛围"——这就是印象派的终极宣言。
+              在这一系列里，莫奈反复画教堂的立面。先看门洞的暗色，再找墙面上冷暖交错的笔触。
             </div>
           </div>
         </div>
@@ -282,7 +278,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads2.wikiart.org/images/pierre-auguste-renoir/a-young-woman-1875.jpg!Large.jpg"
+            src="/images/studies/galette.webp"
             alt="煎饼磨坊的舞会"
           />
           <div className="artwork-caption">
@@ -312,19 +308,11 @@ export const ImpressionismLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads2.wikiart.org/images/edgar-degas/a-ballet-seen-from-the-opera-box-1885.jpg!Large.jpg"
-            alt="舞台上的舞者（明星）"
-          />
+          <ArtworkImage src="/images/studies/ballet.webp" alt="德加《芭蕾舞课》" />
           <div className="artwork-caption">
-            <div className="artwork-title">舞台上的舞者 / 明星 (L'Étoile / The Star)</div>
-            <div className="artwork-meta">埃德加·德加 · 约1878 · 色粉画 · 巴黎奥赛美术馆</div>
-            <div className="artwork-description">
-              德加标志性的芭蕾舞题材和非对称构图的典范。首席舞者独占前景右侧，
-              而舞台后方的其他舞者和幕布间的黑衣男子（可能是赞助人）被推到暗处。
-              注意极端的高视角——仿佛从包厢向下俯视。舞者的裙纱在脚光中闪烁，
-              色粉的粉质肌理完美模拟了薄纱的轻盈感。
-            </div>
+            <div className="artwork-title">芭蕾舞课（The Ballet Class）</div>
+            <div className="artwork-meta">埃德加·德加 · 布面油画</div>
+            <div className="artwork-description">从近处白裙的轮廓出发，沿地板线看向后排。遮去画面左侧窄窄一条，再比较人物被裁切的位置和空地的形状。</div>
           </div>
         </div>
 
@@ -364,10 +352,7 @@ export const ImpressionismLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads0.wikiart.org/images/alfred-sisley/flood-at-port-marly-1872.jpg!Large.jpg"
-            alt="马尔利港洪水"
-          />
+          <a className="scroll-link" href="https://www.musee-orsay.fr/fr/oeuvres/linondation-port-marly-581" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">马尔利港洪水 (Flood at Port-Marly)</div>
             <div className="artwork-meta">阿尔弗雷德·西斯莱 · 1876 · 布面油画 · 巴黎奥赛美术馆</div>
@@ -519,28 +504,13 @@ export const ImpressionismLesson: React.FC = () => {
           试图将印象派凭直觉实践的色彩并置建立在<b>严格的科学基础</b>之上。
         </p>
         <p className="lesson-paragraph">
-          修拉的方法是将画面分解为<b>均匀的、极小的纯色圆点</b>，按照精确计算的色彩关系并列排列。
+          修拉把不同色相的小点与短笔触并置，让眼睛在一定距离以外把它们组织成色块。
           他相信，当这些色点在观者视网膜上混合时，会产生比颜料直接混合<b>更纯净、更明亮</b>的色彩效果。
           这种技法被称为<span className="term">光学混色<span className="term-en">Optical Mixture</span></span>。
           每一幅画都需要数月甚至一两年的工作——这与印象派追求的即时性形成了鲜明对比。
         </p>
 
-        <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads1.wikiart.org/images/georges-seurat/sketch-with-many-figures-for-sunday-afternoon-on-grande-jatte-1884(1).jpg!Large.jpg"
-            alt="大碗岛的星期天下午"
-          />
-          <div className="artwork-caption">
-            <div className="artwork-title">大碗岛的星期天下午 (A Sunday Afternoon on the Island of La Grande Jatte)</div>
-            <div className="artwork-meta">乔治·修拉 · 1884-1886 · 布面油画 · 芝加哥艺术博物馆</div>
-            <div className="artwork-description">
-              这幅约2×3米的巨作花了修拉两年时间完成，是点彩技法最伟大的宣言。
-              数以百万计的微小色点构成了塞纳河畔的周日休闲场景。
-              尽管手法极度理性，画面却散发出一种奇特的静谧和永恒感——
-              人物如同被凝固在琥珀中的雕像。修拉将印象派的瞬间性转化为了纪念碑式的庄严。
-            </div>
-          </div>
-        </div>
+        <PointStudy />
 
         <h3 className="lesson-subsection-title">5.2 保罗·西涅克 — 理论家与传播者</h3>
         <p className="lesson-paragraph">
@@ -611,10 +581,7 @@ export const ImpressionismLesson: React.FC = () => {
         </blockquote>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads0.wikiart.org/images/paul-cezanne/mont-sainte-victoire-1895.jpg"
-            alt="圣维克多山"
-          />
+          <a className="scroll-link" href="https://courtauld.ac.uk/highlights/montagne-sainte-victoire-with-large-pine/" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">圣维克多山 (Mont Sainte-Victoire)</div>
             <div className="artwork-meta">保罗·塞尚 · 约1887 · 布面油画 · 科陶德美术馆</div>
@@ -629,10 +596,7 @@ export const ImpressionismLesson: React.FC = () => {
         </div>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads6.wikiart.org/images/paul-gauguin/portrait-of-woman-against-the-cezanne-s-still-life-with-apples-1890.jpg!Large.jpg"
-            alt="有苹果的静物"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">有苹果的静物 (Still Life with Apples)</div>
             <div className="artwork-meta">保罗·塞尚 · 约1895-1898 · 布面油画 · 纽约现代艺术博物馆</div>
@@ -696,7 +660,7 @@ export const ImpressionismLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://uploads5.wikiart.org/images/vincent-van-gogh/portrait-possibly-of-willemien-van-gogh-1881.jpg!Large.jpg"
+              src="/images/studies/sunflowers.webp"
               alt="向日葵"
             />
             <div className="artwork-caption">
@@ -712,7 +676,7 @@ export const ImpressionismLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://uploads6.wikiart.org/images/vincent-van-gogh/au-charbonnage-café-1878(1).jpg!Large.jpg"
+              src="/images/studies/bedroom.webp"
               alt="阿尔勒的卧室"
             />
             <div className="artwork-caption">

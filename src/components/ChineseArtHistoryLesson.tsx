@@ -1,3 +1,4 @@
+import { Scroll } from '../studies/atelier/Scroll';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -61,10 +62,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/e34cbd06-4fef-0d60-968e-46e85258b3bc/full/843,/0/default.jpg"
-            alt="仰韶文化人面鱼纹彩陶盆"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">人面鱼纹彩陶盆</div>
             <div className="artwork-meta">仰韶文化半坡类型 · 约公元前5000-4000年 · 彩绘陶器 · 中国国家博物馆</div>
@@ -109,10 +107,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/541a96f7-faf6-1359-264c-5b4a6226bcf1/full/843,/0/default.jpg"
-            alt="马王堆一号墓T形帛画"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">T形帛画</div>
             <div className="artwork-meta">西汉 · 约公元前168年 · 帛画 · 湖南省博物馆</div>
@@ -139,7 +134,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
             从彩陶到帛画，中国美术确立了一个根本性的传统：<b>以线为骨</b>。
             无论是彩陶上的鱼纹、帛画上的人物还是画像石上的场景，线条始终是造型的
             主要手段。这与西方古典绘画以"面"（明暗、体积）为主导的传统形成了
-            根本性的差异，也为此后两千年的中国绑画奠定了基调。
+            根本性的差异，也为此后两千年的中国绘画奠定了基调。
           </p>
         </div>
 
@@ -167,12 +162,12 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/70f69d6a-2cac-0e55-9913-7027ca19f5cb/full/843,/0/default.jpg"
+            src="/images/studies/nymph.webp"
             alt="顾恺之 洛神赋图（宋摹本）局部"
           />
           <div className="artwork-caption">
             <div className="artwork-title">洛神赋图（宋摹本·局部）</div>
-            <div className="artwork-meta">顾恺之（原作东晋） · 宋代摹本 · 绢本设色 · 故宫博物院</div>
+            <div className="artwork-meta">传顾恺之原作 · 南宋摹本局部 · 绢本设色 · 辽宁省博物馆</div>
             <div className="artwork-description">
               根据曹植《洛神赋》绘制的长卷，以连续叙事手法展现曹植与洛水女神的相遇、
               相恋与离别。人物线条被后世称为"春蚕吐丝"——均匀细密、连绵不断，
@@ -196,7 +191,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
           <span className="term">谢赫<span className="term-en">Xie He, active c. 500</span></span>
           在其著作《古画品录》中提出了
           <span className="term">六法<span className="term-en">Six Principles of Painting</span></span>，
-          这是中国绑画史上最重要、影响最深远的理论体系。一千五百年来，六法一直是品评
+          这是中国绘画史上最重要、影响最深远的理论体系。一千五百年来，六法一直是品评
           中国画的基本标准，其影响至今不衰。
         </p>
 
@@ -207,7 +202,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
                 <th>序号</th>
                 <th>六法原文</th>
                 <th>含义解释</th>
-                <th>在绑画中的体现</th>
+                <th>在绘画中的体现</th>
               </tr>
             </thead>
             <tbody>
@@ -257,7 +252,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
             说明中国画的最高追求不是形似（"应物象形"仅排第三），而是精神层面的
             生命力和感染力。"骨法用笔"排第二，强调笔法是实现气韵的关键手段。
             这种<b>以"神"统"形"、以"意"驭"技"</b>的思想，深刻影响了此后整部
-            中国绑画史的走向，也是中国画区别于西方绑画的根本特征之一。
+            中国绘画史的走向，也是中国画区别于西方绘画的根本特征之一。
           </p>
         </div>
 
@@ -282,7 +277,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
           <b>敦煌莫高窟</b>始建于前秦建元二年（366年），此后历经北魏、西魏、北周、
           隋、唐诸朝不断开凿，成为世界上规模最大、内容最丰富的佛教艺术宝库。
           这些壁画在人物造型、色彩运用和叙事手法上不断吸收和融合西域、中原的艺术传统，
-          为隋唐绑画的全面繁荣积累了丰富的技术经验。
+          为隋唐绘画的全面繁荣积累了丰富的技术经验。
         </p>
 
         {/* ================================================================
@@ -310,7 +305,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/ba74b990-fc26-64fd-4704-328e99e1eef8/full/843,/0/default.jpg"
+            src="/images/studies/stroll.webp"
             alt="展子虔 游春图"
           />
           <div className="artwork-caption">
@@ -422,7 +417,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/9a51d50a-ce5f-2cc8-add8-91d24feb90f1/full/843,/0/default.jpg"
+            src="/images/studies/travelers.webp"
             alt="范宽 溪山行旅图"
           />
           <div className="artwork-caption">
@@ -465,7 +460,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/aa493ca1-f4d6-6ed2-d680-11da7a13736a/full/843,/0/default.jpg"
+            src="/images/studies/spring.webp"
             alt="郭熙 早春图"
           />
           <div className="artwork-caption">
@@ -499,7 +494,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">4.5 院体画与文人画的分流</h3>
         <p className="lesson-paragraph">
-          两宋时期，中国绑画史上最重要的一次分流正式完成：
+          两宋时期，中国绘画史上最重要的一次分流正式完成：
           <span className="term">院体画<span className="term-en">Academy Painting</span></span>
           与<span className="term">文人画<span className="term-en">Literati Painting</span></span>
           走上了不同的道路。
@@ -565,22 +560,8 @@ export const ChineseArtHistoryLesson: React.FC = () => {
           独创<b>"瘦金体"</b>书法，画风精细入微，对宫廷花鸟画的发展产生了巨大推动。
         </p>
 
-        <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/419ddce3-c90b-3d0c-43b3-73683a87bf98/full/843,/0/default.jpg"
-            alt="张择端 清明上河图（局部）"
-          />
-          <div className="artwork-caption">
-            <div className="artwork-title">清明上河图（局部）</div>
-            <div className="artwork-meta">张择端 · 北宋（约12世纪初） · 绢本墨笔淡设色 · 故宫博物院</div>
-            <div className="artwork-description">
-              中国最著名的风俗画长卷，以全景式的叙事手法描绘北宋都城汴京（开封）
-              的城市风貌。全卷长约5.28米，描绘了超过800个人物、近百艘船只、
-              各式车轿和建筑。虹桥段尤为精彩——一艘大船正要穿过虹桥，
-              船夫们紧张操作，桥上观者纷纷围观，极具戏剧张力。
-            </div>
-          </div>
-        </div>
+        <p className="lesson-paragraph">北宋张择端在绢上铺陈汴京城内外的日常景象。先在郊野停一停，经过虹桥，再进城。看人流、船只和屋宇怎样依次接过叙事。</p>
+        <Scroll />
 
         <blockquote className="lesson-quote">
           <p>论画以形似，见与儿童邻。赋诗必此诗，定非知诗人。</p>
@@ -597,7 +578,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
           科举制度一度中断，大量文人失去了入仕的途径，只能将满腔才情寄托于诗文书画。
           正是在这种特殊的历史条件下，
           <span className="term">文人画<span className="term-en">Literati Painting</span></span>
-          完成了从边缘到主流的历史性转变，成为中国绑画此后六百年的主导传统。
+          完成了从边缘到主流的历史性转变，成为中国绘画此后六百年的主导传统。
         </p>
 
         <h3 className="lesson-subsection-title">5.1 赵孟頫：复古与革新</h3>
@@ -624,26 +605,11 @@ export const ChineseArtHistoryLesson: React.FC = () => {
           但各自发展出截然不同的风格个性。
         </p>
 
-        <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/ef334713-4300-07e6-3bfa-522290594226/full/843,/0/default.jpg"
-            alt="黄公望 富春山居图（局部）"
-          />
-          <div className="artwork-caption">
-            <div className="artwork-title">富春山居图（局部）</div>
-            <div className="artwork-meta">黄公望 · 元（1347–1350） · 纸本水墨 · 台北故宫博物院（无用师卷）</div>
-            <div className="artwork-description">
-              黄公望晚年倾注三四年心血完成的巨作，描绘富春江两岸的秋景。
-              全卷长约7米，以"披麻皴"为主要技法，笔墨松秀淡雅，
-              将董源的南方山水传统推向了一个新的高度。被后世誉为
-              "画中兰亭"，对明清山水画产生了深远影响。
-            </div>
-          </div>
-        </div>
+        <Scroll landscape />
 
         <p className="lesson-paragraph">
           <b>黄公望</b>（1269–1354）早年做过小吏，后因事入狱，出狱后入全真教，
-          晚年专心绑画。他的代表作《富春山居图》被誉为"画中之《兰亭》"。
+          晚年专心绘画。他的代表作《富春山居图》被誉为"画中之《兰亭》"。
           此画以长卷形式描绘富春江两岸的秋日景色，笔法从披麻皴出发，
           兼以干笔渴墨，形成了疏朗清旷的独特意境。此画后来被火烧成两段——
           前段《剩山图》现藏浙江省博物馆，后段《无用师卷》现藏台北故宫博物院。
@@ -685,7 +651,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
           既有框架。明清美术的丰富与复杂，需要从多条线索来把握。
         </p>
 
-        <h3 className="lesson-subsection-title">6.1 明代前期：浙派与宫廷绑画</h3>
+        <h3 className="lesson-subsection-title">6.1 明代前期：浙派与宫廷绘画</h3>
         <p className="lesson-paragraph">
           明代初期，宫廷恢复了画院制度。以
           <span className="term">戴进<span className="term-en">Dai Jin, 1388–1462</span></span>
@@ -719,7 +685,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
           <span className="term">董其昌<span className="term-en">Dong Qichang, 1555–1636</span></span>
           是晚明最重要的画家和理论家，他提出的
           <span className="term">南北宗论<span className="term-en">Theory of Northern and Southern Schools</span></span>
-          深刻影响了此后三百年的中国绑画格局。
+          深刻影响了此后三百年的中国绘画格局。
         </p>
         <p className="lesson-paragraph">
           董其昌借用禅宗"南顿北渐"的概念，将中国山水画史分为两大系统：
@@ -734,7 +700,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
             <b>学术警示：</b>董其昌的"南北宗论"是一种<b>理论建构</b>，而非客观的历史描述。
             实际上，许多被他归入"北宗"的画家（如李唐、马远）同样具有很高的艺术成就，
             不应被简单贬低。现代艺术史学者普遍认为，南北宗论带有明显的门户之见，
-            但它作为一种影响力巨大的理论框架，确实深刻塑造了明清以来的绑画审美标准，
+            但它作为一种影响力巨大的理论框架，确实深刻塑造了明清以来的绘画审美标准，
             其影响至今仍然存在，需要辩证地看待。
           </p>
         </div>
@@ -745,7 +711,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
           <span className="term">四王<span className="term-en">Four Wangs</span></span>
           ——<b>王时敏、王鉴、王翚、王原祁</b>——为正统主流。他们忠实继承了
           董其昌的南宗理论，以临摹和集合宋元各家笔法为主要创作方法，追求
-          "集古之大成"的理想。四王的绑画技法精湛、笔墨沉稳，但被后世批评者
+          "集古之大成"的理想。四王的绘画技法精湛、笔墨沉稳，但被后世批评者
           认为过于依赖前人程式，缺乏个人创造力和时代精神。
         </p>
 
@@ -754,14 +720,11 @@ export const ChineseArtHistoryLesson: React.FC = () => {
           与四王的正统保守形成鲜明对比的是
           <span className="term">四僧<span className="term-en">Four Monk Painters</span></span>
           ——<b>弘仁、髡残、八大山人、石涛</b>。他们多为明朝遗民，国破家亡之后
-          遁入空门，以绑画表达内心的悲愤与不屈。
+          遁入空门，以绘画表达内心的悲愤与不屈。
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/4435bdc5-5779-a10b-d5b6-300b87803ff4/full/843,/0/default.jpg"
-            alt="八大山人 荷花鸳鸯图"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">荷花水禽图</div>
             <div className="artwork-meta">八大山人（朱耷） · 清初 · 纸本水墨 · 沃尔特斯美术馆</div>
@@ -816,8 +779,8 @@ export const ChineseArtHistoryLesson: React.FC = () => {
 
         <p className="lesson-paragraph">
           1840年鸦片战争之后，中国社会经历了前所未有的剧变。西方文化大规模涌入，
-          传统绑画面临着"存亡续绝"的危机。在这样的历史背景下，近现代中国美术
-          呈现出多元交汇的复杂面貌——一方面是传统绑画内部的革新与自强，
+          传统绘画面临着"存亡续绝"的危机。在这样的历史背景下，近现代中国美术
+          呈现出多元交汇的复杂面貌——一方面是传统绘画内部的革新与自强，
           另一方面是对西方艺术的学习与融合。
         </p>
 
@@ -843,15 +806,12 @@ export const ChineseArtHistoryLesson: React.FC = () => {
           <span className="term">徐悲鸿<span className="term-en">Xu Beihong, 1895–1953</span></span>
           是20世纪中国美术界最具影响力的改革者之一。他留学法国，系统学习了西方学院派
           素描和油画技法，回国后大力倡导以<b>写实主义改良中国画</b>。他批评传统文人画
-          "不求形似"的风气导致了绑画的衰败，主张将西方的素描、解剖、透视等科学方法
+          "不求形似"的风气导致了绘画的衰败，主张将西方的素描、解剖、透视等科学方法
           引入中国画教学，培养出一大批兼通中西的画家。
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/0e10c5f6-6ce6-bc14-7618-73da1ecdb718/full/843,/0/default.jpg"
-            alt="徐悲鸿 田横五百士"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">田横五百士</div>
             <div className="artwork-meta">徐悲鸿 · 1928–1930年 · 布面油画 · 349×197cm · 徐悲鸿纪念馆</div>
@@ -889,7 +849,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
         <p className="lesson-paragraph">
           <span className="term">潘天寿<span className="term-en">Pan Tianshou, 1897–1971</span></span>
           是20世纪中国画坛的另一位巨匠。他坚持中国画应走自己的道路，反对简单地
-          用西方方法改造中国画，主张<b>"中西绑画应该拉开距离"</b>。他的花鸟画
+          用西方方法改造中国画，主张<b>"中西绘画应该拉开距离"</b>。他的花鸟画
           以大开大合的构图、方硬刚健的笔力和出人意料的章法布局著称，
           在花鸟画中融入山水画的气势，创造了"花鸟大景"的新格局。
         </p>
@@ -903,14 +863,11 @@ export const ChineseArtHistoryLesson: React.FC = () => {
           <span className="term">泼墨泼彩<span className="term-en">Splashed Ink and Color</span></span>
           技法——以大面积的墨与矿物色彩泼洒于纸上，再以笔略加点染引导，
           形成气势磅礴、色墨交融的半抽象山水。他用传统中国画的材料和精神，
-          走出了一条与西方抽象绑画遥相呼应又截然不同的道路。
+          走出了一条与西方抽象绘画遥相呼应又截然不同的道路。
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/464f2e49-4321-985a-ad1f-be83d82df608/full/843,/0/default.jpg"
-            alt="吴冠中"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">吴冠中（1919–2010）</div>
             <div className="artwork-meta">摄影 · 2008年</div>
@@ -947,12 +904,12 @@ export const ChineseArtHistoryLesson: React.FC = () => {
         <ul className="lesson-list">
           <li>
             <b>宫廷传统（院体画）</b>——从汉代宫廷画家、唐代翰林画院到宋代画院、
-            清代宫廷造办处，宫廷绑画追求精工细作、形神兼备，服务于帝王的审美趣味
+            清代宫廷造办处，宫廷绘画追求精工细作、形神兼备，服务于帝王的审美趣味
             和政治需求。其代表成就包括宋徽宗的花鸟画和《清明上河图》等。
           </li>
           <li>
             <b>文人传统（文人画）</b>——从王维、苏轼到赵孟頫、元四家、四僧、四王，
-            文人画以笔墨抒发个人性情，不求形似而重意境。它在元代以后成为中国绑画的
+            文人画以笔墨抒发个人性情，不求形似而重意境。它在元代以后成为中国绘画的
             主流传统，至今仍是中国画审美体系的核心。
           </li>
           <li>
@@ -1059,7 +1016,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
         <ul className="lesson-list">
           <li>
             <b>形与神</b>——从顾恺之的"以形写神"到苏轼的"论画以形似，见与儿童邻"，
-            再到齐白石的"妙在似与不似之间"，形与神的关系始终是中国绑画最核心的
+            再到齐白石的"妙在似与不似之间"，形与神的关系始终是中国绘画最核心的
             美学议题。中国画的主流传统最终选择了"以神驭形"的道路。
           </li>
           <li>
@@ -1086,7 +1043,7 @@ export const ChineseArtHistoryLesson: React.FC = () => {
             首先记住每个时代最重要的一两位画家和一两件代表作品，然后逐步扩展。
             更重要的是，<b>要亲眼看原作</b>——再好的印刷品和屏幕图像都无法替代
             原作在笔墨、质感和气息上给予你的震撼。故宫博物院、台北故宫博物院、
-            上海博物馆、辽宁省博物馆、南京博物院都藏有大量中国绑画精品，
+            上海博物馆、辽宁省博物馆、南京博物院都藏有大量中国绘画精品，
             有机会一定要去现场感受。
           </p>
         </div>

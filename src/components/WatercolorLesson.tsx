@@ -1,3 +1,4 @@
+import { WaterStudy } from '../studies/paint/Paint';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -481,12 +482,14 @@ export const WatercolorLesson: React.FC = () => {
         <div className="lesson-info-box">
           <p><b>核心法则：湿度匹配原则</b></p>
           <p>
-            水彩的水分控制可以归结为一条简单的规则：<b>笔的湿度应当等于或小于纸面的湿度</b>。
+            水彩的水分控制可以归结为一条简单的规则：<b>在半干色层上想避免回流，可先吸去笔腹多余的水</b>。
             当笔比纸湿时，多余的水会向干燥区域流动并推挤色素，造成不可控的水痕（Bloom）。
-            当笔比纸干或相当时，颜料会被纸面吸收，边缘可控。这就是为什么从湿到干的过程中
+            也可以故意引入一滴水，利用它留下的边缘。这就是为什么从湿到干的过程中
             需要不断用纸巾或布调节笔中的水分量。
           </p>
         </div>
+
+        <WaterStudy />
 
         <h3 className="lesson-subsection-title">3.3 "水花"效果——成因与应对</h3>
         <p className="lesson-paragraph">
@@ -949,15 +952,13 @@ export const WatercolorLesson: React.FC = () => {
         <div className="artwork-example">
           <ArtworkImage
             src="https://uploads2.wikiart.org/images/john-singer-sargent/the-fountain-villa-torlonia-frascati-italy-1907.jpg!Large.jpg"
-            alt="萨金特《托洛尼亚别墅的喷泉》水彩画"
+            alt="萨金特《托洛尼亚别墅的喷泉》布面油画，供跨媒介比较"
           />
           <div className="artwork-caption">
             <div className="artwork-title">托洛尼亚别墅的喷泉 (The Fountain, Villa Torlonia, Frascati)</div>
-            <div className="artwork-meta">John Singer Sargent · 1907 · 水彩纸本 · 芝加哥艺术博物馆</div>
+            <div className="artwork-meta">John Singer Sargent · 1907 · 布面油画 · 芝加哥艺术博物馆</div>
             <div className="artwork-description">
-              萨金特水彩的典范——注意阳光透过树叶在喷泉和地面上投射的斑驳光影。
-              每一片叶子的光影都是用一两笔直接完成，没有任何修饰或犹豫的痕迹。
-              暗部的深色果断有力，亮部的留白大胆精准。这种"举重若轻"的自信正是萨金特风格的精髓。
+              <a href="https://artsandculture.google.com/asset/the-fountain-villa-torlonia-frascati-italy/ygHTOAs5deONKw" target="_blank" rel="noreferrer">对照这幅油画</a>。看树影间的几处亮斑，油画可在深色上再添厚重的亮色。若改用透明水彩，哪些地方要先留出纸白？试着画一张只分三种明度的底稿。
             </div>
           </div>
         </div>
@@ -1019,13 +1020,10 @@ export const WatercolorLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/en/8/8c/Wu_Guanzhong_Erta.jpg"
-            alt="吴冠中水彩作品"
-          />
+          <a className="scroll-link" href="https://hk.art.museum/sc/web/ma/collections/wu-guanzhongs-paintings-and-personal-archives.html" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">双燕</div>
-            <div className="artwork-meta">吴冠中 · 水墨设色 · 中国美术馆</div>
+            <div className="artwork-meta">吴冠中 · 1981 · 水墨设色 · 香港艺术馆</div>
             <div className="artwork-description">
               吴冠中标志性的江南水乡题材。黑白灰的水墨基调中点缀着鲜明的色彩——
               这种"以少胜多"的用色哲学深受东方美学影响。大面积的留白暗示了天空和水面的空间，

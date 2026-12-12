@@ -1,3 +1,5 @@
+import { FigureGround } from '../studies/atelier/FigureGround';
+import { ProcessPlate } from '../studies/atelier/ProcessPlate';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -165,6 +167,8 @@ export const LineAndShapeLesson: React.FC = () => {
           </p>
         </div>
 
+        <ProcessPlate kind="line" />
+
         <h3 className="lesson-subsection-title">速度 (Speed)</h3>
 
         <p className="lesson-paragraph">
@@ -293,7 +297,7 @@ export const LineAndShapeLesson: React.FC = () => {
         <h2 className="lesson-section-title">三、线条的类型</h2>
 
         <p className="lesson-paragraph">
-          在实际绑画实践中，线条根据其功能和表现方式可以细分为多种类型。
+          在实际绘画实践中，线条根据其功能和表现方式可以细分为多种类型。
           理解这些类型不仅有助于分析大师作品，更能帮助你在自己的画面中
           有意识地选择和运用不同的线条语言。
         </p>
@@ -664,16 +668,6 @@ export const LineAndShapeLesson: React.FC = () => {
           负形则是主体<b>周围</b>和<b>之间</b>的空白区域。
         </p>
 
-        <div className="artwork-example">
-          <ArtworkImage
-            src="/images/negative_space_rubin.png"
-            alt="正负形示意图"
-            className="artwork-img"
-            loading="lazy"
-          />
-          <div className="artwork-caption">正负形转换（鲁宾之壶）：图中白色的花瓶（正形）与黑色的侧脸轮廓（负形）互为依存，图底关系在此发生翻转</div>
-        </div>
-
         <p className="lesson-paragraph">
           初学者往往只关注正形——他们画一个花瓶，就只看花瓶。
           但有经验的画家知道，<b>负形同样重要</b>，甚至可以说，
@@ -689,26 +683,10 @@ export const LineAndShapeLesson: React.FC = () => {
           <span className="term">图—底关系<span className="term-en">Figure-Ground Relationship</span></span>
           错觉图。这张图可以被看成一个白色花瓶（白色为正形），
           也可以被看成两张黑色的面对面的侧脸（黑色为正形）。
-          你的大脑无法同时将两者都识别为"图"——
-          在任一时刻，一个必须是图（前景），另一个必须是底（背景）。
+          切换下面的提示，看看同一条曲线怎样在两种读法中变换身份。
         </p>
 
-        <div className="artwork-example">
-          <ArtworkImage
-            src="/images/downloads/Cup_or_faces_paradox.svg"
-            alt="鲁宾之壶——经典的图底关系错觉图"
-          />
-          <div className="artwork-caption">
-            <div className="artwork-title">鲁宾之壶（Rubin's Vase）</div>
-            <div className="artwork-meta">埃德加·鲁宾 · 1915 · 图底错觉图</div>
-            <div className="artwork-description">
-              这个经典的错觉图完美展示了正形与负形的互换关系。
-              白色区域可以被感知为花瓶（正形），此时黑色区域退为背景（负形）；
-              反之，黑色区域可以被感知为两张相对的面孔，白色退为背景。
-              它告诉我们：正形与负形相互依存，没有负形就没有正形。
-            </div>
-          </div>
-        </div>
+        <FigureGround />
 
         <h3 className="lesson-subsection-title">大师如何运用负形</h3>
 
@@ -723,7 +701,7 @@ export const LineAndShapeLesson: React.FC = () => {
         <p className="lesson-paragraph">
           <b>中国画</b>中的<span className="term">留白<span className="term-en">Blank Space</span></span>
           是将负形提升到哲学高度的典范。
-          南宋马远的《寒江独钓图》中，一叶扁舟上的渔翁只占画面很小的面积，
+          传为南宋马远所作的《寒江独钓图》中，一叶扁舟上的渔翁只占画面很小的面积，
           周围大片空白代表着茫茫江水和无边苍穹。
           这些"空白"并非"没有画"——它们是画面不可分割的组成部分，
           承载着意境和想象空间。正所谓<em>"计白当黑"</em>——
@@ -789,10 +767,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads0.wikiart.org/images/henri-matisse/the-dancer-1949.jpg!Large.jpg"
-            alt="马蒂斯《舞蹈》"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">舞蹈 (La Danse I)</div>
             <div className="artwork-meta">亨利·马蒂斯 · 1909 · 布面油画 · 纽约现代艺术博物馆 (MoMA)</div>
@@ -826,10 +801,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads2.wikiart.org/images/egon-schiele/composition-with-three-male-figures-self-portrait-1911.jpg!Large.jpg"
-            alt="席勒自画像"
-          />
+          <a className="scroll-link" href="https://onlinecollection.leopoldmuseum.org/en/object/528-self-portrait-with-chinese-lantern-plant/" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">拿灯笼草的自画像 (Self-Portrait with Physalis)</div>
             <div className="artwork-meta">埃贡·席勒 · 1912 · 油画与不透明水彩 · 利奥波德博物馆，维也纳</div>
@@ -914,7 +886,7 @@ export const LineAndShapeLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg"
+              src="/images/studies/hands.webp"
               alt="丢勒《祈祷之手》"
             />
             <div className="artwork-caption">
@@ -936,7 +908,7 @@ export const LineAndShapeLesson: React.FC = () => {
         <h2 className="lesson-section-title">七、线条在不同画种中的角色</h2>
 
         <p className="lesson-paragraph">
-          线条在不同的绑画媒介和风格中扮演着不同的角色——
+          线条在不同的绘画媒介和风格中扮演着不同的角色——
           在有些画种中它是绝对的主角，在另一些中则隐退为配角甚至完全消失。
           理解这些差异，有助于你根据所选媒介调整自己的线条策略。
         </p>
@@ -952,7 +924,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <p className="lesson-paragraph">
-          素描被认为是所有绑画训练的基础。
+          素描被认为是所有绘画训练的基础。
           文艺复兴时期的意大利画坊（bottega）中，
           学徒要花数年时间练习素描，才被允许接触颜料。
           安格尔说过：<em>"素描是绘画的正直。"</em>
@@ -1052,7 +1024,7 @@ export const LineAndShapeLesson: React.FC = () => {
             同样的材料（墨汁与宣纸），追求同样的美学原则。
             书法中对线条的讲究——起笔、行笔、收笔的力度变化，
             中锋与侧锋的切换，干湿浓淡的墨色变化——
-            同样适用于绑画中的线条。这就是中国艺术理论中
+            同样适用于绘画中的线条。这就是中国艺术理论中
             <span className="term">"书画同源"<span className="term-en">Calligraphy and Painting Share the Same Origin</span></span>
             的深层含义。
           </p>

@@ -1,207 +1,80 @@
-import React, { useRef, useState, useEffect, useCallback } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { rgbToLuminance } from '../lib/colorEngine';
+import { BeforeAfter } from './BeforeAfter';
+import '../studies/atelier/atelier.css';
 
-interface ValueAnalyzerProps {
-  imageSrc: string;
-  imageAlt?: string;
-}
+const painting = import.meta.env.BASE_URL + 'images/downloads/1280px-The_Night_Watch_-_HD.jpg';
+const modes = [[0,'原作'],[256,'灰度'],[2,'二值'],[3,'三值'],[5,'五值']] as const;
 
-export const ValueAnalyzer: React.FC<ValueAnalyzerProps> = ({
-  imageSrc,
-}) => {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const histCanvasRef = useRef<HTMLCanvasElement>(null);
-  const [showGrayscale, setShowGrayscale] = useState(false);
-  const [posterize, setPosterize] = useState(false);
-  const [posterizeLevels, setPosterizeLevels] = useState(5);
-  const [imageLoaded, setImageLoaded] = useState(false);
-  const [originalData, setOriginalData] = useState<ImageData | null>(null);
-  const imageRef = useRef<HTMLImageElement | null>(null);
+export function ValueAnalyzer() {
+  const [levels, setLevels] = useState(3);
+  const [boundary, setBoundary] = useState(95);
+  const [compare, setCompare] = useState(true);
+  const [values, setValues] = useState<{ data: Uint8Array; width: number; height: number }>();
+  const [failed, setFailed] = useState(false);
+  const canvas = useRef<HTMLCanvasElement>(null);
 
-  const CANVAS_W = 500;
-  const CANVAS_H = 350;
-  const HIST_W = 500;
-  const HIST_H = 120;
-
-  // Load image
   useEffect(() => {
     const img = new Image();
-    img.crossOrigin = 'anonymous';
     img.onload = () => {
-      imageRef.current = img;
-      setImageLoaded(true);
-
-      const canvas = canvasRef.current;
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d')!;
-
-      // Draw original image
-      const scale = Math.min(CANVAS_W / img.width, CANVAS_H / img.height);
-      const dw = img.width * scale;
-      const dh = img.height * scale;
-      canvas.width = Math.round(dw);
-      canvas.height = Math.round(dh);
-
-      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-      setOriginalData(ctx.getImageData(0, 0, canvas.width, canvas.height));
+      const work = document.createElement('canvas');
+      const width = work.width = Math.min(img.naturalWidth, 1080);
+      const height = work.height = Math.round(width * img.naturalHeight/img.naturalWidth);
+      const ctx = work.getContext('2d');
+      if (!ctx) { setFailed(true); return; }
+      ctx.drawImage(img,0,0,width,height);
+      const source = ctx.getImageData(0,0,width,height).data;
+      const data = new Uint8Array(width*height);
+      for (let i = 0; i < data.length; i++) data[i] = rgbToLuminance(source[4*i],source[4*i+1],source[4*i+2]);
+      setValues({data,width,height});
     };
-    img.src = imageSrc;
-  }, [imageSrc]);
+    img.onerror = () => setFailed(true);
+    img.src = painting;
+    return () => { img.onload = img.onerror = null; };
+  }, []);
 
-  // Apply effects and draw histogram
-  const applyEffect = useCallback(() => {
-    const canvas = canvasRef.current;
-    const histCanvas = histCanvasRef.current;
-    if (!canvas || !histCanvas || !originalData) return;
-
-    const ctx = canvas.getContext('2d')!;
-    const histCtx = histCanvas.getContext('2d')!;
-
-    // Clone original data
-    const data = new ImageData(
-      new Uint8ClampedArray(originalData.data),
-      originalData.width,
-      originalData.height
-    );
-
-    const histogram = new Array(256).fill(0);
-    const pixels = data.data;
-
-    for (let i = 0; i < pixels.length; i += 4) {
-      const r = pixels[i], g = pixels[i + 1], b = pixels[i + 2];
-
-      if (showGrayscale || posterize) {
-        let lum = rgbToLuminance(r, g, b);
-
-        if (posterize) {
-          const step = 255 / (posterizeLevels - 1);
-          lum = Math.round(Math.round(lum / step) * step);
-        }
-
-        pixels[i] = lum;
-        pixels[i + 1] = lum;
-        pixels[i + 2] = lum;
-        histogram[lum]++;
-      } else {
-        const lum = rgbToLuminance(r, g, b);
-        histogram[lum]++;
-      }
-    }
-
-    ctx.putImageData(data, 0, 0);
-
-    // Draw histogram
-    histCanvas.width = HIST_W;
-    histCanvas.height = HIST_H;
-    histCtx.clearRect(0, 0, HIST_W, HIST_H);
-
-    const maxCount = Math.max(...histogram);
-
-    // Background
-    histCtx.fillStyle = '#0e0e16';
-    histCtx.fillRect(0, 0, HIST_W, HIST_H);
-
-    // Zone labels
-    const zones = [
-      { label: '暗', start: 0, end: 51, color: 'rgba(255,255,255,0.1)' },
-      { label: '较暗', start: 51, end: 102, color: 'rgba(255,255,255,0.05)' },
-      { label: '中间', start: 102, end: 153, color: 'rgba(255,255,255,0.1)' },
-      { label: '较亮', start: 153, end: 204, color: 'rgba(255,255,255,0.05)' },
-      { label: '亮', start: 204, end: 256, color: 'rgba(255,255,255,0.1)' },
-    ];
-
-    zones.forEach(zone => {
-      const x1 = (zone.start / 256) * HIST_W;
-      const x2 = (zone.end / 256) * HIST_W;
-      histCtx.fillStyle = zone.color;
-      histCtx.fillRect(x1, 0, x2 - x1, HIST_H);
-
-      // Label
-      histCtx.fillStyle = 'rgba(255,255,255,0.3)';
-      histCtx.font = '10px Inter, sans-serif';
-      histCtx.textAlign = 'center';
-      histCtx.fillText(zone.label, (x1 + x2) / 2, HIST_H - 4);
-    });
-
-    // Bars
-    const barW = HIST_W / 256;
-    for (let i = 0; i < 256; i++) {
-      const barH = maxCount > 0 ? (histogram[i] / maxCount) * (HIST_H - 20) : 0;
-      const x = i * barW;
-
-      // Color based on value
-      const gray = Math.round(i * 0.6 + 40);
-      histCtx.fillStyle = `rgb(${gray}, ${gray}, ${gray + 20})`;
-      histCtx.fillRect(x, HIST_H - 16 - barH, barW, barH);
-    }
-  }, [originalData, showGrayscale, posterize, posterizeLevels]);
+  const hist = useMemo(() => {
+    const bins = new Array<number>(64).fill(0);
+    if (values) for (const v of values.data) bins[v >> 2]++;
+    return bins.map(n => n / Math.max(1, ...bins));
+  }, [values]);
 
   useEffect(() => {
-    if (imageLoaded) applyEffect();
-  }, [applyEffect, imageLoaded]);
+    const ctx = canvas.current?.getContext('2d');
+    if (!ctx || !values || !levels) return;
+    const { data, width, height } = values;
+    const out = ctx.createImageData(width,height);
+    const step = 255/(levels-1);
+    for (let i = 0; i < data.length; i++) {
+      const v = data[i];
+      const tone = levels === 2 ? (v < boundary ? 0 : 255) : Math.round(v/step)*step;
+      out.data[4*i] = out.data[4*i+1] = out.data[4*i+2] = tone;
+      out.data[4*i+3] = 255;
+    }
+    ctx.putImageData(out,0,0);
+  }, [values,levels,boundary,compare]);
 
-  return (
-    <div className="interactive-widget">
-      <div className="widget-title">
-        <span className="widget-icon">🌗</span>
-        明暗分析器
-      </div>
-      <div className="widget-description">
-        将图像转为灰度查看明暗关系，或色阶简化来分析画面的黑白灰结构
-      </div>
-
-      <div className="widget-btn-group">
-        <button
-          className="widget-btn"
-          onClick={() => { setShowGrayscale(!showGrayscale); if (!showGrayscale) setPosterize(false); }}
-          style={showGrayscale ? { background: 'var(--accent-glow)', borderColor: 'var(--accent-dim)', color: 'var(--accent-bright)' } : {}}
-        >
-          {showGrayscale ? '显示原图' : '转为灰度'}
-        </button>
-        <button
-          className="widget-btn"
-          onClick={() => { setPosterize(!posterize); if (!posterize) setShowGrayscale(true); }}
-          style={posterize ? { background: 'var(--accent-glow)', borderColor: 'var(--accent-dim)', color: 'var(--accent-bright)' } : {}}
-        >
-          色阶简化
-        </button>
-      </div>
-
-      {posterize && (
-        <div className="slider-control">
-          <span className="slider-label">层级数</span>
-          <input
-            className="slider-input"
-            type="range"
-            min={2}
-            max={10}
-            value={posterizeLevels}
-            onChange={e => setPosterizeLevels(Number(e.target.value))}
-          />
-          <span className="slider-value">{posterizeLevels}</span>
-        </div>
-      )}
-
-      <div className="value-analyzer-layout" style={{ marginTop: '12px' }}>
-        <div className="value-analyzer-image">
-          <div className="canvas-container">
-            <canvas ref={canvasRef} />
-          </div>
-        </div>
-      </div>
-
-      {/* Histogram */}
-      <div style={{ marginTop: '12px' }}>
-        <div style={{ fontSize: '13px', color: 'var(--text-secondary)', marginBottom: '6px', fontWeight: 500 }}>
-          明暗分布直方图
-        </div>
-        <div className="canvas-container" style={{ maxWidth: HIST_W }}>
-          <canvas ref={histCanvasRef} width={HIST_W} height={HIST_H} />
-        </div>
-        <div className="color-info-text" style={{ marginTop: '4px' }}>
-          左侧 = 暗部（阴影） · 中间 = 灰调 · 右侧 = 亮部（高光）
-        </div>
-      </div>
+  const original = <img alt="伦勃朗《夜巡》" src={painting} />;
+  const study = <canvas ref={canvas} width={values?.width} height={values?.height} role="img"
+    aria-label={'夜巡 · ' + modes.find(([n])=>n===levels)?.[1]} />;
+  return <figure className="study-plate atelier value-study" data-study="">
+    <header className="study-head"><span className="study-kicker">明度归纳</span><h4>《夜巡》里，哪几处光把人群连在一起？</h4>
+      <p>先选原作，在纸上圈出三块亮色。再切回三值，左右拖动分界线，检验自己的判断。</p>
+    </header>
+    <div className="value-picture">
+      {!levels || !values ? original : compare ? <BeforeAfter original={original}>{study}</BeforeAfter> : study}
     </div>
-  );
-};
+    {!failed && <div className="study-controls">
+      {modes.map(([n,name])=><button key={n} aria-pressed={levels===n} onClick={()=>setLevels(n)}>{name}</button>)}
+      {levels > 0 && <label><input type="checkbox" checked={compare} onChange={e=>setCompare(e.target.checked)} /> 左右对照</label>}
+      {levels === 2 && <label>黑白分界 <input type="range" min="20" max="225" value={boundary} onChange={e=>setBoundary(+e.target.value)} />{boundary}</label>}
+      <details><summary>原作的明度分布</summary>
+        <div className="value-bars" role="img" aria-label="由左至右从暗到亮，柱高表示画面中各明度所占的相对面积">
+          {hist.map((n,i)=><i key={i} style={{height:n*100+'%'}} />)}
+        </div>
+        左暗右亮。柱越高，画面中相应的灰度所占面积越大。
+      </details>
+    </div>}
+    <figcaption className="study-note">留意中央人物的黄衣与左侧女孩之间的暗部。屏幕灰度只帮我们比较大块关系，分界仍需自己取舍。 <a href="#light-and-shadow/study">回看光照示范</a></figcaption>
+  </figure>;
+}

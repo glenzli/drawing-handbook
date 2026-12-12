@@ -1,0 +1,93 @@
+.paint-study {
+  container: paint / inline-size;
+  font-size: .94rem;
+}
+.paint-study .study-head h4 {
+  font: 600 1.28rem/1.5 var(--font-serif);
+  margin-block: .25rem;
+}
+.paint-study .study-head p, .paint-study .study-controls p {
+  color: #5a554b;
+  font-size: .93em;
+  line-height: 1.75;
+}
+.paint-study canvas { width: 100%; }
+.paint-pair, .paint-options { display: grid; gap: .5rem; }
+.paint-pair {
+  grid-template-columns: 1fr 1fr;
+  text-align: center;
+  font-size: .9rem;
+  color: #665541;
+  gap: 3px;
+}
+.paint-pair span { display: inline-block; margin-top: .4rem; }
+.paint-study .study-controls { display: grid; grid-template-columns: minmax(0,1fr); }
+.paint-options { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.paint-study button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: .28rem .6rem;
+  min-height: 38px;
+  gap: .4rem;
+  color: inherit;
+  font: inherit;
+  background: transparent;
+  border: 1px solid #d8cdbd;
+  border-radius: 6px;
+}
+.paint-study button svg { width: 16px; height: 16px; }
+.paint-study button:enabled:hover { background: #f6f1e6; }
+.paint-study button[aria-pressed="true"],
+.paint-study button[aria-pressed="true"]:hover {
+  color: white;
+  border-color: #3e655e;
+  background: #3e655e;
+}
+.paint-scrub {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) 4em;
+  align-items: center;
+  gap: .65rem;
+  font-size: .92rem;
+  font-variant-numeric: tabular-nums;
+}
+.paint-scrub span { text-align: right; }
+.paint-time { grid-template-columns: auto auto minmax(0,1fr) 3.5em; }
+.paint-scrub input { width: 100%; height: 36px; accent-color: #3e655e; cursor: pointer; }
+.paint-scrub input:disabled { cursor: default; }
+.paint-compare { position: relative; }
+.paint-compare[data-active="true"] { cursor: ew-resize; touch-action: pan-y pinch-zoom; user-select: none; }
+.paint-compare canvas { pointer-events: none; }
+.paint-compare canvas:nth-child(2) { position: absolute; inset: 0; }
+.paint-compare span {
+  position: absolute;
+  top: .6rem;
+  color: #fff8e9;
+  background: #28231ccc;
+  font-size: .8rem;
+  padding: .2rem .45rem;
+  border-radius: 4px;
+  pointer-events: none;
+}
+.paint-before { left: .6rem; }
+.paint-after { right: .6rem; }
+.paint-compare i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #fff9eb;
+  box-shadow: 0 0 4px #342408;
+  pointer-events: none;
+}
+@container paint (max-width: 516px) {
+  .paint-study button { font-size: .88rem; padding-inline: .4rem; }
+  .paint-study .paint-compare + .study-controls .paint-options { grid-template-columns: repeat(2,1fr); }
+  .paint-scrub { gap: .5rem; grid-template-columns: auto minmax(0,1fr) 3.5em; }
+  .paint-time { grid-template-columns: auto auto minmax(0,1fr) 3.2em; }
+}
+@container paint (max-width: 355px) {
+  .paint-time { grid-template-columns: minmax(0,1fr) minmax(0,1fr) 3.2em; }
+  .paint-time input { grid-row: 2; grid-column: 1 / -1; }
+}

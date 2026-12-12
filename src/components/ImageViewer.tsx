@@ -1,92 +1,70 @@
-import React, { useRef, useState, useCallback } from 'react';
-import { ZoomIn, ZoomOut, RotateCcw } from 'lucide-react';
-import { ArtworkImage } from './ArtworkImage';
+import { useEffect, useRef, useState } from 'react';
+import { Minus, Plus, RotateCcw, X } from 'lucide-react';
 
-interface ImageViewerProps {
-  src: string;
-  alt?: string;
-  maxHeight?: number;
-}
+export function ImageViewer({ src, alt, close }: { src: string; alt: string; close: () => void }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const image = useRef<HTMLImageElement>(null);
+  const [zoom, setZoom] = useState(1);
+  const [offset, setOffset] = useState([0,0]);
+  const start = useRef<number[]>([]);
 
-export const ImageViewer: React.FC<ImageViewerProps> = ({
-  src,
-  alt = '',
-  maxHeight = 500,
-}) => {
-  const containerRef = useRef<HTMLDivElement>(null);
-  const [scale, setScale] = useState(1);
-  const [translate, setTranslate] = useState({ x: 0, y: 0 });
-  const [isDragging, setIsDragging] = useState(false);
-  const [dragStart, setDragStart] = useState({ x: 0, y: 0 });
-
-  const handleZoomIn = () => setScale(s => Math.min(5, s * 1.3));
-  const handleZoomOut = () => setScale(s => Math.max(0.5, s / 1.3));
-  const handleReset = () => {
-    setScale(1);
-    setTranslate({ x: 0, y: 0 });
-  };
-
-  const handleWheel = useCallback((e: React.WheelEvent) => {
-    e.preventDefault();
-    const delta = e.deltaY > 0 ? 0.9 : 1.1;
-    setScale(s => Math.max(0.5, Math.min(5, s * delta)));
+  useEffect(() => {
+    const current = dialog.current!;
+    current.showModal();
+    const center = () => setOffset([0,0]);
+    window.addEventListener('resize', center);
+    return () => { current.close(); window.removeEventListener('resize', center); };
   }, []);
 
-  const handlePointerDown = useCallback((e: React.PointerEvent) => {
-    if (scale <= 1) return;
-    setIsDragging(true);
-    setDragStart({ x: e.clientX - translate.x, y: e.clientY - translate.y });
-    (e.target as HTMLElement).setPointerCapture(e.pointerId);
-  }, [scale, translate]);
+  function pan(x: number, y: number, z = zoom) {
+    const img = image.current;
+    if (!img?.naturalWidth) return;
+    const fit = Math.min(img.clientWidth / img.naturalWidth, img.clientHeight / img.naturalHeight);
+    function bound(distance: number, overflow: number) {
+      const limit = Math.max(0,overflow / 2);
+      return Math.max(-limit,Math.min(limit,distance));
+    }
+    setOffset([bound(x, img.naturalWidth * fit * z - img.clientWidth),
+      bound(y, img.naturalHeight * fit * z - img.clientHeight)]);
+  }
 
-  const handlePointerMove = useCallback((e: React.PointerEvent) => {
-    if (!isDragging) return;
-    setTranslate({
-      x: e.clientX - dragStart.x,
-      y: e.clientY - dragStart.y,
-    });
-  }, [isDragging, dragStart]);
+  function scale(z: number) {
+    const next = Math.min(5,Math.max(1,z));
+    pan(offset[0]*next/zoom, offset[1]*next/zoom, next);
+    setZoom(next);
+  }
 
-  const handlePointerUp = useCallback(() => {
-    setIsDragging(false);
-  }, []);
-
-  return (
-    <div
-      ref={containerRef}
-      className="image-viewer"
-      style={{ maxHeight, overflow: 'hidden' }}
-      onWheel={handleWheel}
-      onPointerDown={handlePointerDown}
-      onPointerMove={handlePointerMove}
-      onPointerUp={handlePointerUp}
-      onPointerLeave={handlePointerUp}
-    >
-      <ArtworkImage
-        src={src}
-        alt={alt}
-        style={{
-          transform: `translate(${translate.x}px, ${translate.y}px) scale(${scale})`,
-          transformOrigin: 'center center',
-          maxHeight,
-          width: '100%',
-          objectFit: 'contain',
-          transition: isDragging ? 'none' : 'transform 0.15s ease-out',
-        }}
-        draggable={false}
-      />
-
-      <div className="image-viewer-controls">
-        <button className="viewer-btn" onClick={handleZoomIn} title="放大">
-          <ZoomIn size={16} />
-        </button>
-        <button className="viewer-btn" onClick={handleZoomOut} title="缩小">
-          <ZoomOut size={16} />
-        </button>
-        <button className="viewer-btn" onClick={handleReset} title="重置">
-          <RotateCcw size={16} />
-        </button>
-      </div>
+  return <dialog className="art-zoom" ref={dialog} aria-label={alt} onCancel={close}
+    onKeyDown={e=>{
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key === '+' || e.key === '=') scale(zoom+.5);
+      if (e.key === '-') scale(zoom-.5);
+      if (e.key === '0') scale(1);
+      if (e.key === 'ArrowLeft') pan(offset[0]+60,offset[1]);
+      if (e.key === 'ArrowRight') pan(offset[0]-60,offset[1]);
+      if (e.key === 'ArrowUp') pan(offset[0],offset[1]+60);
+      if (e.key === 'ArrowDown') pan(offset[0],offset[1]-60);
+    }}>
+    <div className="zoom-toolbar">
+      <span>{alt}</span>
+      <button onClick={()=>scale(zoom-.5)} aria-label="缩小" disabled={zoom===1}><Minus /></button>
+      {zoom*100}%
+      <button onClick={()=>scale(zoom+.5)} aria-label="放大" disabled={zoom===5}><Plus /></button>
+      <button onClick={()=>scale(1)} aria-label="复位"><RotateCcw /></button>
+      <button onClick={close} aria-label="关闭大图"><X /></button>
     </div>
-  );
-};
+    <div className="zoom-field" style={{cursor:zoom===1?'zoom-in':'grab'}}
+      onDoubleClick={()=>scale(zoom===1?2:1)}
+      onPointerDown={e=>{
+        start.current=[e.clientX-offset[0],e.clientY-offset[1]];
+        e.currentTarget.setPointerCapture(e.pointerId);
+      }}
+      onPointerMove={e=>{
+        if (zoom>1 && e.currentTarget.hasPointerCapture(e.pointerId)) {
+          pan(e.clientX-start.current[0],e.clientY-start.current[1]);
+        }
+      }}>
+      <img ref={image} src={src} alt={alt} draggable={false} style={{transform:'translate('+offset[0]+'px,'+offset[1]+'px) scale('+zoom+')'}} />
+    </div>
+  </dialog>;
+}

@@ -1,3 +1,4 @@
+import { DetailStudy } from '../studies/atelier/DetailStudy';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -61,7 +62,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads8.wikiart.org/images/henri-matisse/woman-in-a-hat.jpg!Large.jpg"
+            src="https://uploads4.wikiart.org/images/henri-matisse/woman-with-hat-1905.jpg"
             alt="戴帽子的女人"
           />
           <div className="artwork-caption">
@@ -84,10 +85,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads0.wikiart.org/images/henri-matisse/the-dancer-1949.jpg!Large.jpg"
-            alt="舞蹈"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">舞蹈 (La Danse)</div>
             <div className="artwork-meta">亨利·马蒂斯 · 1910 · 布面油画 · 圣彼得堡冬宫博物馆</div>
@@ -247,7 +245,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads6.wikiart.org/images/edvard-munch/the-scream-1893(2).jpg"
+            src="/images/studies/scream.webp"
             alt="呐喊"
           />
           <div className="artwork-caption">
@@ -320,10 +318,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="/images/downloads/Vassily_Kandinsky__1913_-_Composition_7.jpg"
-            alt="构成第七号"
-          />
+          <DetailStudy work="composition" />
           <div className="artwork-caption">
             <div className="artwork-title">构成第七号 (Composition VII)</div>
             <div className="artwork-meta">瓦西里·康定斯基 · 1913 · 布面油画 · 莫斯科特列季亚科夫画廊</div>
@@ -620,23 +615,17 @@ export const ModernContemporaryLesson: React.FC = () => {
         <p className="lesson-paragraph">
           <b>安迪·沃霍尔</b>（Andy Warhol, 1928–1987）是波普艺术最著名的代表，
           也是20世纪后半叶最有影响力的艺术家之一。他的核心策略是<b>机械复制</b>：
-          用丝网印刷技术将商业图像——金宝汤罐头、可口可乐瓶、美元钞票——
-          大量复制到画布上。这种做法直接挑战了传统艺术的核心价值：
-          原创性、手工痕迹、独一无二性。
+          他把商品包装等熟悉的图像排成系列，后来又用丝网印刷反复转印图像。
+          细看那些看似相同的单元，仍能找到色彩、轮廓和手工痕迹的差别。
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads7.wikiart.org/images/andy-warhol/campbell-s-soup-can-beef.jpg!Large.jpg"
-            alt="金宝汤罐头"
-          />
+          <a className="scroll-link" href="https://www.moma.org/collection/works/79809" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">金宝汤罐头 (Campbell's Soup Cans)</div>
-            <div className="artwork-meta">安迪·沃霍尔 · 1962 · 丝网印刷 · 纽约现代艺术博物馆 (MoMA)</div>
+            <div className="artwork-meta">安迪·沃霍尔 · 1962 · 布面丙烯与金属瓷漆，32 幅 · 纽约现代艺术博物馆 (MoMA)</div>
             <div className="artwork-description">
-              32幅画，每幅描绘一种不同口味的金宝汤罐头。沃霍尔选择这个题材的理由很简单：
-              "我每天午餐都喝金宝汤。二十年了，反复是同一件事。"
-              通过将日常消费品提升为"艺术"，沃霍尔模糊了高雅艺术与商业设计之间的界限。
+              每幅画描绘一种口味。先退远看一排排红与白的色带，再走近读标签上的字，找找罐底的花纹有何不同。
             </div>
           </div>
         </div>

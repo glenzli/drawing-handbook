@@ -1,3 +1,4 @@
+import { DetailStudy } from '../studies/atelier/DetailStudy';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -81,7 +82,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">2.1 画布 (Canvas)</h3>
         <p className="lesson-paragraph">
-          画布是16世纪以来西方绑画最主要的基底。它通常由<b>亚麻</b>（Linen）或<b>棉</b>（Cotton）织成，
+          画布是16世纪以来西方绘画最主要的基底。它通常由<b>亚麻</b>（Linen）或<b>棉</b>（Cotton）织成，
           绷在木制内框（Stretcher Bar）上。两种纤维各有特点：
         </p>
         <ul className="lesson-list">
@@ -105,7 +106,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">2.2 木板 (Wood Panel)</h3>
         <p className="lesson-paragraph">
-          在画布普及之前，<span className="term">木板<span className="term-en">Panel</span></span>是西方绑画最主要的基底，
+          在画布普及之前，<span className="term">木板<span className="term-en">Panel</span></span>是西方绘画最主要的基底，
           从中世纪到文艺复兴早期的几乎所有重要作品都画在木板上。常用的木材包括橡木（北欧）、
           杨木（意大利）和椴木。木板提供了极为平滑坚硬的表面，特别适合精细的蛋彩画和早期油画。
           凡·艾克的《阿尔诺芬尼夫妇像》、波提切利的《维纳斯的诞生》都画在木板上。
@@ -139,8 +140,8 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">2.4 绢 (Silk)</h3>
         <p className="lesson-paragraph">
-          <span className="term">绢本<span className="term-en">Silk Painting</span></span>是中国传统绑画的重要载体，
-          尤其在唐宋时期的宫廷绑画中占据主导地位。绢面光滑细密，适合精细的工笔表现，
+          <span className="term">绢本<span className="term-en">Silk Painting</span></span>是中国传统绘画的重要载体，
+          尤其在唐宋时期的宫廷绘画中占据主导地位。绢面光滑细密，适合精细的工笔表现，
           但随时间流逝容易氧化变黄变脆。鉴别绢本绘画的线索：画面有一种均匀的光泽和细密的丝织纹理，
           颜色因绢的老化而呈现温暖的米黄色调。日本画中也常使用绢。
         </p>
@@ -256,7 +257,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">3.1 油画 (Oil Painting)</h3>
         <p className="lesson-paragraph">
-          <span className="term">油画<span className="term-en">Oil Painting</span></span>是西方绑画五百年来的核心媒介。
+          <span className="term">油画<span className="term-en">Oil Painting</span></span>是西方绘画五百年来的核心媒介。
           辨识要点：颜料可厚可薄，表面通常有一层<b>光泽或半光泽</b>（来自干燥的油和罩光漆）；
           色彩深沉饱和，暗部尤其有<b>透明的深度感</b>；厚涂区域可见立体的笔触和颜料堆积（Impasto）；
           画面整体有一种"油润"的质感。老旧的油画表面常有细密的
@@ -265,11 +266,11 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads6.wikiart.org/images/rembrandt/a-study-for-the-great-jewish-bride.jpg!Large.jpg"
-            alt="犹太新娘（局部）"
+            src="/images/studies/bride.webp"
+            alt="犹太新娘"
           />
           <div className="artwork-caption">
-            <div className="artwork-title">犹太新娘（局部） (The Jewish Bride, detail)</div>
+            <div className="artwork-title">犹太新娘 (The Jewish Bride)</div>
             <div className="artwork-meta">伦勃朗 · 约1665—1669 · 布面油画 · 阿姆斯特丹国立博物馆</div>
             <div className="artwork-description">
               伦勃朗晚期杰作中油画媒介的极致表现：衣袖的金色区域使用了极厚的堆塑技法（Impasto），
@@ -349,7 +350,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">3.8 版画 (Printmaking)</h3>
         <p className="lesson-paragraph">
-          <span className="term">版画<span className="term-en">Print</span></span>不是直接绑画，
+          <span className="term">版画<span className="term-en">Print</span></span>不是直接绘画，
           而是通过印版转印到纸上的间接绘画形式。辨识不同版画类型需要观察印痕特征：
         </p>
         <ul className="lesson-list">
@@ -555,7 +556,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads8.wikiart.org/00206/images/guo-xi/guo-xi-early-spring-large.jpg!Large.jpg"
+            src="/images/studies/spring.webp"
             alt="早春图"
           />
           <div className="artwork-caption">
@@ -648,10 +649,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
         </ul>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="/images/downloads/Claude_Monet_-_Water_Lilies_-_1906__Ryerson.jpg"
-            alt="睡莲"
-          />
+          <DetailStudy work="lilies" />
           <div className="artwork-caption">
             <div className="artwork-title">睡莲 (Water Lilies)</div>
             <div className="artwork-meta">克劳德·莫奈 · 1906 · 布面油画 · 芝加哥艺术博物院</div>
@@ -874,7 +872,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads5.wikiart.org/images/michelangelo/the-creation-of-adam-1510.jpg"
+            src="/images/downloads/1280px-Michelangelo_-_Creation_of_Adam__cropped_.jpg"
             alt="创造亚当"
           />
           <div className="artwork-caption">

@@ -1,3 +1,4 @@
+import { GlazeStudy } from '../studies/paint/Paint';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -45,7 +46,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads1.wikiart.org/images/jan-van-eyck/portrait-of-giovanni-arnolfini-1435.jpg!Large.jpg"
+            src="/images/studies/arnolfini.webp"
             alt="阿尔诺芬尼夫妇像"
           />
           <div className="artwork-caption">
@@ -440,7 +441,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads2.wikiart.org/images/joaquin-sorolla/they-still-say-that-fish-is-expensive-1894.jpg!Large.jpg"
+            src="/images/studies/shore.webp"
             alt="索罗拉 海边漫步"
           />
           <div className="artwork-caption">
@@ -669,7 +670,7 @@ export const OilPaintingLesson: React.FC = () => {
           <p>
             <b>罩染叠加</b>：透明颜料分层叠放，光线穿过上层、被下层反射、
             再穿过上层返回——每一层只选择性地过滤某些波长。这更接近<b>彩色玻璃</b>的原理，
-            保留了更多光能，因此色彩更明亮、更纯净、更有深度。
+            改变下层反射回来的光。实际明度通常会下降，视觉上的通透感取决于底色和罩层。
           </p>
         </div>
         <p className="lesson-paragraph">
@@ -681,12 +682,14 @@ export const OilPaintingLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">6.2 通过透明层构建深度</h3>
         <p className="lesson-paragraph">
-          多层罩染的魅力在于<b>累积效果</b>：每增加一层透明颜料，色彩便深一度、暖一分。
+          多层罩染的魅力在于<b>累积效果</b>：逐层比较干后的明度和色相，冷暖变化取决于所选颜料。
           想象一块白色画布上的灰色底层——罩一层淡淡的群青，它呈现出清冷的蓝灰色；
           干后再罩一层极薄的茜草红，蓝色底调透过红色显现出深沉的紫罗兰色调。
           这种通过层层叠加"编织"出来的色彩，具有一种<b>不可言喻的视觉深度</b>——
           观者的眼睛可以"穿透"表面，感受到颜色的多层结构。
         </p>
+
+        <GlazeStudy />
 
         <h3 className="lesson-subsection-title">6.3 最终高光：提白的艺术</h3>
         <p className="lesson-paragraph">
@@ -894,7 +897,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads2.wikiart.org/images/rembrandt/portrait-of-rembrandt-van-rijn.jpg!Large.jpg"
+            src="https://collectionapi.metmuseum.org/api/collection/v1/iiif/437397/1843832/main-image"
             alt="伦勃朗自画像"
           />
           <div className="artwork-caption">
@@ -904,7 +907,7 @@ export const OilPaintingLesson: React.FC = () => {
               伦勃朗一生创作了近百幅自画像，是艺术史上最诚实的自我审视者。
               注意面部亮面的厚重颜料堆积与暗面几乎透明的薄涂之间的巨大反差——
               这种技法上的对比直接映射出光与暗的戏剧张力。
-              前额和鼻尖的高光实际上从画布表面凸起数毫米。
+              对照前额与鼻尖，找出最亮的几笔。它们的边缘一样清楚吗？
             </div>
           </div>
         </div>
@@ -926,7 +929,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads2.wikiart.org/images/johannes-vermeer/girl-with-a-pearl-earring-1665.jpg"
+            src="/images/studies/pearl.webp"
             alt="戴珍珠耳环的少女"
           />
           <div className="artwork-caption">
@@ -983,21 +986,7 @@ export const OilPaintingLesson: React.FC = () => {
           比"描绘物体"更重要的印象派核心信条。
         </p>
 
-        <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads2.wikiart.org/images/joaquin-sorolla/they-still-say-that-fish-is-expensive-1894.jpg!Large.jpg"
-            alt="索罗拉 海滩上的男孩"
-          />
-          <div className="artwork-caption">
-            <div className="artwork-title">海滩上的男孩 (Boys on the Beach)</div>
-            <div className="artwork-meta">华金·索罗拉 · 1909 · 布面油画 · 普拉多博物馆，马德里</div>
-            <div className="artwork-description">
-              索罗拉对光线在湿润皮肤上的表现堪称绝技。孩子们身上的高光不是简单的白色——
-              而是带有天空蓝色反光和沙滩暖色反射的复杂混合。水面和湿沙的反光以宽大的画刀笔触
-              果断铺设，一笔到位，毫不犹豫。整幅画散发着地中海正午的炽热光感。
-            </div>
-          </div>
-        </div>
+        <p className="lesson-tip-box">再看本章<a href="#oil-painting/s3">《海边漫步》</a>，这次只取白衣上的三种颜色，在纸上并置比较。</p>
 
         <h3 className="lesson-subsection-title">8.5 格哈德·里希特 — 刮板上的抽象</h3>
         <p className="lesson-paragraph">
@@ -1017,10 +1006,7 @@ export const OilPaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Gerhard_Richter,_Krems.jpg"
-            alt="里希特抽象画"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">里希特抽象作品</div>
             <div className="artwork-meta">格哈德·里希特 · 当代 · 布面油画</div>

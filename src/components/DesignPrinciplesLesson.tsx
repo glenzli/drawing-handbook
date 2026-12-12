@@ -1,3 +1,4 @@
+import { BalanceStudy } from '../studies/atelier/BalanceStudy';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -188,13 +189,10 @@ export const DesignPrinciplesLesson: React.FC = () => {
         </div>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads0.wikiart.org/images/bridget-riley/movement-in-squares-1961.jpg!Large.jpg"
-            alt="Bridget Riley - Movement in Squares"
-          />
+          <a className="scroll-link" href="https://bridget-riley.publications.britishart.yale.edu/catalogue/1/" target="_blank" rel="noreferrer">查看作品图录 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">方块中的运动 (Movement in Squares)</div>
-            <div className="artwork-meta">布里奇特·赖利 (Bridget Riley) · 1961年 · 合成材料板面 · 英国文化协会</div>
+            <div className="artwork-meta">布里奇特·赖利 (Bridget Riley) · 1961年 · 板上绘画 · 英国艺术委员会收藏</div>
             <div className="artwork-description">
               赖利的欧普艺术（Op Art）名作展示了纯粹的渐变节奏如何产生惊人的运动错觉。
               黑白方格从画面两端的规则排列，到中央逐渐压缩变形，创造出一种波浪般的视觉脉动。
@@ -232,7 +230,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads1.wikiart.org/00340/images/caravaggio/the-callinf-of-saint-matthew.jpg"
+            src="/images/downloads/1280px-The_Calling_of_Saint_Matthew-Caravaggo__1599-1600_.jpg"
             alt="卡拉瓦乔 - 圣马太蒙召"
           />
           <div className="artwork-caption">
@@ -247,7 +245,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">3.2 色彩对比 (Color Contrast)</h3>
         <p className="lesson-paragraph">
-          色彩对比涵盖多种子类型。<b>互补色对比</b>（红与绿、蓝与橙、黄与紫）是最强烈的色彩对比，
+          传统绘画色轮常将红与绿、蓝与橙、黄与紫列为<b>互补色</b>。在合适的面积和明度关系下，
           互补色并置会产生视觉上的"振动"效果，让两种颜色都显得更加鲜艳。
           <b>冷暖对比</b>（暖色如红、橙 vs. 冷色如蓝、绿）则具有空间暗示作用——
           暖色趋向前进，冷色趋向后退，画家利用这一点来增强画面的深度感。
@@ -414,7 +412,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads4.wikiart.org/images/claude-monet/apple-trees-in-blossom-by-the-water(1).jpg!Large.jpg"
+            src="/images/downloads/Claude_Monet_-_Water_Lilies_-_1906__Ryerson.jpg"
             alt="莫奈 - 睡莲"
           />
           <div className="artwork-caption">
@@ -535,6 +533,8 @@ export const DesignPrinciplesLesson: React.FC = () => {
           理解这对概念，不仅有助于欣赏中国画，更能为你的西方绘画实践注入一种独特的"呼吸感"。
         </p>
 
+        <BalanceStudy />
+
         <h3 className="lesson-subsection-title">6.1 疏密——画面的节奏与呼吸</h3>
         <p className="lesson-paragraph">
           中国画论中有一句著名的原则："<b>疏可跑马，密不透风</b>"——意思是画面中疏朗的地方应该足够开阔，
@@ -569,13 +569,10 @@ export const DesignPrinciplesLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/0/07/马远_寒江独钓图.jpg"
-            alt="马远 - 寒江独钓图"
-          />
+          <a className="scroll-link" href="https://emuseum.nich.go.jp/detail/100823" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">寒江独钓图</div>
-            <div className="artwork-meta">马远 · 南宋 · 绢本水墨 · 东京国立博物馆</div>
+            <div className="artwork-meta">传马远 · 南宋 · 绢本水墨淡彩 · 东京国立博物馆</div>
             <div className="artwork-description">
               这幅画是"虚实"概念的最高典范。画面上方和下方几乎全部留白，仅在中央偏下处画了一叶扁舟
               和一个垂钓的渔翁。大面积的"虚"（留白）反而比任何精工描绘都更有力地传达了
@@ -673,7 +670,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads2.wikiart.org/images/leonardo-da-vinci/the-proportions-of-the-human-figure-the-vitruvian-man-1492.jpg!Large.jpg"
+            src="/images/studies/vitruvian.webp"
             alt="达·芬奇 - 维特鲁威人"
           />
           <div className="artwork-caption">
@@ -713,11 +710,11 @@ export const DesignPrinciplesLesson: React.FC = () => {
           <div className="artwork-example">
             <ArtworkImage
               src="https://uploads1.wikiart.org/images/amedeo-modigliani/jeanne-hebuterne-1918.jpg!Large.jpg"
-              alt="莫迪利亚尼 - 戴帽的珍妮"
+              alt="莫迪利亚尼 - 珍妮"
             />
             <div className="artwork-caption">
-              <div className="artwork-title">戴帽的珍妮·埃比泰尔纳</div>
-              <div className="artwork-meta">莫迪利亚尼 · 1917年 · 布面油画 · 私人收藏</div>
+              <div className="artwork-title">珍妮·埃比泰尔纳</div>
+              <div className="artwork-meta">莫迪利亚尼 · 布面油画</div>
               <div className="artwork-description">
                 标志性的拉长脖颈与杏仁形空洞眼睛。莫迪利亚尼将人体比例的"失真"
                 转化为一种独特的美学语言，传达出忧郁与高贵交织的情绪。
@@ -726,7 +723,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://uploads8.wikiart.org/images/el-greco/opening-of-the-fifth-seal-the-vision-of-saint-john-the-divine(1).jpg!Large.jpg"
+              src="/images/studies/vision.webp"
               alt="埃尔·格列柯 - 圣约翰的幻象"
             />
             <div className="artwork-caption">
@@ -758,7 +755,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <p className="lesson-paragraph">
           中国是世界上最早系统化讨论绘画理论的文明之一。早在南朝齐梁时期（约5世纪），
-          画家<b>谢赫</b>就在其著作《古画品录》中提出了影响中国绑画一千五百年的
+          画家<b>谢赫</b>就在其著作《古画品录》中提出了影响中国绘画一千五百年的
           <span className="term">六法<span className="term-en">Six Principles</span></span>。
           这些原则不仅是技法标准，更是一套完整的美学哲学——它们关注的不仅是"怎样画"，
           更是"为什么画"和"画的最高境界是什么"。
@@ -831,21 +828,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
           观者展开画卷，就像沿着河岸散步，所见的空间随卷轴的展开而流动。
         </p>
 
-        <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads8.wikiart.org/images/hiroshige/japanese-triptych-print-showing-japanese-and-foreign-people-walking-along-the-sumida-river.jpg!Large.jpg"
-            alt="清明上河图（局部）"
-          />
-          <div className="artwork-caption">
-            <div className="artwork-title">清明上河图（局部）</div>
-            <div className="artwork-meta">张择端 · 北宋 · 绢本设色 · 北京故宫博物院</div>
-            <div className="artwork-description">
-              长卷形式是"经营位置"理念的极致体现。画家不使用单一灭点，而是采用移步换景的游观视角，
-              将汴京从城外到城内的数里景象浓缩在一幅长卷中。观者的目光随卷轴展开而移动，
-              每一段都有精心经营的疏密、虚实和故事焦点。
-            </div>
-          </div>
-        </div>
+        <p className="lesson-tip-box"><a href="#chinese-art-history/study">展开《清明上河图》</a>，停在郊野、虹桥和街市三处。各画一张黑白小稿，比较三处留白的位置。</p>
 
         <h3 className="lesson-subsection-title">8.3 气韵生动——中国画的最高追求</h3>
         <p className="lesson-paragraph">
@@ -868,7 +851,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads8.wikiart.org/00206/images/guo-xi/guo-xi-early-spring-large.jpg!Large.jpg"
+            src="/images/studies/spring.webp"
             alt="郭熙 - 早春图"
           />
           <div className="artwork-caption">
@@ -898,12 +881,12 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Shitao-autoportrait.jpg/800px-Shitao-autoportrait.jpg"
-            alt="石涛自画像"
+            src="/images/studies/shitao.webp"
+            alt="石涛《自写种松图》局部"
           />
           <div className="artwork-caption">
-            <div className="artwork-title">石涛自画像</div>
-            <div className="artwork-meta">石涛（原济）· 清代 · 纸本水墨</div>
+            <div className="artwork-title">石涛《自写种松图》局部</div>
+            <div className="artwork-meta">石涛（原济）· 清代 · 纸本浅设色 · 台北故宫博物院</div>
             <div className="artwork-description">
               石涛主张"搜尽奇峰打草稿"——亲身游历自然，用自己的眼睛观察，而非局限于古人的程式。
               他的画风纵横恣肆、不拘一格，与正统画派形成鲜明对照。

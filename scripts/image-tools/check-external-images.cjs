@@ -62,8 +62,8 @@ async function checkUrl(url) {
     return headResult;
   }
 
-  // Some image hosts reject HEAD requests but allow GET.
-  if ([403, 405, 501].includes(headResult.statusCode)) {
+  // Some IIIF servers (including the Met) reject HEAD with 400 but serve GET.
+  if ([400, 403, 405, 501].includes(headResult.statusCode)) {
     return requestUrl(url, 'GET');
   }
 

@@ -1,3 +1,4 @@
+import { DetailStudy } from '../studies/atelier/DetailStudy';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -82,10 +83,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/678c7a7a-b8c7-2857-7b97-f3c3501b8b1c/full/843,/0/default.jpg"
-            alt="米洛的维纳斯，约前130-100年，大理石雕塑"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">米洛的维纳斯（Venus de Milo）</div>
             <div className="artwork-meta">
@@ -156,10 +154,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/d94eadf9-e9de-cc72-f9eb-e170506f6f89/full/843,/0/default.jpg"
-            alt="庞贝秘仪庄园壁画"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">秘仪庄园壁画（Villa of the Mysteries）</div>
             <div className="artwork-meta">
@@ -288,10 +283,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </ol>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/30a17640-e9e9-7990-1f7c-8fc18d06464e/full/843,/0/default.jpg"
-            alt="圣索菲亚大教堂的基督像镶嵌画（Deesis Mosaic）"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">三圣像镶嵌画（Deësis Mosaic）</div>
             <div className="artwork-meta">
@@ -327,7 +319,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/5d3e12e4-bdf9-2dd6-6c6b-d3e1b7920edd/full/843,/0/default.jpg"
+            src="/images/studies/kells.webp"
             alt="凯尔斯书中Chi Rho页"
           />
           <div className="artwork-caption">
@@ -367,10 +359,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/6b7e86ef-9ba3-5fc1-76bd-6246a3db5196/full/843,/0/default.jpg"
-            alt="沙特尔大教堂彩色玻璃窗"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">沙特尔大教堂彩色玻璃窗——圣尤斯塔斯生平</div>
             <div className="artwork-meta">
@@ -451,10 +440,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/606af421-4dc2-6956-6fca-e575819cdf45/full/843,/0/default.jpg"
-            alt="乔托《哀悼基督》"
-          />
+          <ArtworkImage src="/images/studies/lamentation.webp" alt="乔托，哀悼基督" />
           <div className="artwork-caption">
             <div className="artwork-title">哀悼基督（Lamentation）</div>
             <div className="artwork-meta">
@@ -505,7 +491,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/b3da8eab-2a7a-d0ff-abda-69a168c7daa1/full/843,/0/default.jpg"
+            src="/images/studies/trinity.webp"
             alt="马萨乔《圣三位一体》"
           />
           <div className="artwork-caption">
@@ -609,7 +595,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://www.artic.edu/iiif/2/baea7300-2d7c-365d-c8fb-3e19e487cc1d/full/843,/0/default.jpg"
+              src="/images/studies/mona.webp"
               alt="列奥纳多·达·芬奇《蒙娜丽莎》"
             />
             <div className="artwork-caption">
@@ -809,10 +795,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/c57b0932-6c8e-1e8e-0d9f-094d3ebc3da0/full/843,/0/default.jpg"
-            alt="扬·凡·艾克《阿尔诺芬尼夫妇像》"
-          />
+          <DetailStudy work="arnolfini" />
           <div className="artwork-caption">
             <div className="artwork-title">阿尔诺芬尼夫妇像（Arnolfini Portrait）</div>
             <div className="artwork-meta">
@@ -823,7 +806,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
               同时承载着丰富的象征含义。背景中央的凸面镜是整幅画的点睛之笔——
               它不仅反映出房间的全貌（包括两个站在门口的人物，其中一个可能是画家本人），
               镜框周围还镶嵌着十个微型受难场景。吊灯上只有一支蜡烛在燃烧，
-              象征着上帝的见证。凡·艾克在镜子上方写下"扬·凡·艾克在此"
+              有时被解读为神圣见证的象征。凡·艾克在镜子上方写下"扬·凡·艾克在此"
               （Johannes de eyck fuit hic, 1434），似乎是以法律见证人的身份签署这幅画——
               这一做法在当时极为罕见。
             </div>
@@ -845,7 +828,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://www.artic.edu/iiif/2/910855f0-a558-4e31-8e88-c0f2694ddbea/full/843,/0/default.jpg"
+              src="/images/downloads/The_Rhinoceros__NGA_1964.8.697__enhanced.png"
               alt="丢勒《犀牛》"
             />
             <div className="artwork-caption">
@@ -863,7 +846,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
           </div>
           <div className="artwork-example">
             <ArtworkImage
-              src="https://www.artic.edu/iiif/2/509681b4-1348-6335-f7e5-9a30b62d3b27/full/843,/0/default.jpg"
+              src="/images/studies/melencolia.webp"
               alt="丢勒《忧郁 I》"
             />
             <div className="artwork-caption">
@@ -1045,7 +1028,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
           <span className="term">油画<span className="term-en">Oil Painting</span></span>
           技法的成熟极大地扩展了画家的表现能力。相比于快速干燥、不易修改的蛋彩画和湿壁画，
           油画的慢干特性允许画家反复修改、逐层叠加，创造出前所未有的<b>色彩深度、
-          光影微妙度和质感真实感</b>。到16世纪中叶，油画已经取代蛋彩成为欧洲绑画的
+          光影微妙度和质感真实感</b>。到16世纪中叶，油画已经取代蛋彩成为欧洲绘画的
           主流媒介——这一主导地位一直持续到今天。
         </p>
 

@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "test": "node --test src/studies/*/*.test.mjs && node scripts/check-handbook.mjs",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "check:images": "node scripts/image-tools/check-external-images.cjs",

@@ -8,6 +8,7 @@ import type { HSL, RGB } from '../types';
 /* ===== Conversion ===== */
 
 export function hslToRgb(h: number, s: number, l: number): RGB {
+  h = normH(h);
   const sN = s / 100;
   const lN = l / 100;
   const c = (1 - Math.abs(2 * lN - 1)) * sN;
@@ -43,7 +44,7 @@ export function rgbToHsl(r: number, g: number, b: number): HSL {
     else h = ((rN - gN) / d + 4) * 60;
   }
 
-  return { h: Math.round(h), s: Math.round(s * 100), l: Math.round(l * 100) };
+  return { h: normH(h), s: s * 100, l: l * 100 };
 }
 
 export function hslToCssString(h: number, s: number, l: number): string {
@@ -70,6 +71,30 @@ function normH(h: number): number {
   return ((h % 360) + 360) % 360;
 }
 
+export type WheelMode = 'ryb' | 'hsl';
+
+// The 12 painter's positions are a teaching convention, not a pigment model.
+// Express them as screen hues, retaining the RGB sector boundaries between stops.
+const rybHues = [0, 15, 30, 45, 60, 90, 120, 180, 240, 258, 276, 300, 360];
+const rybNames = ['红', '红橙', '橙', '黄橙', '黄', '黄绿', '绿', '蓝绿', '蓝', '蓝紫', '紫', '红紫'];
+
+export function screenHue(angle: number, mode: WheelMode): number {
+  const h = normH(angle);
+  if (mode === 'hsl') return h;
+  const i = Math.floor(h / 30);
+  return rybHues[i] + (rybHues[i + 1] - rybHues[i]) * (h / 30 - i);
+}
+
+export function wheelHueName(angle: number, mode: WheelMode): string {
+  if (mode === 'hsl') return getHueName(normH(angle));
+  return rybNames[Math.round(normH(angle) / 30) % 12];
+}
+
+/** Coordinates are relative to the rendered square's center. Red is at the top. */
+export function wheelAngle(x: number, y: number): number {
+  return normH(Math.round(Math.atan2(x, -y) * 180 / Math.PI));
+}
+
 export interface ColorRelationship {
   name: string;
   nameEn: string;
@@ -81,74 +106,60 @@ export const COLOR_RELATIONSHIPS: ColorRelationship[] = [
   {
     name: '互补色',
     nameEn: 'Complementary',
-    description: '色轮上相距 180° 的两色，对比最强烈',
+    description: '对径的两色相隔 180°，适合比较色相反差。',
     getHues: (h) => [h, normH(h + 180)],
   },
   {
     name: '类似色',
     nameEn: 'Analogous',
-    description: '色轮上相邻的 3 色（±30°），和谐统一',
-    getHues: (h) => [normH(h - 30), h, normH(h + 30)],
+    description: '基准色和它两边的邻色，各相距 30°。',
+    getHues: (h) => [h, normH(h + 30), normH(h - 30)],
   },
   {
     name: '三角色',
     nameEn: 'Triadic',
-    description: '色轮上等距 120° 的三色，丰富而平衡',
+    description: '三色各相隔 120°，试着让其中一种占据大面积。',
     getHues: (h) => [h, normH(h + 120), normH(h + 240)],
   },
   {
     name: '分裂互补',
     nameEn: 'Split-Complementary',
-    description: '互补色的两侧邻色替代互补色本身',
+    description: '从基准色转过 150° 和 210°，取互补色两旁的邻色。',
     getHues: (h) => [h, normH(h + 150), normH(h + 210)],
   },
   {
-    name: '矩形 / 双互补',
+    name: '双互补',
     nameEn: 'Tetradic (Rectangle)',
-    description: '两组互补色构成矩形，色彩最丰富',
+    description: '两对互补色的连线穿过圆心，四个端点围成矩形。',
     getHues: (h) => [h, normH(h + 60), normH(h + 180), normH(h + 240)],
   },
   {
     name: '正方形',
     nameEn: 'Square',
-    description: '色轮上等距 90° 的四色',
+    description: '每转 90° 取一种颜色，得到两对互补色。',
     getHues: (h) => [h, normH(h + 90), normH(h + 180), normH(h + 270)],
   },
 ];
 
-/* ===== Color Mixing (subtractive approximation) ===== */
+/* ===== Screen color interpolation ===== */
 
-/**
- * Simulate subtractive color mixing (like paint mixing)
- * using a simple weighted average in RGB space,
- * then adjusting saturation downward (paint mixing tends to get muddy).
- */
+/** Weighted average of encoded sRGB channels. No pigment properties are inferred. */
 export function mixColors(
   color1: HSL,
   color2: HSL,
   ratio: number = 0.5
 ): HSL {
+  if (ratio <= 0 || (color1.h === color2.h && color1.s === color2.s && color1.l === color2.l)) return color1;
+  if (ratio >= 1) return color2;
   const rgb1 = hslToRgb(color1.h, color1.s, color1.l);
   const rgb2 = hslToRgb(color2.h, color2.s, color2.l);
-
-  // Weighted average in RGB space
-  const r = Math.round(rgb1.r * (1 - ratio) + rgb2.r * ratio);
-  const g = Math.round(rgb1.g * (1 - ratio) + rgb2.g * ratio);
-  const b = Math.round(rgb1.b * (1 - ratio) + rgb2.b * ratio);
-
-  const result = rgbToHsl(r, g, b);
-
-  // Subtractive mixing tends to reduce saturation
-  result.s = Math.max(0, Math.round(result.s * 0.85));
-  // And darken slightly
-  result.l = Math.max(0, Math.round(result.l * 0.95));
-
-  return result;
+  const blend = (a: number, b: number) => a + (b - a) * ratio;
+  return rgbToHsl(blend(rgb1.r, rgb2.r), blend(rgb1.g, rgb2.g), blend(rgb1.b, rgb2.b));
 }
 
 /* ===== Value / Grayscale ===== */
 
-/** Convert RGB to perceived luminance (0-255) */
+/** Approximate grayscale via a luma-weighted sum of encoded channels (0-255). */
 export function rgbToLuminance(r: number, g: number, b: number): number {
   return Math.round(0.299 * r + 0.587 * g + 0.114 * b);
 }
@@ -174,11 +185,11 @@ export const NAMED_HUES: { name: string; hue: number }[] = [
   { name: '绿', hue: 120 },
   { name: '青绿', hue: 150 },
   { name: '青', hue: 180 },
-  { name: '蓝', hue: 210 },
-  { name: '蓝紫', hue: 240 },
-  { name: '紫', hue: 270 },
-  { name: '紫红', hue: 300 },
-  { name: '品红', hue: 330 },
+  { name: '天蓝', hue: 210 },
+  { name: '蓝', hue: 240 },
+  { name: '蓝紫', hue: 270 },
+  { name: '品红', hue: 300 },
+  { name: '玫红', hue: 330 },
 ];
 
 /** Get the closest named hue */

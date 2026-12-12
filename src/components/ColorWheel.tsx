@@ -1,10 +1,13 @@
-import React, { useRef, useEffect, useState, useCallback } from 'react';
+import { useState, type PointerEvent } from 'react';
 import {
-  hslToCssString,
   COLOR_RELATIONSHIPS,
-  getHueName,
-  type ColorRelationship,
+  hslToCssString,
+  screenHue,
+  wheelAngle,
+  wheelHueName,
+  type WheelMode,
 } from '../lib/colorEngine';
+import '../studies/color/color.css';
 
 interface ColorWheelProps {
   size?: number;
@@ -12,242 +15,126 @@ interface ColorWheelProps {
   showRelationships?: boolean;
 }
 
-export const ColorWheel: React.FC<ColorWheelProps> = ({
-  size = 280,
-  initialHue = 0,
-  showRelationships = true,
-}) => {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [hue, setHue] = useState(initialHue);
-  const [saturation, setSaturation] = useState(80);
-  const [lightness, setLightness] = useState(55);
-  const [activeRelation, setActiveRelation] = useState<ColorRelationship>(COLOR_RELATIONSHIPS[0]);
+function pointAt(angle: number, radius: number) {
+  const a = angle * Math.PI / 180;
+  return { x: 150 + radius * Math.sin(a), y: 150 - radius * Math.cos(a) };
+}
 
-  const relatedHues = activeRelation.getHues(hue);
+const steps = Array.from({ length: 12 }, (_, i) => i * 30);
 
-  // Draw the color wheel
-  const drawWheel = useCallback(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d')!;
-    const cx = size / 2;
-    const cy = size / 2;
-    const outerR = size / 2 - 4;
-    const innerR = outerR * 0.62;
+export function ColorWheel({ size = 300, initialHue = 0, showRelationships = true }: ColorWheelProps) {
+  const [angle, setAngle] = useState((Math.round(initialHue) % 360 + 360) % 360);
+  const [mode, setMode] = useState<WheelMode>('ryb');
+  const [saturation, setSaturation] = useState(70);
+  const [lightness, setLightness] = useState(50);
+  const [relation, setRelation] = useState(COLOR_RELATIONSHIPS[0]);
+  const hues = showRelationships ? relation.getHues(angle) : [angle];
+  const colorAt = (a: number) => hslToCssString(screenHue(a, mode), saturation, lightness);
+  const stops = [...steps, 360].map(a => `${colorAt(a)} ${a}deg`).join(', ');
+  const achromatic = !saturation || !lightness || lightness === 100;
+  const nameAt = (a: number) => achromatic ? '无彩色' : wheelHueName(a, mode);
 
-    ctx.clearRect(0, 0, size, size);
-
-    // Draw hue ring
-    for (let deg = 0; deg < 360; deg += 1) {
-      const startAngle = ((deg - 1) * Math.PI) / 180;
-      const endAngle = ((deg + 1) * Math.PI) / 180;
-      ctx.beginPath();
-      ctx.arc(cx, cy, outerR, startAngle, endAngle);
-      ctx.arc(cx, cy, innerR, endAngle, startAngle, true);
-      ctx.closePath();
-      ctx.fillStyle = hslToCssString(deg, saturation, lightness);
-      ctx.fill();
+  function pick(event: PointerEvent<SVGSVGElement>) {
+    const svg = event.currentTarget;
+    const rect = svg.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width - 0.5;
+    const y = (event.clientY - rect.top) / rect.height - 0.5;
+    const radius = Math.hypot(x, y);
+    if (event.type === 'pointerdown') {
+      if (event.button !== 0 || radius < 0.24 || radius > 0.5) return;
+      svg.setPointerCapture(event.pointerId);
     }
-
-    // Inner circle (dark)
-    ctx.beginPath();
-    ctx.arc(cx, cy, innerR - 2, 0, Math.PI * 2);
-    ctx.fillStyle = '#12121a';
-    ctx.fill();
-
-    // Draw pointer for current hue
-    const drawPointer = (h: number, isPrimary: boolean) => {
-      const angle = ((h - 90) * Math.PI) / 180;
-      const midR = (outerR + innerR) / 2;
-      const px = cx + midR * Math.cos(angle);
-      const py = cy + midR * Math.sin(angle);
-
-      ctx.beginPath();
-      ctx.arc(px, py, isPrimary ? 8 : 6, 0, Math.PI * 2);
-      ctx.strokeStyle = 'white';
-      ctx.lineWidth = isPrimary ? 3 : 2;
-      ctx.stroke();
-      ctx.fillStyle = hslToCssString(h, saturation, lightness);
-      ctx.fill();
-    };
-
-    // Draw relationship indicators
-    if (showRelationships) {
-      // Draw lines connecting related hues in inner circle
-      if (relatedHues.length > 1) {
-        ctx.beginPath();
-        relatedHues.forEach((h, i) => {
-          const angle = ((h - 90) * Math.PI) / 180;
-          const r = innerR * 0.7;
-          const px = cx + r * Math.cos(angle);
-          const py = cy + r * Math.sin(angle);
-          if (i === 0) ctx.moveTo(px, py);
-          else ctx.lineTo(px, py);
-        });
-        ctx.closePath();
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.25)';
-        ctx.lineWidth = 1.5;
-        ctx.setLineDash([4, 4]);
-        ctx.stroke();
-        ctx.setLineDash([]);
-      }
-
-      // Draw pointers (secondary first, primary on top)
-      relatedHues.slice(1).forEach(h => drawPointer(h, false));
-    }
-    drawPointer(hue, true);
-
-    // Center text: hue name
-    ctx.fillStyle = '#e8e4dd';
-    ctx.font = `600 ${size * 0.07}px "Noto Serif SC", serif`;
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    ctx.fillText(getHueName(hue), cx, cy - 8);
-
-    ctx.fillStyle = '#6b6866';
-    ctx.font = `400 ${size * 0.042}px "Inter", sans-serif`;
-    ctx.fillText(`${hue}°`, cx, cy + 14);
-  }, [hue, saturation, lightness, size, relatedHues, showRelationships]);
-
-  useEffect(() => {
-    drawWheel();
-  }, [drawWheel]);
-
-  // Handle click on wheel to select hue
-  const handleCanvasClick = (e: React.MouseEvent<HTMLCanvasElement>) => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const rect = canvas.getBoundingClientRect();
-    const x = e.clientX - rect.left - size / 2;
-    const y = e.clientY - rect.top - size / 2;
-    const angle = Math.atan2(y, x);
-    const newHue = ((angle * 180 / Math.PI) + 90 + 360) % 360;
-    setHue(Math.round(newHue));
-  };
+    if (svg.hasPointerCapture(event.pointerId) && radius > 0.08) setAngle(wheelAngle(x, y));
+  }
 
   return (
-    <div className="interactive-widget">
-      <div className="widget-title">
-        <span className="widget-icon">🎨</span>
-        色轮与色彩关系
+    <section className="study-plate pigment-study" aria-label="色轮与色彩关系">
+      <div className="study-head">
+        <span className="study-kicker">色彩研习 · 二</span>
+        <h4>红色的对面是什么颜色？</h4>
+        <p>先保留顶端的红色，切换两种色轮。再拖动圆环，或用滑杆选色。</p>
       </div>
-      <div className="widget-description">
-        点击色轮选择基准色，切换下方按钮查看不同的色彩关系
-      </div>
-
-      <div className="color-wheel-wrapper">
-        <div className="color-wheel-canvas-area">
-          <div className="canvas-container" style={{ width: size, height: size, background: 'transparent', border: 'none' }}>
-            <canvas
-              ref={canvasRef}
-              width={size}
-              height={size}
-              onClick={handleCanvasClick}
-              style={{ cursor: 'crosshair' }}
-            />
-          </div>
+      <div className="pigment-wheel-layout">
+        <div className="pigment-wheel" style={{ maxWidth: size }}>
+          <div className="pigment-ring" style={{ background: `conic-gradient(${stops})` }} />
+          <svg viewBox="0 0 300 300" aria-hidden="true" onPointerDown={pick} onPointerMove={pick}>
+            <circle cx="150" cy="150" r="83" fill="#faf7ef" />
+            {steps.map(a => {
+              const p = pointAt(a, 139);
+              const q = pointAt(a, a % 120 === 0 ? 148 : 144);
+              return <line key={a} x1={p.x} y1={p.y} x2={q.x} y2={q.y} stroke="#766a58" />;
+            })}
+            {showRelationships && (
+              <polyline points={[...hues, ...(hues.length > 2 ? [angle] : [])].map(a => {
+                const p = pointAt(a, 108);
+                return `${p.x},${p.y}`;
+              }).join(' ')} fill="none" stroke="#463b30" strokeWidth="1.4" strokeDasharray="4 4" />
+            )}
+            <circle cx="150" cy="150" r="38" fill="#faf7ef" />
+            <text x="150" y="148" textAnchor="middle" fontSize="19" fill="#302e28">{nameAt(angle)}</text>
+            <text x="150" y="170" textAnchor="middle" fontSize="15" fill="#6e5e4c">{angle}°</text>
+            {hues.map((a, i) => {
+              const p = pointAt(a, 108);
+              const radius = i === 0 ? 12 : 8;
+              return (
+                <g key={a}>
+                  <circle cx={p.x} cy={p.y} r={radius + 1} fill="#302e28" />
+                  <circle cx={p.x} cy={p.y} r={radius - 1} fill={colorAt(a)} stroke="white" strokeWidth="3" />
+                </g>
+              );
+            })}
+          </svg>
         </div>
 
-        <div className="color-wheel-controls">
-          {/* HSL Sliders */}
-          <div className="slider-control">
-            <span className="slider-label">色相 H</span>
-            <input
-              className="slider-input"
-              type="range"
-              min={0}
-              max={359}
-              value={hue}
-              onChange={e => setHue(Number(e.target.value))}
-              style={{
-                background: `linear-gradient(to right, 
-                  hsl(0,${saturation}%,${lightness}%), 
-                  hsl(60,${saturation}%,${lightness}%), 
-                  hsl(120,${saturation}%,${lightness}%), 
-                  hsl(180,${saturation}%,${lightness}%), 
-                  hsl(240,${saturation}%,${lightness}%), 
-                  hsl(300,${saturation}%,${lightness}%), 
-                  hsl(360,${saturation}%,${lightness}%))`
-              }}
-            />
-            <span className="slider-value">{hue}°</span>
-          </div>
-
-          <div className="slider-control">
-            <span className="slider-label">纯度 S</span>
-            <input
-              className="slider-input"
-              type="range"
-              min={0}
-              max={100}
-              value={saturation}
-              onChange={e => setSaturation(Number(e.target.value))}
-              style={{
-                background: `linear-gradient(to right, 
-                  hsl(${hue},0%,${lightness}%), 
-                  hsl(${hue},100%,${lightness}%))`
-              }}
-            />
-            <span className="slider-value">{saturation}%</span>
-          </div>
-
-          <div className="slider-control">
-            <span className="slider-label">明度 L</span>
-            <input
-              className="slider-input"
-              type="range"
-              min={0}
-              max={100}
-              value={lightness}
-              onChange={e => setLightness(Number(e.target.value))}
-              style={{
-                background: `linear-gradient(to right, 
-                  hsl(${hue},${saturation}%,0%), 
-                  hsl(${hue},${saturation}%,50%),
-                  hsl(${hue},${saturation}%,100%))`
-              }}
-            />
-            <span className="slider-value">{lightness}%</span>
-          </div>
-
-          {/* Color preview chips */}
-          <div className="color-preview-strip">
-            {relatedHues.map((h, i) => (
-              <div
-                key={`${h}-${i}`}
-                className={`color-preview-chip ${i === 0 ? 'primary' : ''}`}
-                style={{ background: hslToCssString(h, saturation, lightness) }}
-              >
-                {h}°
-              </div>
+        <div className="pigment-wheel-palette">
+          <div role="group" aria-label="色轮体系" className="pigment-buttons">
+            {(['ryb', 'hsl'] as const).map(m => (
+              <button type="button" key={m} aria-pressed={mode === m} onClick={() => setMode(m)}>
+                {m === 'ryb' ? '绘画 RYB' : '屏幕 HSL'}
+              </button>
             ))}
           </div>
-
-          <div className="color-info-text">
-            {activeRelation.name} ({activeRelation.nameEn}) — {activeRelation.description}
+          <label className="pigment-range">
+            色轮角度
+            <input type="range" min="0" max="359" value={angle} aria-valuetext={`${angle} 度，${nameAt(angle)}`}
+              onChange={e => setAngle(e.target.valueAsNumber)} />
+            <span aria-hidden="true">{angle}°</span>
+          </label>
+          <label className="pigment-range">
+            饱和度 S
+            <input type="range" min="0" max="100" value={saturation} onChange={e => setSaturation(e.target.valueAsNumber)} />
+            <span aria-hidden="true">{saturation}%</span>
+          </label>
+          <label className="pigment-range">
+            明度 L
+            <input type="range" min="0" max="100" value={lightness} onChange={e => setLightness(e.target.valueAsNumber)} />
+            <span aria-hidden="true">{lightness}%</span>
+          </label>
+          <div className="pigment-samples" aria-live="polite">
+            {hues.map(a => (
+              <div key={a}><div style={{ background: colorAt(a) }} />{nameAt(a)} {a}°</div>
+            ))}
           </div>
-
-          {/* Relationship buttons */}
-          {showRelationships && (
-            <div className="widget-btn-group" style={{ marginTop: '12px' }}>
-              {COLOR_RELATIONSHIPS.map(rel => (
-                <button
-                  key={rel.nameEn}
-                  className={`widget-btn ${activeRelation.nameEn === rel.nameEn ? 'active' : ''}`}
-                  onClick={() => setActiveRelation(rel)}
-                  style={activeRelation.nameEn === rel.nameEn ? {
-                    background: 'var(--accent-glow)',
-                    borderColor: 'var(--accent-dim)',
-                    color: 'var(--accent-bright)',
-                  } : {}}
-                >
-                  {rel.name}
-                </button>
-              ))}
-            </div>
-          )}
         </div>
       </div>
-    </div>
+      {showRelationships && (
+        <div className="study-controls">
+          <div role="group" aria-label="配色关系" className="pigment-buttons">
+            {COLOR_RELATIONSHIPS.map(r => (
+              <button key={r.nameEn} type="button" aria-pressed={r === relation} onClick={() => setRelation(r)}>
+                {r.name}
+              </button>
+            ))}
+          </div>
+          <p>{relation.description}</p>
+        </div>
+      )}
+      <div className="study-note">
+        {mode === 'ryb'
+          ? '绘画色轮把红、黄、蓝等距排开，屏幕色为近似示意。'
+          : '屏幕色轮把红、绿、蓝等距排开，角度对应 HSL 色相。'}
+        切换时保留角度。两种色轮的 S 和 L 都是屏幕参数，L 相同的颜色看起来也可能一明一暗。
+      </div>
+    </section>
   );
-};
+}

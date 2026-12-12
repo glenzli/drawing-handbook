@@ -1,3 +1,4 @@
+import { ProcessPlate } from '../studies/atelier/ProcessPlate';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -523,6 +524,8 @@ export const DrawingLesson: React.FC = () => {
           明暗素描可以在二维纸面上创造出惊人的三维幻觉。
         </p>
 
+        <ProcessPlate kind="pencil" />
+
         <h3 className="lesson-subsection-title">全调子渲染</h3>
 
         <p className="lesson-paragraph">
@@ -532,7 +535,7 @@ export const DrawingLesson: React.FC = () => {
         </p>
 
         <ol className="lesson-list">
-          <li><b>高光（Highlight）</b>——光线直接照射的最亮点，通常留白。</li>
+          <li><b>高光（Highlight）</b>——随光源、视点和材质变化的镜面反射亮斑，在石膏上可能并不显眼。</li>
           <li><b>亮面（Light）</b>——受光面的一般区域，浅灰色调。</li>
           <li><b>中间调（Halftone）</b>——光影交界的过渡区域，中灰色调。</li>
           <li><b>暗面（Shadow）</b>——背光面的核心区域，深灰至黑色。</li>
@@ -540,8 +543,8 @@ export const DrawingLesson: React.FC = () => {
         </ol>
 
         <p className="lesson-paragraph">
-          此外，还有<span className="term">明暗交界线<span className="term-en">Terminator / Core Shadow</span></span>
-          （亮面与暗面相交的最深色带）和<span className="term">投影<span className="term-en">Cast Shadow</span></span>
+          此外，还有<span className="term">明暗交界线<span className="term-en">Terminator</span></span>
+          ，即主光由照到转为照不到的分界。附近常能看到暗带（Core Shadow），要与球底和投影比较深浅。另有<span className="term">投影<span className="term-en">Cast Shadow</span></span>
           （物体遮挡光线后在其他表面上投下的阴影）。理解这些光影要素及其相互关系，
           是进行明暗素描的理论基础。
         </p>
@@ -671,10 +674,7 @@ export const DrawingLesson: React.FC = () => {
         </div>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg/800px-Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg"
-            alt="拉奥孔群像"
-          />
+          <a className="scroll-link" href="https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-pio-clementino/Cortile-Ottagono/laocoonte.html" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">拉奥孔与儿子们（Laocoön and His Sons）</div>
             <div className="artwork-meta">约公元前27年 · 大理石 · 梵蒂冈博物馆</div>
@@ -793,8 +793,8 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://uploads7.wikiart.org/00142/images/57726d7fedc2cb3880b48098/ingresdeathofdavinci.jpg!Large.jpg"
-            alt="达·芬奇自画像"
+            src="/images/studies/red-chalk.webp"
+            alt="传为达·芬奇自画像"
           />
           <div className="artwork-caption">
             <div className="artwork-title">自画像（推定）</div>
@@ -809,18 +809,12 @@ export const DrawingLesson: React.FC = () => {
         </div>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads7.wikiart.org/images/leonardo-da-vinci/anatomical-studies.jpg!Large.jpg"
-            alt="达·芬奇肩部解剖研究"
-          />
+          <a className="scroll-link" href="https://www.rct.uk/collection/publications/leonardo-da-vinci-the-mechanics-of-man/recto-the-muscles-of-the-arm-and-the-veins-of-the-arm-and-trunk-verso-the-muscles-of-the-shoulder" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">肩部解剖研究</div>
             <div className="artwork-meta">列奥纳多·达·芬奇 · 约1510年 · 钢笔与墨水 · 温莎城堡皇家收藏</div>
             <div className="artwork-description">
-              达·芬奇亲自解剖了30多具人体，留下了大量极为精确的解剖素描。
-              这些图画将肌肉和骨骼以多角度呈现，甚至包括"爆炸图"式的分解展示——
-              比现代医学教科书的插图早了整整三百年。
-              科学的严谨性与艺术的优美性在这些素描中达到了完美的统一。
+              翻看这张纸的正反两面。选一块从肩膀连向上臂的肌肉，沿着它的走向划一笔，再在另一个角度的图里找它。
             </div>
           </div>
         </div>
@@ -837,10 +831,7 @@ export const DrawingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads3.wikiart.org/images/pietro-falca/the-artist-s-studio.jpg!Large.jpg"
-            alt="米开朗基罗男性裸体习作"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">斜倚男性裸体习作</div>
             <div className="artwork-meta">米开朗基罗 · 约1511年 · 红粉笔 · 泰特美术馆</div>
@@ -865,10 +856,7 @@ export const DrawingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://uploads4.wikiart.org/images/jean-auguste-dominique-ingres/academic-study-of-a-male-torse.jpg!Large.jpg"
-            alt="安格尔铅笔肖像画"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">巴尔塔尔夫人及其女儿</div>
             <div className="artwork-meta">安格尔 · 1836年 · 铅笔 · 私人收藏</div>
@@ -893,10 +881,7 @@ export const DrawingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Käthe_Kollwitz,_Selbstbildnis_(1924).jpg/800px-Käthe_Kollwitz,_Selbstbildnis_(1924).jpg"
-            alt="珂勒惠支自画像"
-          />
+          <a className="scroll-link" href="https://kollwitz.de/collection/self-portraits/kn-209" target="_blank" rel="noreferrer">查看馆藏 ↗</a>
           <div className="artwork-caption">
             <div className="artwork-title">自画像</div>
             <div className="artwork-meta">珂勒惠支 · 1924年 · 石版画 · 珂勒惠支博物馆</div>

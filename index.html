@@ -6,10 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="referrer" content="no-referrer" />
     <meta name="description" content="系统性美术理论与艺术鉴赏知识体系，涵盖造型基础、色彩理论、经典画种与中西方美术史流派" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://unpkg.com/lxgw-wenkai-screen-webfont@1.1.0/style.css" />
+    <script>
+      // The hosting gallery can change this preference while the reader is open.
+      function reflectGalleryTheme(theme) {
+        document.documentElement.style.colorScheme =
+          theme === 'dark' || theme === 'light' ? theme : 'light dark';
+      }
+      try { reflectGalleryTheme(localStorage.getItem('glen-gallery-theme')); } catch {}
+      addEventListener('storage', event => {
+        if (event.key === 'glen-gallery-theme') reflectGalleryTheme(event.newValue);
+      });
+    </script>
     <title>绘画基础手册 — Drawing Handbook</title>
   </head>
   <body>

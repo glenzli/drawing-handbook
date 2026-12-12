@@ -1,0 +1,136 @@
+.light-study {
+  container: sphere / inline-size;
+  color: #302e28;
+  font-size: 0.94rem;
+}
+
+.light-study .study-head,
+.light-buttons,
+.light-actions,
+.light-modes,
+.light-options,
+.light-options label,
+.light-study button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.light-study .study-head, .light-buttons { justify-content: space-between; }
+.light-study .study-head strong { font: 600 1.28rem/1.4 var(--font-serif); }
+.light-study .study-kicker { margin-bottom: 0.25rem; }
+
+.light-study button {
+  min-height: 38px;
+  padding: 0.28rem 0.75rem;
+  border: 1px solid #d8cdbd;
+  color: inherit;
+  background: transparent;
+  border-radius: 6px;
+  font: inherit;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.light-study button:enabled:hover { background: #f6f1e6; }
+.light-study button:disabled { opacity: 0.5; cursor: default; }
+.light-study button[aria-pressed="true"],
+.light-study button[aria-pressed="true"]:hover {
+  color: #fff;
+  background: #3e655e;
+  border-color: #3e655e;
+}
+
+.light-static { display: block; margin-inline: auto; width: min(100%, 500px); }
+.light-scene, .light-samples { position: relative; }
+.light-samples canvas { width: 100%; }
+.light-tag {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+  white-space: nowrap;
+  transform: translateY(-50%);
+  background: #fffaf1;
+  padding: 0.16em 0.42em;
+  border-radius: 3px;
+  font-size: clamp(12px, 2.2cqi, 17px);
+}
+.light-tag i { height: 1em; width: 1em; border: 1px solid #847e76; }
+.light-scene canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2;
+  touch-action: pan-y pinch-zoom;
+  cursor: grab;
+}
+.light-mark {
+  position: absolute;
+  width: 100%;
+  inset: 0;
+  pointer-events: none;
+  fill: none;
+}
+.light-dial {
+  position: absolute;
+  top: 5%;
+  left: 2.5%;
+  width: min(21%, 112px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fffaf0e6;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.light-dial svg { display: block; width: 100%; }
+.light-dial span {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #2e2d28b8;
+  color: #fff;
+  padding-inline: 0.4rem;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+.light-dial:active, .light-scene canvas:active { cursor: grabbing; }
+
+.light-study .light-tools { display: grid; grid-template-columns: 100%; gap: 0.7rem; }
+.light-study input { cursor: pointer; accent-color: #3e655e; }
+.light-options { gap: 1.1rem; }
+.light-options label { cursor: pointer; min-height: 36px; }
+.light-options input { width: 17px; height: 17px; }
+.light-sliders {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+.light-sliders label {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+}
+.light-sliders label span + span { text-align: right; color: #9c4a31; }
+.light-sliders input { grid-column: 1 / -1; width: 100%; height: 28px; }
+.light-guide { font-size: 0.87rem; color: #645e52; line-height: 1.65; }
+.light-study :focus-visible { outline: 2px solid #9c4a31; outline-offset: 3px; }
+
+@container sphere (max-width: 540px) {
+  .light-study .light-tools { gap: 0.5rem; }
+  .light-study .study-head strong { font-size: 1.15rem; }
+  .light-study button { padding-inline: 0.55rem; gap: 0.3rem; }
+  .light-modes { width: 100%; flex-wrap: nowrap; }
+  .light-modes button { flex: 1; padding-inline: 0; }
+  .light-sliders { grid-template-columns: minmax(0, 1fr); gap: 0.3rem; }
+  .light-sliders label { grid-template-columns: 4.4em 1fr 4.8em; }
+  .light-sliders span + span { grid-column: 3; }
+  .light-sliders input { grid-column: 2; grid-row: 1; height: 36px; min-width: 0; }
+}
+@media print {
+  .light-actions, .light-dial { display: none; }
+}

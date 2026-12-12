@@ -1,87 +1,53 @@
-import React from 'react';
+import { useLayoutEffect, useState } from 'react';
+import { ArrowRight, Bookmark, PanelsTopLeft, Eclipse, Pencil, Brush, ScrollText, ScanLine } from 'lucide-react';
 import { CURRICULUM } from '../lib/curriculum';
-import type { ChapterId } from '../types';
+import { chapters, readBookmark, studies } from '../lib/reader';
 
-interface DashboardProps {
-  onSelectChapter: (chapter: ChapterId) => void;
-}
+const routes = [
+  ['perspective', PanelsTopLeft], ['light-and-shadow', Eclipse], ['drawing', Pencil],
+  ['chinese-painting', Brush], ['chinese-art-history', ScrollText], ['how-to-read', ScanLine],
+] as const;
 
-const PART_ACCENT_VARS: Record<string, string> = {
-  fundamentals: 'var(--part-1)',
-  composition: 'var(--part-2)',
-  mediums: 'var(--part-3)',
-  'western-history': 'var(--part-4)',
-  'eastern-history': 'var(--part-5)',
-  appreciation: 'var(--part-6)',
-};
+export function Dashboard() {
+  const [last] = useState(readBookmark);
+  const previous = chapters.find(c => c.id === last?.id);
+  useLayoutEffect(() => {
+    document.title = '绘画基础手册 · Drawing Handbook';
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, []);
 
-export const Dashboard: React.FC<DashboardProps> = ({ onSelectChapter }) => {
-  return (
-    <div className="dashboard">
-      <header className="dashboard-hero animate-in">
-        <div className="dashboard-hero-copy">
-          <div className="dashboard-kicker">Drawing Handbook</div>
-          <h1 className="dashboard-title">绘画基础手册</h1>
-          <p className="dashboard-subtitle">
-            从造型基础到艺术鉴赏，连接线条、透视、光影、色彩、画种媒介与中西方美术史。
-          </p>
-          <div className="dashboard-meta" aria-label="课程规模">
-            <span>6 篇</span>
-            <span>20 章</span>
-            <span>基础到鉴赏</span>
-          </div>
-        </div>
-      </header>
-
-      {/* Parts & Chapters */}
-      {CURRICULUM.map((part) => (
-        <section key={part.id} className="part-section">
-          <div className="part-header">
-            <div
-              className="part-icon"
-              style={{ borderLeft: `3px solid ${PART_ACCENT_VARS[part.id]}` }}
-            >
-              {part.icon}
-            </div>
-            <div className="part-title-group">
-              <div className="part-number">第{toChineseNum(part.number)}篇</div>
-              <h2 className="part-title">
-                {part.title}
-                <span className="part-subtitle">{part.subtitle}</span>
-              </h2>
-            </div>
-          </div>
-
-          <div className="chapter-cards">
-            {part.chapters.map((ch) => (
-              <div
-                key={ch.id}
-                className="chapter-card"
-                style={{ '--card-accent': PART_ACCENT_VARS[part.id] } as React.CSSProperties}
-                onClick={() => onSelectChapter(ch.id)}
-                role="button"
-                tabIndex={0}
-                onKeyDown={(e) => e.key === 'Enter' && onSelectChapter(ch.id)}
-              >
-                <div className="chapter-card-top">
-                  <div className="chapter-icon">{ch.icon}</div>
-                  <div>
-                    <div className="chapter-number">第 {ch.number} 章</div>
-                    <div className="chapter-title">{ch.title}</div>
-                    <div className="chapter-title-en">{ch.subtitle}</div>
-                  </div>
-                </div>
-                <div className="chapter-description">{ch.description}</div>
-              </div>
-            ))}
-          </div>
-        </section>
-      ))}
-    </div>
-  );
-};
-
-function toChineseNum(n: number): string {
-  const map = ['', '一', '二', '三', '四', '五', '六'];
-  return map[n] || String(n);
+  return <main className="dashboard">
+    <header className="dashboard-hero">
+      <div>
+        <div className="book-eyebrow">Drawing Handbook</div>
+        <h1>绘画基础手册</h1>
+        <p>从线条和形体起步，学习用光、用色与构图。跟着示范动笔，再回到原作里看画家的选择。</p>
+        <a href="#line-and-shape">从第一章读起 <ArrowRight size={16} /></a>
+      </div>
+    </header>
+    {previous && last && <a className="resume" href={'#' + last.id + (last.section ? '/' + last.section : '')}>
+      <Bookmark size={16} /> 接着读 <span>{previous.title} · {last.label}</span><ArrowRight size={16} />
+    </a>}
+    <section className="studio-nav">
+      <h2>画室练习</h2>
+      <nav aria-label="精选互动练习">
+        {routes.map(([id, Icon]) => <a key={id} href={'#' + id + '/study'}>
+          <Icon size={19} />{studies[id]}<ArrowRight size={14} />
+        </a>)}
+      </nav>
+    </section>
+    {CURRICULUM.map(part => <section key={part.id} className="part-section">
+      <header><span>第{'一二三四五六'[part.number - 1]}篇</span><h2>{part.title}</h2><span lang="en">{part.subtitle}</span></header>
+      <div className="chapter-list">
+        {part.chapters.map(ch => <article key={ch.id}>
+          <a href={'#' + ch.id} className="chapter-link">
+            <span>{String(ch.number).padStart(2, '0')}</span>
+            <div><h3>{ch.title}</h3><p>{ch.description}</p></div>
+            <ArrowRight aria-hidden size={16} />
+          </a>
+          {studies[ch.id] && <a className="practice-link" href={'#' + ch.id + '/study'}>{studies[ch.id]} <ArrowRight size={13} /></a>}
+        </article>)}
+      </div>
+    </section>)}
+  </main>;
 }

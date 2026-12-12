@@ -1,3 +1,4 @@
+import { DetailStudy } from '../studies/atelier/DetailStudy';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -80,7 +81,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/22ab751d-e578-8ac1-1563-70fd4f06d5b6/full/843,/0/default.jpg"
+            src="/images/studies/madonna.webp"
             alt="帕尔米贾尼诺《长颈圣母》"
           />
           <div className="artwork-caption">
@@ -112,7 +113,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/47fd1564-93f5-f30b-7786-013421133b4a/full/843,/0/default.jpg"
+            src="/images/studies/vision.webp"
             alt="埃尔·格列柯《揭开第五封印》"
           />
           <div className="artwork-caption">
@@ -193,10 +194,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
         </div>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/5a7c5a7a-39f2-a172-9d98-2544c49d39f6/full/843,/0/default.jpg"
-            alt="卡拉瓦乔《朱迪斯斩杀荷罗孚尼》"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">朱迪斯斩杀荷罗孚尼（Judith Beheading Holofernes）</div>
             <div className="artwork-meta">卡拉瓦乔 · 约1598–1599年 · 布面油画 · 巴尔贝里尼宫国立古代艺术馆</div>
@@ -255,7 +253,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
         <div className="artwork-grid">
           <div className="artwork-example">
             <ArtworkImage
-              src="https://www.artic.edu/iiif/2/9ea39501-a7c9-efb7-9fe8-ef58e2f18967/full/843,/0/default.jpg"
+              src="/images/studies/pearl.webp"
               alt="维米尔《戴珍珠耳环的少女》"
             />
             <div className="artwork-caption">
@@ -270,7 +268,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
           <div className="artwork-example">
             <ArtworkImage
-              src="https://www.artic.edu/iiif/2/e3d067a8-9d40-7bfc-5dd1-476a60700ce1/full/843,/0/default.jpg"
+              src="/images/studies/milkmaid.webp"
               alt="维米尔《倒牛奶的女仆》"
             />
             <div className="artwork-caption">
@@ -311,10 +309,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/e3e0fcc4-6be2-775c-cd81-ea114bf8a515/full/843,/0/default.jpg"
-            alt="委拉斯开兹《宫娥》"
-          />
+          <DetailStudy work="meninas" />
           <div className="artwork-caption">
             <div className="artwork-title">宫娥（Las Meninas）</div>
             <div className="artwork-meta">委拉斯开兹 · 1656年 · 布面油画 · 318×276cm · 普拉多博物馆</div>
@@ -337,10 +332,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/107dd824-9ae2-b091-9787-5901d5e300da/full/843,/0/default.jpg"
-            alt="贝尼尼《圣特蕾莎的狂喜》"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">圣特蕾莎的狂喜（Ecstasy of Saint Teresa）</div>
             <div className="artwork-meta">贝尼尼 · 1647–1652年 · 大理石 · 圣母得胜教堂，罗马</div>
@@ -410,7 +402,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/543af571-f693-929d-86ee-6300482b9e13/full/843,/0/default.jpg"
+            src="/images/studies/swing.webp"
             alt="弗拉戈纳尔《秋千》"
           />
           <div className="artwork-caption">
@@ -495,7 +487,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/a3d2abff-32d3-da39-73d2-87e5b60b986c/full/843,/0/default.jpg"
+            src="/images/studies/marat.webp"
             alt="大卫《马拉之死》"
           />
           <div className="artwork-caption">
@@ -609,7 +601,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/fa81bfb9-5a07-5e3c-33b4-4efde68981c8/full/843,/0/default.jpg"
+            src="/images/studies/wanderer.webp"
             alt="弗里德里希《雾海上的漫游者》"
           />
           <div className="artwork-caption">
@@ -698,7 +690,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/5015cd9a-4f70-314f-0a99-4e69dd6c2b78/full/843,/0/default.jpg"
+            src="/images/studies/saturn.webp"
             alt="戈雅《农神吞噬其子》"
           />
           <div className="artwork-caption">

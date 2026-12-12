@@ -1,3 +1,4 @@
+import { ProcessPlate } from '../studies/atelier/ProcessPlate';
 import React from 'react';
 import { ArtworkImage } from './ArtworkImage';
 
@@ -489,6 +490,8 @@ export const ChinesePaintingLesson: React.FC = () => {
           </p>
         </div>
 
+        <ProcessPlate kind="bamboo" />
+
         <h3 className="lesson-subsection-title">4.3 速度与压力的表现力</h3>
         <p className="lesson-paragraph">
           中国画用笔的<b>速度</b>和<b>压力</b>是极为重要的表达变量。
@@ -922,12 +925,12 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/a9a068d4-f318-a007-ff5d-ca922a9943c9/full/843,/0/default.jpg"
+            src="/images/studies/nymph.webp"
             alt="顾恺之《洛神赋图》局部"
           />
           <div className="artwork-caption">
             <div className="artwork-title">洛神赋图（宋摹本局部）</div>
-            <div className="artwork-meta">顾恺之（东晋） · 绢本设色 · 故宫博物院</div>
+            <div className="artwork-meta">传顾恺之原作 · 南宋摹本局部 · 绢本设色 · 辽宁省博物馆</div>
             <div className="artwork-description">
               顾恺之以"高古游丝描"画出洛神的飘逸身姿，线条细而均匀，
               如春蚕吐丝，表现出超凡脱俗的仙姿。
@@ -1014,7 +1017,7 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <div className="artwork-example">
           <ArtworkImage
-            src="https://www.artic.edu/iiif/2/9a51d50a-ce5f-2cc8-add8-91d24feb90f1/full/843,/0/default.jpg"
+            src="/images/studies/travelers.webp"
             alt="范宽《溪山行旅图》"
           />
           <div className="artwork-caption">
@@ -1041,10 +1044,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">9.2 黄公望：《富春山居图》</h3>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/ef334713-4300-07e6-3bfa-522290594226/full/843,/0/default.jpg"
-            alt="黄公望《富春山居图》"
-          />
+          <a className="scroll-link" href="#chinese-art-history/s5">在第十六章展开《富春山居图》 →</a>
           <div className="artwork-caption">
             <div className="artwork-title">富春山居图（无用师卷）</div>
             <div className="artwork-meta">黄公望（元代，1269-1354） · 纸本墨笔 · 33×636.9cm · 台北故宫博物院</div>
@@ -1069,10 +1069,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">9.3 八大山人：孤愤与禅意</h3>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/4435bdc5-5779-a10b-d5b6-300b87803ff4/full/843,/0/default.jpg"
-            alt="八大山人花鸟画"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">荷花水鸟图</div>
             <div className="artwork-meta">八大山人（清初，1626-1705） · 纸本水墨 · 上海博物馆等多处有藏</div>
@@ -1135,10 +1132,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         </p>
 
         <div className="artwork-example">
-          <ArtworkImage
-            src="https://www.artic.edu/iiif/2/464f2e49-4321-985a-ad1f-be83d82df608/full/843,/0/default.jpg"
-            alt="张大千泼墨泼彩山水"
-          />
+          <span className="art-text-only">作品笔记</span>
           <div className="artwork-caption">
             <div className="artwork-title">庐山图</div>
             <div className="artwork-meta">张大千（1983） · 绢本泼墨泼彩 · 178.5×994.6cm · 台北故宫博物院</div>

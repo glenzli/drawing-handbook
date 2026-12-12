@@ -1,0 +1,305 @@
+.pigment-study {
+  color: #302e28;
+  --study-ink: #3e655e;
+  --paper-edge: #cfc6b4;
+  --plate-gutter: clamp(14px, 3vw, 24px);
+  container-type: inline-size;
+}
+
+.pigment-study h4 {
+  margin: 0.2em 0;
+  font: 600 clamp(18px, 4cqi, 23px)/1.5 var(--font-serif);
+}
+
+.pigment-study p {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: #574f42;
+}
+
+.pigment-study .study-controls > p {
+  flex-basis: 100%;
+  min-width: 0;
+}
+
+.pigment-buttons,
+.pigment-choices,
+.pigment-choices label {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.pigment-buttons button,
+.pigment-choices select {
+  background: #fffefa;
+  border: 1px solid var(--paper-edge);
+  color: #473e31;
+  font: inherit;
+  font-size: 0.93rem;
+  line-height: 1.4;
+  border-radius: 6px;
+  min-height: 40px;
+  padding: 0.43em 0.78em;
+  cursor: pointer;
+}
+
+.pigment-buttons button:hover,
+.pigment-choices select:hover {
+  border-color: var(--study-ink);
+}
+
+.pigment-buttons button[aria-pressed="true"] {
+  border-color: var(--study-ink);
+  background: var(--study-ink);
+  color: white;
+}
+
+.pigment-study :is(input, select, button):focus-visible {
+  outline: 3px solid #9c4a31;
+  outline-offset: 2px;
+}
+
+.pigment-range {
+  display: grid;
+  grid-template-columns: 4.6em minmax(0, 1fr) 3.7em;
+  align-items: center;
+  width: 100%;
+  min-height: 38px;
+  font-size: 0.93rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.pigment-range span {
+  text-align: right;
+}
+
+.pigment-range input {
+  width: 100%;
+  min-width: 0;
+  accent-color: var(--study-ink);
+  cursor: ew-resize;
+  min-height: 34px;
+}
+
+.pigment-contrast {
+  position: relative;
+  height: clamp(150px, 37cqi, 285px);
+  touch-action: pan-y;
+  cursor: ew-resize;
+}
+
+.pigment-contrast span {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  width: 16%;
+  height: 16cqi;
+  pointer-events: none;
+}
+
+.pigment-wheel-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(16px, 4cqi, 36px);
+  align-items: center;
+  padding: 16px var(--plate-gutter);
+  background: #faf7ef;
+}
+
+.pigment-wheel {
+  position: relative;
+  aspect-ratio: 1;
+  width: 100%;
+  margin: auto;
+}
+
+.pigment-ring {
+  position: absolute;
+  inset: 5%;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgb(53 44 31 / 15%);
+}
+
+.pigment-wheel svg {
+  display: block;
+  position: relative;
+  width: 100%;
+  touch-action: none;
+  user-select: none;
+  cursor: crosshair;
+  font-family: var(--font-serif);
+}
+
+.pigment-wheel-palette .pigment-buttons {
+  margin-bottom: 10px;
+}
+
+.pigment-samples,
+.pigment-ramp {
+  display: flex;
+  margin-top: 12px;
+  text-align: center;
+  gap: 3px;
+  font-size: 0.83rem;
+}
+
+.pigment-samples > div {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.45;
+}
+
+.pigment-samples > div > div {
+  height: 52px;
+  margin-bottom: 6px;
+  border: 1px solid rgb(53 44 31 / 12%);
+}
+
+.pigment-mixture {
+  padding: var(--plate-gutter);
+  background: #faf7ef;
+}
+
+.pigment-choices label {
+  flex: 1 1 115px;
+  flex-wrap: nowrap;
+  font-size: 0.95rem;
+}
+
+.pigment-choices label span {
+  width: 1.5em;
+  height: 1.5em;
+  border: 1px solid rgb(53 44 31 / 15%);
+  border-radius: 50%;
+}
+
+.pigment-choices select {
+  min-width: 0;
+  flex: 1;
+}
+
+.pigment-diptych,
+.pigment-captions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: center;
+  font-size: 0.9rem;
+  gap: 3px;
+}
+
+.pigment-diptych {
+  height: clamp(94px, 23cqi, 162px);
+  margin: 20px 0 6px;
+}
+
+.pigment-ramp {
+  margin: 22px 0 10px;
+}
+
+.pigment-ramp button {
+  flex: 1;
+  border: 1px solid rgb(53 44 31 / 12%);
+  height: 42px;
+  cursor: pointer;
+}
+
+.pigment-ramp button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 2px #fff, inset 0 0 0 4px #302e28;
+}
+
+.pigment-mixture p {
+  margin-top: 12px;
+}
+
+@container (max-width: 580px) {
+  .pigment-wheel-layout { grid-template-columns: minmax(0, 1fr); }
+  .pigment-wheel-palette .pigment-buttons { justify-content: center; }
+  .pigment-wheel-layout + .study-controls > div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+  }
+  .pigment-wheel-layout + .study-controls button { padding-inline: 0.18rem; }
+  .pigment-choices { gap: 5px; }
+  .pigment-choices label { gap: 4px; }
+  .pigment-choices select { padding-inline: 4px; }
+  .pigment-samples { font-size: 0.77rem; }
+  .pigment-ramp { gap: 1px; }
+}
+
+.spectrum-study {
+  margin: 1.4rem auto;
+}
+
+.spectrum-study svg {
+  display: block;
+  width: 100%;
+  border-radius: 4px;
+  background: #263733;
+  font-family: var(--font-serif);
+}
+
+.spectrum-study figcaption {
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.pigment-monet {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  align-items: center;
+  gap: 20px;
+  padding: var(--plate-gutter);
+  background: #faf7ef;
+}
+
+.pigment-painting { position: relative; }
+.pigment-painting img { display: block; width: 100%; height: auto; }
+.pigment-painting span {
+  pointer-events: none;
+  position: absolute;
+  translate: -50% -50%;
+  width: 23px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: inset 0 0 0 1px #21221d, 0 0 0 1px #21221d;
+}
+
+.pigment-monet-body { display: grid; gap: 16px; }
+.pigment-monet-body .pigment-buttons { display: grid; grid-template-columns: 1fr 1fr; }
+.pigment-monet-body .pigment-buttons button { padding-inline: 0.2em; }
+.pigment-proof {
+  padding: 8px;
+  font: inherit;
+  color: inherit;
+  background: white;
+  border: 1px solid var(--paper-edge);
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.pigment-proof span {
+  display: block;
+  margin-bottom: 6px;
+  height: 74px;
+  background: repeating-linear-gradient(-45deg, #f7f4ed, #f7f4ed 4px, #ede7dc 4px, #ede7dc 5px);
+}
+
+@container (max-width: 550px) {
+  .pigment-monet { grid-template-columns: 1fr; }
+  .pigment-proof span { height: 48px; }
+}
+
+@media print {
+  .spectrum-study, .pigment-study {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .pigment-study :is(.pigment-range, .pigment-proof, .pigment-buttons, .pigment-ramp) { display: none; }
+}
