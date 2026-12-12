@@ -3,6 +3,7 @@ import { Pause, PencilLine, Play, Repeat1, RotateCcw } from 'lucide-react';
 import { bamboo, lineStudy } from './brush';
 import { graphite } from './marks';
 import { stillLife } from './stillLife';
+import { observedSubject } from './subject';
 import { makeRenderer, width, height, scale } from './sheet';
 import './atelier.css';
 
@@ -44,12 +45,13 @@ function Demonstration({ kind }: { kind: Kind }) {
   const { title, make, seconds, link, next } = lessons[kind];
   const stages = useMemo(() => make(), [make]);
   const canvas = useRef<HTMLCanvasElement>(null);
-  const [position, setPosition] = useState(stages.length);
+  const [showSubject, setShowSubject] = useState(kind === 'still');
+  const [position, setPosition] = useState(kind === 'still' ? 0 : stages.length);
   const [isolated, setIsolated] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
   const [available, setAvailable] = useState(true);
-  const [practice, setPractice] = useState(false);
+  const [practice, setPractice] = useState<'follow' | 'observe'>();
   const [single, setSingle] = useState<number | null>(null);
   const index = single ?? Math.max(0, Math.ceil(position) - 1);
   const stage = stages[index];
@@ -61,14 +63,19 @@ function Demonstration({ kind }: { kind: Kind }) {
       setAvailable(false);
       return;
     }
+    if (showSubject) {
+      ctx.resetTransform();
+      ctx.drawImage(observedSubject(), 0, 0, ctx.canvas.width, ctx.canvas.height);
+      return;
+    }
     render.current ??= makeRenderer(stages);
     // While a single step starts at an exact boundary, the previous step
     // belongs underneath it only when all the layers are visible.
     render.current(ctx, isolated && position === single ? 0 : position, isolated);
-  }, [stages, position, isolated, single]);
+  }, [stages, position, isolated, single, showSubject]);
 
   const end = single === null ? stages.length : single + 1;
-  const clock = useRef(stages.length);
+  const clock = useRef(position);
   useEffect(() => {
     if (!playing) return;
     let previous = performance.now();
@@ -100,30 +107,53 @@ function Demonstration({ kind }: { kind: Kind }) {
 
   const ended = position === stages.length;
   function seek(time: number, replay = false) {
+    setShowSubject(false);
     setPlaying(replay);
     setSingle(replay ? index : null);
     setPosition(time);
     clock.current = time;
   }
   function play() {
-    if (ended) seek(0);
+    if (ended || showSubject) seek(0);
     setPlaying(!playing);
   }
 
   return (
     <>
-      <canvas
-        width={width * scale}
-        height={height * scale}
-        ref={canvas}
-        role="img"
-        aria-label={title + (position ? ' · ' + stage.name : ' · 白纸')}
-      />
+      <div className="process-sheet">
+        <canvas
+          width={width * scale}
+          height={height * scale}
+          ref={canvas}
+          role="img"
+          aria-label={
+            showSubject
+              ? '写生对象 · 暖白陶瓶和右前方的黄梨，光从左上方来'
+              : title + (position ? ' · ' + stage.name : ' · 白纸')
+          }
+        />
+        {available && kind === 'still' && (
+          <button
+            className="swap-subject"
+            onClick={() => {
+              if (showSubject && !position) {
+                setIsolated(false);
+                seek(stages.length);
+              } else {
+                setPlaying(false);
+                setShowSubject(!showSubject);
+              }
+            }}
+          >
+            {showSubject ? (position && (!ended || isolated) ? '回到示范' : '看完成稿') : '看静物'}
+          </button>
+        )}
+      </div>
       {available && (
         <div className="study-controls process">
           <button className="primary" onClick={play}>
             {playing ? <Pause /> : <Play />}
-            {playing ? '暂停' : ended ? '从头示范' : '播放'}
+            {playing ? '暂停' : ended || showSubject ? '从头示范' : '播放'}
           </button>
           <button aria-label="回到白纸" title="回到白纸" onClick={() => seek(0)}>
             <RotateCcw />
@@ -135,7 +165,13 @@ function Demonstration({ kind }: { kind: Kind }) {
             step=".001"
             value={position}
             aria-label="绘制进度"
-            aria-valuetext={position ? stage.name + ' ' + Math.round((position - index) * 100) + '%' : '白纸'}
+            aria-valuetext={
+              showSubject
+                ? '写生对象'
+                : position
+                  ? stage.name + ' ' + Math.round((position - index) * 100) + '%'
+                  : '白纸'
+            }
             onChange={(e) => seek(Number(e.target.value))}
           />
           <select aria-label="播放速度" value={speed} onChange={(e) => setSpeed(Number(e.target.value))}>
@@ -149,7 +185,7 @@ function Demonstration({ kind }: { kind: Kind }) {
             {stages.map((s, i) => (
               <button
                 key={s.name}
-                aria-pressed={(position > 0 || single === i) && i === index}
+                aria-pressed={!showSubject && (position > 0 || single === i) && i === index}
                 onClick={() => seek(i + 1)}
               >
                 {i + 1} {s.name}
@@ -161,15 +197,33 @@ function Demonstration({ kind }: { kind: Kind }) {
             重演本步
           </button>
           <label>
-            <input type="checkbox" checked={isolated} onChange={(e) => setIsolated(e.target.checked)} />
+            <input
+              type="checkbox"
+              checked={isolated}
+              onChange={(e) => {
+                if (showSubject) seek(position || 1);
+                setIsolated(e.target.checked);
+              }}
+            />
             只看本步笔迹
           </label>
           <a href={link}>{next} →</a>
+          {kind === 'still' && (
+            <button
+              className="observe"
+              onClick={() => {
+                setPlaying(false);
+                setPractice('observe');
+              }}
+            >
+              自己试画
+            </button>
+          )}
           <button
             className="follow"
             onClick={() => {
               setPlaying(false);
-              setPractice(true);
+              setPractice('follow');
             }}
           >
             <PencilLine />
@@ -178,7 +232,11 @@ function Demonstration({ kind }: { kind: Kind }) {
         </div>
       )}
       <figcaption className="study-note">
-        {available ? (
+        {available && showSubject ? (
+          <>
+            <b>先观察 </b>不算枝叶，梨身有半个瓶子高吗？再顺着桌上的投影，找出光从哪边来。
+          </>
+        ) : available ? (
           <>
             <b>{position || single !== null ? stage.name : '白纸'} </b>
             {stage.guide}
@@ -200,7 +258,8 @@ function Demonstration({ kind }: { kind: Kind }) {
             stages={stages}
             initial={position && !ended ? index : 0}
             stepSeconds={seconds / speed}
-            close={() => setPractice(false)}
+            startObserving={practice === 'observe'}
+            close={() => setPractice(undefined)}
           />
         </Suspense>
       )}
@@ -230,7 +289,11 @@ export function ProcessPlate({ kind }: { kind: Kind }) {
       <header className="study-head">
         <span className="study-kicker">逐笔示范</span>
         <h4>{lessons[kind].title}</h4>
-        <p>先看全图，再从白纸跟画。可以重演一步，也可以打开画纸练习。</p>
+        <p>
+          {kind === 'still'
+            ? '点「自己试画」，先对着静物起稿，再核对比例、椭圆和明暗。也可以逐步跟画。'
+            : '先看全图，再从白纸跟画。可以重演一步，也可以打开画纸练习。'}
+        </p>
       </header>
       {ready ? <Demonstration kind={kind} /> : <div className="process-space" aria-label="准备示范" />}
     </figure>

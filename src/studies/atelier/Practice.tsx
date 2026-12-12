@@ -11,6 +11,8 @@ import { Download, Printer, Redo2, Repeat1, Square, Undo2, X } from 'lucide-reac
 import { createPortal } from 'react-dom';
 import type { Stage } from './marks';
 import { drawPaper, height, makeRenderer, scale, width } from './sheet';
+import { ReviewTools, SketchReview, type Review, Subject } from './Observation';
+import { defaultFit, reviewSteps } from './measure';
 import {
   drawLine,
   hasUnsavedSketch,
@@ -31,6 +33,7 @@ type Props = {
   stages: Stage[];
   initial: number;
   stepSeconds: number;
+  startObserving: boolean;
   close: () => void;
 };
 
@@ -86,7 +89,7 @@ function StudySheet({ stages, title, id }: Pick<Props, 'stages' | 'title' | 'id'
 const modes = ['并排看', '叠底稿', '独立画'] as const;
 const sizes = { 铅笔: 2, 红粉笔: 3, 毛笔: 17, 橡皮: 26 };
 
-export function Practice({ id, title, stages, initial, stepSeconds, close }: Props) {
+export function Practice({ id, title, stages, initial, stepSeconds, startObserving, close }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   const reference = useRef<HTMLCanvasElement>(null);
   const paper = useRef<HTMLCanvasElement>(null);
@@ -102,6 +105,19 @@ export function Practice({ id, title, stages, initial, stepSeconds, close }: Pro
   const [history, setHistory] = useState(() => loadSketch(id));
   const [saved, setSaved] = useState(() => !hasUnsavedSketch(id));
   const [printing, setPrinting] = useState(false);
+  const [observing, setObserving] = useState(startObserving);
+  const [review, setReview] = useState<Review>({ view: '写生', fit: defaultFit, fitting: false });
+  const pairedName = review.view === '写生' ? undefined : reviewSteps[review.view];
+  const pairedStep = stages.findIndex((s) => s.name === pairedName);
+  const switchLabel =
+    pairedStep < 0
+      ? observing
+        ? '跟着画'
+        : '自己试画'
+      : observing
+        ? '看第 ' + (pairedStep + 1) + ' 步'
+        : '回到对照';
+  const mode = observing ? 0 : learn;
   const lines = useMemo(() => visible(history), [history]);
   const render = useMemo(() => makeRenderer(stages), [stages]);
 
@@ -112,6 +128,7 @@ export function Practice({ id, title, stages, initial, stepSeconds, close }: Pro
     return () => modal.close();
   }, []);
   useLayoutEffect(() => {
+    if (observing) return;
     const ctx = reference.current!.getContext('2d')!;
     if (!replaying) {
       render(ctx, step + 1);
@@ -130,7 +147,7 @@ export function Practice({ id, title, stages, initial, stepSeconds, close }: Pro
     };
     tick(start);
     return () => cancelAnimationFrame(frame);
-  }, [render, step, replaying, stepSeconds]);
+  }, [render, step, replaying, stepSeconds, observing]);
   useLayoutEffect(() => {
     const ctx = drawing.current!.getContext('2d')!;
     ctx.clearRect(0, 0, width * scale, height * scale);
@@ -209,12 +226,33 @@ export function Practice({ id, title, stages, initial, stepSeconds, close }: Pro
   }, []);
 
   return createPortal(
-    <dialog className="practice" ref={dialog} aria-label={'跟画 · ' + title} onCancel={close}>
+    <dialog
+      className="practice"
+      ref={dialog}
+      aria-label={(observing ? '写生 · ' : '跟画 · ') + title}
+      onCancel={close}
+    >
       <header className="practice-top">
-        <h2>{title}</h2>
+        <h2>{id === 'still' ? '陶瓶与梨' : title}</h2>
+        {!printing && id === 'still' && (
+          <button
+            onClick={() => {
+              setReplaying(false);
+              if (observing && pairedStep >= 0) {
+                setStep(pairedStep);
+                setLearn(0);
+              } else if (observing && learn === 2) setLearn(0);
+              setReview({ ...review, fitting: false });
+              setObserving(!observing);
+              dialog.current?.scrollTo(0, 0);
+            }}
+          >
+            {switchLabel}
+          </button>
+        )}
         {printing ? (
           <>
-            <button onClick={() => setPrinting(false)}>返回跟画</button>
+            <button onClick={() => setPrinting(false)}>{observing ? '返回写生' : '返回跟画'}</button>
             <button className="practice-primary" onClick={() => window.print()}>
               <Printer />
               打印
@@ -231,75 +269,83 @@ export function Practice({ id, title, stages, initial, stepSeconds, close }: Pro
             练习纸
           </button>
         )}
-        <button aria-label="关闭跟画" onClick={close}>
+        <button aria-label={observing ? '关闭写生' : '关闭跟画'} onClick={close}>
           <X />
         </button>
       </header>
       {printing && <StudySheet id={id} stages={stages} title={title} />}
       <div className="practice-body" hidden={printing}>
-        <div className="practice-step">
-          <label>
-            示范步骤
-            <select
-              value={step}
-              onChange={(e) => {
-                setReplaying(false);
-                setStep(+e.target.value);
-              }}
-            >
-              {stages.map((stage, i) => (
-                <option value={i} key={stage.name}>
-                  {i + 1} · {stage.name}
-                </option>
-              ))}
-            </select>
-          </label>
-          {learn !== 2 && (
-            <button
-              className="practice-replay"
-              aria-label={replaying ? '结束重演' : '重演本步'}
-              onClick={() => setReplaying(!replaying)}
-            >
-              {replaying ? <Square /> : <Repeat1 />}
-              <span>{replaying ? '结束重演' : '重演本步'}</span>
-            </button>
-          )}
-          <div className="practice-segments">
-            {modes.map((mode, i) => (
-              <button
-                key={mode}
-                aria-pressed={learn === i}
-                onClick={() => {
-                  if (i === 2) setReplaying(false);
-                  setLearn(i);
+        {observing ? (
+          <ReviewTools review={review} update={setReview} />
+        ) : (
+          <div className="practice-step">
+            <label>
+              示范步骤
+              <select
+                value={step}
+                onChange={(e) => {
+                  setReplaying(false);
+                  setStep(+e.target.value);
                 }}
               >
-                {mode}
-              </button>
-            ))}
-          </div>
-          {learn === 1 && (
-            <label>
-              底稿浓度
-              <input
-                type="range"
-                min="5"
-                max="90"
-                value={strength}
-                onChange={(e) => setStrength(+e.target.value)}
-              />
+                {stages.map((stage, i) => (
+                  <option value={i} key={stage.name}>
+                    {i + 1} · {stage.name}
+                  </option>
+                ))}
+              </select>
             </label>
-          )}
-        </div>
-        <div className={'practice-surfaces mode-' + learn}>
-          <div className="reference-stage" style={{ opacity: learn === 1 ? strength / 100 : 1 }}>
-            <canvas
-              ref={reference}
-              width={width * scale}
-              height={height * scale}
-              role="img"
-              aria-label={'示范 · ' + stages[step].name}
-            />
+            {learn !== 2 && (
+              <button
+                className="practice-replay"
+                aria-label={replaying ? '结束重演' : '重演本步'}
+                onClick={() => setReplaying(!replaying)}
+              >
+                {replaying ? <Square /> : <Repeat1 />}
+                <span>{replaying ? '结束重演' : '重演本步'}</span>
+              </button>
+            )}
+            <div className="practice-segments">
+              {modes.map((mode, i) => (
+                <button
+                  key={mode}
+                  aria-pressed={learn === i}
+                  onClick={() => {
+                    if (i === 2) setReplaying(false);
+                    setLearn(i);
+                  }}
+                >
+                  {mode}
+                </button>
+              ))}
+            </div>
+            {learn === 1 && (
+              <label>
+                底稿浓度
+                <input
+                  type="range"
+                  min="5"
+                  max="90"
+                  value={strength}
+                  onChange={(e) => setStrength(+e.target.value)}
+                />
+              </label>
+            )}
+          </div>
+        )}
+        <div className={'practice-surfaces mode-' + mode}>
+          <div className="reference-stage" style={{ opacity: mode === 1 ? strength / 100 : 1 }}>
+            {observing ? (
+              <Subject view={review.view} />
+            ) : (
+              <canvas
+                ref={reference}
+                width={width * scale}
+                height={height * scale}
+                role="img"
+                aria-label={'示范 · ' + stages[step].name}
+              />
+            )}
           </div>
           <div className="sketch-stage">
             <canvas ref={paper} width={width * scale} height={height * scale} aria-hidden="true" />
@@ -324,6 +370,7 @@ export function Practice({ id, title, stages, initial, stepSeconds, close }: Pro
               onPointerCancel={finish}
               onLostPointerCapture={finish}
             />
+            {observing && <SketchReview review={review} update={setReview} drawing={drawing} />}
           </div>
         </div>
         <div className="practice-tools">
@@ -371,13 +418,15 @@ export function Practice({ id, title, stages, initial, stepSeconds, close }: Pro
             </button>
           </div>
         </div>
-        <p className="practice-guide">{stages[step].guide}</p>
+        {!observing && <p className="practice-guide">{stages[step].guide}</p>}
         <p className="practice-status">
-          {learn === 0
-            ? '前一张是示范，在空白纸上落笔。'
-            : learn === 1
-              ? '在淡稿上临写，切到独立画就能检查自己的线。'
-              : '现在只看自己的笔迹。'}
+          {observing
+            ? '写生和跟画共用这张纸，保存图片只含你的笔迹。'
+            : learn === 0
+              ? '前一张是示范，在空白纸上落笔。'
+              : learn === 1
+                ? '在淡稿上临写，切到独立画就能检查自己的线。'
+                : '现在只看自己的笔迹。'}
           {saved ? '习作只留在本机浏览器，清空后可撤销。' : '本机存储不可用，请在离开前保存图片。'}
         </p>
       </div>

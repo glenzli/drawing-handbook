@@ -1,0 +1,45 @@
+.review-tools {
+  display:flex; align-items:center; gap:12px 20px; flex-wrap:wrap; padding:14px 0;
+}
+.review-tools p { flex:1 1 360px; font:16px/1.7 var(--font-serif); text-wrap:pretty; }
+.review-tools .fit-toggle { margin-left:6px; }
+.study-tag {
+  position:absolute; left:9px; top:8px; padding:3px 7px; background:#fffdf5d6;
+  color:#4c493f; font-size:12px; border-radius:4px; z-index:3; pointer-events:none;
+}
+.measure-guides, .fit-pins, .sketch-values {
+  position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:3;
+}
+.measure-guides { fill:none; stroke:#085c60; stroke-width:1.6px; filter:drop-shadow(0 0 1px #fff9e6); }
+.measure-guides :is(line,ellipse,path) { vector-effect:non-scaling-stroke; }
+.measure-guides .pear-size { stroke:#753e73; }
+.fit-pins { z-index:4; pointer-events:auto; overflow:hidden; }
+.practice .fit-pin {
+  position:absolute; transform:translate(-50%,-50%); cursor:move; touch-action:none; user-select:none;
+  background:transparent; border:0; width:44px; height:44px; padding:0;
+}
+.practice .fit-pin::before {
+  content:''; width:15px; height:15px; background:#ffffffb0; border:3px solid #125a5f; border-radius:50%;
+  box-shadow:0 0 0 2px #fff, 0 1px 5px #0006;
+}
+.practice .fit-pin.base { cursor:ns-resize; }
+.drawing-paper:active ~ .sketch-values { visibility:hidden; }
+/* On portrait tablets the two sheets can grow into the available height. */
+@media screen and (min-width:641px) and (max-aspect-ratio:1/1) {
+  .review-tools + .practice-surfaces {
+    grid-template-columns:1fr;
+    max-width:min(100%,max(54vw,calc(84dvh - 246px)));
+  }
+}
+@media(max-width:850px) {
+  .review-tools { gap:8px; padding:10px 0; }
+  .review-tools p { font-size:15px; }
+  .measure-guides { stroke-width:1.25px; }
+  .study-tag { top:5px; left:5px; padding:2px 6px; font-size:11px; }
+  .practice .review-tools button { padding-inline:8px; }
+}
+@media(max-width:370px) {
+  .practice .review-tools button { padding-inline:6px; }
+  .review-tools .fit-toggle { margin-left:0; }
+}
+
