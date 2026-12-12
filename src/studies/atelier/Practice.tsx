@@ -190,6 +190,7 @@ export function Practice({ id, title, stages, initial, stepSeconds, startObservi
     if (!active || active.pointer !== e.pointerId) return;
     if (e.type === 'pointerup') point(e);
     pen.current = null;
+    delete e.currentTarget.dataset.inking;
     if (active.line.points.length) change(active.line);
   }
 
@@ -358,6 +359,8 @@ export function Practice({ id, title, stages, initial, stepSeconds, startObservi
               onPointerDown={(e) => {
                 if (pen.current || e.button !== 0 || !e.isPrimary) return;
                 e.currentTarget.setPointerCapture(e.pointerId);
+                // Touch browsers do not consistently match :active while drawing.
+                e.currentTarget.dataset.inking = '';
                 const back = (cached.current ??= document.createElement('canvas'));
                 back.width = width * scale;
                 back.height = height * scale;

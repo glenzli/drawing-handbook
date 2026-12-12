@@ -23,7 +23,12 @@
   box-shadow:0 0 0 2px #fff, 0 1px 5px #0006;
 }
 .practice .fit-pin.base { cursor:ns-resize; }
-.drawing-paper:active ~ .sketch-values { visibility:hidden; }
+.practice .fit-pin:focus-visible::before, .practice .fit-pin:active::before {
+  box-shadow:0 0 0 2px white, 0 0 0 5px #125a5f88;
+}
+.drawing-paper[data-inking] ~ .sketch-values,
+.drawing-paper[data-inking] ~ .study-tag,
+.fit-pins ~ .study-tag { visibility:hidden; }
 /* On portrait tablets the two sheets can grow into the available height. */
 @media screen and (min-width:641px) and (max-aspect-ratio:1/1) {
   .review-tools + .practice-surfaces {
@@ -42,4 +47,3 @@
   .practice .review-tools button { padding-inline:6px; }
   .review-tools .fit-toggle { margin-left:0; }
 }
-
