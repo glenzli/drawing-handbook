@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, type KeyboardEvent, type PointerEvent, type RefObject } from 'react';
+import { useLayoutEffect, useRef, type KeyboardEvent, type PointerEvent } from 'react';
 import { defaultFit, fitScale, movePin, rimTop, valueStudy, type Fit, type Pin } from './measure';
 import { width, height } from './sheet';
 import { observedSubject } from './subject';
@@ -6,7 +6,7 @@ import { motif } from './stillLife';
 import './observation.css';
 
 const prompts = {
-  写生: '先在空白纸上标出瓶口、瓶底和梨的最高点，轻轻连出轮廓。画过一遍，再点「比例」核对。',
+  写生: '标出瓶口、瓶底和梨身的最高点。沿梨梗轻轻带出叶子的方向，勾出轮廓，再点「比例」核对。',
   比例: '左边的短横线标出瓶高的一半。梨身略高于半个瓶子，梨底比瓶底低。先调整梨的顶和底，再改两侧轮廓。',
   椭圆: '瓶口左右两端应当等高，瓶口和瓶底共用一条中轴。沿虚线想象被遮住的弧，只画实看得见的前沿。',
   明暗: '松笔后，两幅画都只留亮、灰、暗三档。若暗面只剩轮廓，试着把瓶身右侧的线排密。点「写生」看原稿。',
@@ -167,33 +167,9 @@ function FitPins({ review, update }: Controls) {
   );
 }
 
-export function SketchReview({
-  review,
-  update,
-  drawing,
-}: Controls & { drawing: RefObject<HTMLCanvasElement | null> }) {
-  const values = useRef<HTMLCanvasElement>(null);
-  // Canvas updates occur in the parent layout effect. Wait until all strokes
-  // (including undo or a restored draft) are painted before sampling the sheet.
-  useLayoutEffect(() => {
-    if (!values.current) return;
-    const frame = requestAnimationFrame(() => {
-      if (values.current && drawing.current) valueStudy(values.current, drawing.current);
-    });
-    return () => cancelAnimationFrame(frame);
-  });
+export function SketchReview({ review, update }: Controls) {
   return (
     <>
-      {review.view === '明暗' && (
-        <canvas
-          ref={values}
-          className="sketch-values"
-          width={width / 2}
-          height={height / 2}
-          aria-label="习作的亮灰暗分组"
-          role="img"
-        />
-      )}
       <Guides view={review.view} fit={review.fit} />
       {review.fitting && <FitPins review={review} update={update} />}
       <span className="study-tag">我的习作</span>

@@ -2,6 +2,15 @@ import { useEffect, useRef, useState, type PointerEvent } from 'react'
 import { Pause, Play, RotateCcw } from 'lucide-react'
 import { boundaryPath, initialLight, shade, type LightSettings, type View } from './lighting'
 import './light-study.css'
+import { LightExercise } from './LightExercise'
+import { readScene } from '../atelier/scene'
+
+function lastLight() {
+  const saved=readScene('lamp',[[-180,180],[18,90],[1,32],[0,1],[0,1]])
+  if (!saved) return initialLight
+  const [azimuth,elevation,diameter,cloth,glaze]=saved
+  return {azimuth,elevation,diameter,whiteCloth:!!cloth,glaze:!!glaze}
+}
 
 const views = [
   ['natural', '原调', '先在纸上标出投影的远端。把灯升高，再标一次。两点之间相差多少？'],
@@ -20,7 +29,7 @@ function azimuthName(angle: number) {
 }
 
 export function LightStudy() {
-  const [light, setLight] = useState(initialLight)
+  const [light, setLight] = useState(lastLight)
   const [view, setView] = useState<View>('natural')
   const [playing, setPlaying] = useState(false)
   const [available, setAvailable] = useState(true)
@@ -120,6 +129,7 @@ export function LightStudy() {
           <strong>一盏灯，一只球</strong>
         </div>
         {available && <div className="light-actions">
+          <LightExercise light={light} stop={()=>setPlaying(false)} />
           <button type="button" onClick={() => setPlaying(!playing)} disabled={light.elevation === 90}>
             {playing ? <Pause size={15} /> : <Play size={15} />}
             {playing ? '暂停' : '环照一周'}

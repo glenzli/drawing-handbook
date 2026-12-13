@@ -6,6 +6,7 @@ import { stillLife } from './stillLife';
 import { observedSubject } from './subject';
 import { makeRenderer, width, height, scale } from './sheet';
 import './atelier.css';
+import './draw-first.css';
 
 const Practice = lazy(() => import('./Practice').then((m) => ({ default: m.Practice })));
 const lessons = {
@@ -40,6 +41,26 @@ const lessons = {
 };
 
 type Kind = keyof typeof lessons;
+
+function Introduction({ kind, observe }: { kind: Kind; observe?: () => void }) {
+  return (
+    <header className="study-head">
+      <span className="study-kicker">逐笔示范</span>
+      <h4>{lessons[kind].title}</h4>
+      <p>
+        {kind === 'still'
+          ? '先对着静物起稿，再核对比例、椭圆和明暗。想看每一步怎么落笔，可以从白纸开始跟画。'
+          : '点步骤看这一遍画了什么。想看笔从哪里落下，点「重演本步」。'}
+      </p>
+      {kind === 'still' && observe && (
+        <button className="observe draw-first" onClick={observe}>
+          <PencilLine size={16} aria-hidden />
+          自己试画
+        </button>
+      )}
+    </header>
+  );
+}
 
 function Demonstration({ kind }: { kind: Kind }) {
   const { title, make, seconds, link, next } = lessons[kind];
@@ -120,6 +141,17 @@ function Demonstration({ kind }: { kind: Kind }) {
 
   return (
     <>
+      <Introduction
+        kind={kind}
+        observe={
+          available
+            ? () => {
+                setPlaying(false);
+                setPractice('observe');
+              }
+            : undefined
+        }
+      />
       <div className="process-sheet">
         <canvas
           width={width * scale}
@@ -208,17 +240,6 @@ function Demonstration({ kind }: { kind: Kind }) {
             只看本步笔迹
           </label>
           <a href={link}>{next} →</a>
-          {kind === 'still' && (
-            <button
-              className="observe"
-              onClick={() => {
-                setPlaying(false);
-                setPractice('observe');
-              }}
-            >
-              自己试画
-            </button>
-          )}
           <button
             className="follow"
             onClick={() => {
@@ -286,16 +307,14 @@ export function ProcessPlate({ kind }: { kind: Kind }) {
   }, []);
   return (
     <figure ref={root} className="study-plate atelier" data-study={kind === 'still' ? 'still' : ''}>
-      <header className="study-head">
-        <span className="study-kicker">逐笔示范</span>
-        <h4>{lessons[kind].title}</h4>
-        <p>
-          {kind === 'still'
-            ? '点「自己试画」，先对着静物起稿，再核对比例、椭圆和明暗。也可以逐步跟画。'
-            : '先看全图，再从白纸跟画。可以重演一步，也可以打开画纸练习。'}
-        </p>
-      </header>
-      {ready ? <Demonstration kind={kind} /> : <div className="process-space" aria-label="准备示范" />}
+      {ready ? (
+        <Demonstration kind={kind} />
+      ) : (
+        <>
+          <Introduction kind={kind} />
+          <div className="process-space" aria-label="准备示范" />
+        </>
+      )}
     </figure>
   );
 }

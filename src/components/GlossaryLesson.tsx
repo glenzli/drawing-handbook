@@ -40,7 +40,7 @@ export const GlossaryLesson: React.FC = () => {
     <div className="lesson-container">
       <div className="lesson-content">
         <h1 className="lesson-title">美术术语词典</h1>
-        <div className="lesson-title-en">Art Glossary — A Comprehensive Bilingual Reference</div>
+        <div className="lesson-title-en">Chinese–English Art Glossary</div>
 
         {/* ==================== 开篇说明 ==================== */}
         <h2 className="lesson-section-title">一、开篇说明 (How to Use This Glossary)</h2>
@@ -51,9 +51,7 @@ export const GlossaryLesson: React.FC = () => {
         <h2 className="lesson-section-title">二、造型基础术语 (Form & Structure)</h2>
 
         <p className="lesson-paragraph">
-          造型基础是所有视觉艺术的根基。从一根线条的运笔到复杂的空间透视，
-          从简单的几何形状到精妙的构图法则，这些术语构成了我们分析和创作视觉作品的基本语言。
-          掌握这些概念，相当于掌握了绘画的"语法"。
+          「视平线」说的是眼睛所在的高度，「灭点」是画面上某一组平行线的延长线会聚的地方。打开<a href="#perspective/study">门廊</a>，先找水平方向的灭点，再抬头看柱子。竖线的灭点还在视平线上吗？
         </p>
 
         <h3 className="lesson-subsection-title">2.1 线条与形态</h3>
@@ -76,9 +74,7 @@ export const GlossaryLesson: React.FC = () => {
         <h2 className="lesson-section-title">三、色彩术语 (Color)</h2>
 
         <p className="lesson-paragraph">
-          色彩理论横跨物理学、生理学与心理学三大领域。从牛顿的棱镜实验到歌德的《色彩学》，
-          从伊顿的色彩构成到阿尔伯斯的《色彩的交互作用》，人类对色彩的理解经历了漫长而丰富的演进。
-          以下术语是理解和运用色彩的基础词汇。
+          「明度」和「纯度」容易混。把一块鲜红调浅，再调一块和它同样明亮的灰红。看<a href="#color-theory/monet">《睡莲》的局部取色</a>，找两笔明度相近、鲜灰不同的颜色。
         </p>
 
         <h3 className="lesson-subsection-title">3.1 色彩三属性与基本概念</h3>
@@ -93,9 +89,7 @@ export const GlossaryLesson: React.FC = () => {
         <h2 className="lesson-section-title">四、技法与媒介术语 (Technique & Media)</h2>
 
         <p className="lesson-paragraph">
-          绘画技法是艺术家将构思转化为可视作品的桥梁。不同的媒介——铅笔、水彩、油画、版画——
-          各有独特的技法词汇。理解这些术语不仅有助于精确地交流创作方法，
-          也能帮助初学者有目的地选择和练习特定的技法。
+          换一种排线方向，看铅笔怎样把平面画成曲面。再看<a href="#oil-painting/study">油画罩染</a>怎样在原有明暗上添色。查技法时，顺手记下用的材料、手的动作和留下的痕迹。
         </p>
 
         <h3 className="lesson-subsection-title">4.1 素描技法</h3>
@@ -118,9 +112,7 @@ export const GlossaryLesson: React.FC = () => {
         <h2 className="lesson-section-title">五、中国画专项术语 (Chinese Painting)</h2>
 
         <p className="lesson-paragraph">
-          中国画拥有独立于西方美术的完整术语体系，其词汇根植于数千年的书画实践、
-          文人哲学和品评传统。许多术语如<em>皴法</em>、<em>笔法</em>等，在英语中没有精确对应词，
-          通常以拼音音译加解释的方式呈现。掌握这些术语，是理解中国画独特审美逻辑的钥匙。
+          看<a href="#chinese-painting/study">墨竹</a>时，可以把「提」「按」两个字记在叶形旁。叶片哪里最宽，笔锋从哪里开始提起来？
         </p>
 
         <h3 className="lesson-subsection-title">5.1 笔法与墨法</h3>
@@ -130,9 +122,7 @@ export const GlossaryLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">5.2 皴法</h3>
 
         <p className="lesson-paragraph">
-          <span className="term">皴法<span className="term-en">Cun method / Texture stroke</span></span>
-          是中国山水画中表现山石、树皮纹理的笔法系统。不同的皴法凝结了不同地域山川的视觉特征，
-          是中国山水画最核心的技法语汇。
+          <span className="term">皴法<span className="term-en">Texture Stroke</span></span>用来交代山石、树皮等表面的纹理和起伏。读「披麻皴」和「斧劈皴」时，比一比线的长短和落笔的方向。
         </p>
 
         <TermTable terms={groups[11].terms} />
@@ -149,9 +139,7 @@ export const GlossaryLesson: React.FC = () => {
         <h2 className="lesson-section-title">六、美术史流派术语 (Art Movements)</h2>
 
         <p className="lesson-paragraph">
-          理解美术史上的主要流派是鉴赏能力的基石。每个流派都是对前一时代的回应——
-          或继承发展，或彻底反叛。以下按大致年代顺序列出西方及东亚主要美术流派，
-          帮助你在美术馆或阅读中快速定位作品的历史坐标。
+          同一位画家不同时期的作品，未必都适合同一个流派名称。查到一个词，最好在旁边另记一件作品和它的年代。
         </p>
 
         <h3 className="lesson-subsection-title">6.1 古典至近代西方流派</h3>
@@ -170,8 +158,7 @@ export const GlossaryLesson: React.FC = () => {
         <h2 className="lesson-section-title">七、人体与解剖术语 (Figure & Anatomy)</h2>
 
         <p className="lesson-paragraph">
-          人体是绘画中最复杂也最令人着迷的主题。从古希腊雕塑到当代人体速写，
-          对人体结构和比例的理解始终是造型艺术的核心课题。以下术语涵盖了人体绘画中最常用的概念。
+          站姿写生时，先分清身体的中轴和通过重心的铅垂线。在<a href="#figure-and-gesture/study">木人练习</a>里把重量移到一条腿上，看看肩线和胯线怎样变化。
         </p>
 
         <TermTable terms={groups[17].terms} />
@@ -180,9 +167,7 @@ export const GlossaryLesson: React.FC = () => {
         <h2 className="lesson-section-title">八、鉴赏与修复术语 (Appreciation & Conservation)</h2>
 
         <p className="lesson-paragraph">
-          艺术鉴赏不仅是感性体验，更有一套系统化的分析方法和专业词汇。
-          同时，了解基本的修复和保存术语，有助于理解我们今天所看到的古代作品
-          为何呈现出那样的面貌——时间、材料和修复手段都在不断重塑着艺术品的"真实"状态。
+          「形式分析」留心画面的线、色和布局。「图像学」还要追查人物的身份、故事和象征。用这两种方法看<a href="#how-to-read/study">《夜巡》</a>，会记下不同的细节。
         </p>
 
         <h3 className="lesson-subsection-title">8.1 鉴赏方法</h3>
@@ -194,21 +179,15 @@ export const GlossaryLesson: React.FC = () => {
         <TermTable terms={groups[19].terms} />
 
         {/* ==================== 结语 ==================== */}
-        <h2 className="lesson-section-title">结语</h2>
+        <h2 className="lesson-section-title">把词写回画上</h2>
 
         <p className="lesson-paragraph">
-          一本好的术语词典不是用来背诵的，而是用来<b>查阅</b>和<b>回顾</b>的。建议你在学习每一章新内容时，
-          先快速浏览对应类别的术语表，建立概念框架；在完成练习后，再回来核对术语的精确含义，
-          检验自己的理解是否到位。
+          查过「明暗交界线」以后，在<a href="#light-and-shadow/study">一盏灯，一只球</a>里试画它的弧度。再画桌上的投影，看看这两条边分别落在哪个面上。
         </p>
 
-        <p className="lesson-paragraph">
-          语言塑造思维——当你能够准确运用<em>明暗交界线</em>（Terminator）、<em>互补色</em>（Complementary Colors）、
-          <em>披麻皴</em>（Hemp-fiber stroke）这些术语时，你观察世界的方式也会随之改变。
-          你将不再只是"看到"一幅画，而是能够<b>解读</b>它、<b>分析</b>它、与它展开深层对话。
-        </p>
+        <p className="lesson-paragraph">把灯升高，再添两笔。球面上的弧线和桌上的影子，哪一处变化更明显？</p>
 
-        <p className="lesson-tip-box">从今天的习作里挑出三个词。把每个词写在纸边，用一条细线指向画面里对应的位置，隔几天再看是否准确。</p>
+        <p className="lesson-tip-box">从自己的习作里挑两三个词，写在纸边，用细线指向对应的位置。隔几天再看，能不能指得更准些？</p>
 
       </div>
     </div>

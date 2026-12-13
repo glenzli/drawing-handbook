@@ -7,41 +7,21 @@ export const OilPaintingLesson: React.FC = () => {
     <div className="lesson-container">
       <div className="lesson-content">
         <h1 className="lesson-title">油画与丙烯</h1>
-        <div className="lesson-title-en">Oil &amp; Acrylic — The King of Western Painting Media</div>
+        <div className="lesson-title-en">Oil and Acrylic Painting</div>
 
         <p className="lesson-paragraph">
-          油画是西方绘画五百年来最核心的媒介。从15世纪尼德兰画家凡·艾克兄弟完善油画技法开始，
-          油画以其<b>无与伦比的色彩深度、丰富的肌理表现力和极高的可塑性</b>，逐步取代了蛋彩画
-          （<span className="term">坦培拉<span className="term-en">Tempera</span></span>），
-          成为文艺复兴、巴洛克、印象派乃至现代艺术的主要载体。而20世纪中叶诞生的
-          <span className="term">丙烯<span className="term-en">Acrylic</span></span>颜料，
-          则以快干、耐久、用途广泛的特性，成为当代艺术家的另一把利器。本章将深入探讨油画与丙烯的材料体系、
-          核心技法和审美特质，帮助你从理解媒介本身开始，走进西方绘画最辉煌的传统。
+          画一只梨，最亮的一笔要不要留到最后？厚涂时，可以在已经铺好的灰绿上压一小笔亮黄。若打算用透明色一层层罩，倒要先把梨身的亮面画得稍亮些，给后面的色层留余地。
         </p>
-
-        <blockquote className="lesson-quote">
-          <p>绘画是一种诗，只不过是被看见而非被听到的；诗是一种绘画，只不过是被听到而非被看见的。</p>
-          <div className="lesson-quote-source">—— 列奥纳多·达·芬奇 (Leonardo da Vinci)</div>
-        </blockquote>
 
         {/* ==================== 1. 油画的历史与地位 ==================== */}
         <h2 className="lesson-section-title">一、油画的历史与地位 (History &amp; Significance of Oil Painting)</h2>
 
-        <h3 className="lesson-subsection-title">1.1 凡·艾克兄弟与油画技法的完善</h3>
+        <h3 className="lesson-subsection-title">1.1 凡·艾克怎样画光</h3>
         <p className="lesson-paragraph">
-          虽然以油脂调和颜料的做法可以追溯至中世纪甚至更早，但真正将油画提升为一种成熟、系统的绘画媒介的，
-          是15世纪尼德兰画家<b>扬·凡·艾克</b>（Jan van Eyck，约1390—1441）及其兄<b>休伯特·凡·艾克</b>
-          （Hubert van Eyck）。凡·艾克并非"发明"了油画，而是<b>完善了油画的配方与技法</b>——他发现了
-          将干性油（尤其是亚麻仁油）与树脂混合后，可以创造出透明度极高的
-          <span className="term">罩染层<span className="term-en">Glaze</span></span>，
-          使颜色层层叠加后产生前所未有的深度和光泽。
+          在扬·凡·艾克的作品里，试着找找金属上的亮点和衣褶深处的颜色。前者可以厚实明快，后者却能透出底色。早在凡·艾克之前人们便用油调色，尼德兰画家把这些不同的用笔和层次结合得很细致。
         </p>
         <p className="lesson-paragraph">
-          凡·艾克的杰作《根特祭坛画》（Ghent Altarpiece, 1432）和《阿尔诺芬尼夫妇像》
-          （Arnolfini Portrait, 1434）展现了油画媒介的惊人潜力：珠宝般闪烁的色彩、
-          精细到令人叹为观止的细节、以及在当时任何其他媒介都无法匹敌的<b>光的真实感</b>。
-          这些作品的问世，直接促使意大利画家——包括安东内罗·达·梅西纳（Antonello da Messina）——
-          将油画技法带到了威尼斯，从此改变了整个文艺复兴的绘画面貌。
+          在《根特祭坛画》（Ghent Altarpiece，1432）和《阿尔诺芬尼夫妇像》（Arnolfini Portrait，1434）里，都能找到这样的小块亮色。试着放大下图，先找吊灯上的金属反光，再找后墙上那面小镜子。
         </p>
 
         <div className="artwork-example">
@@ -62,8 +42,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">1.2 为何油画成为西方绘画的主导媒介</h3>
         <p className="lesson-paragraph">
-          油画之所以在短短一个世纪内便取代了蛋彩画，并统治西方绘画长达五百年，
-          根本原因在于它提供了其他媒介无法比拟的<b>四大核心优势</b>：
+          画一处从亮面转到背光面的皮肤，趁颜料还湿，笔在交界处稍稍带一下，两边便能衔接。等色层干了，又可以在上面另加一笔而不扰动原来的形。下面几种特性，在这两步里都用得上。
         </p>
         <ol className="lesson-list">
           <li>
@@ -89,15 +68,9 @@ export const OilPaintingLesson: React.FC = () => {
         </ol>
 
         <div className="lesson-info-box">
+          <p><b>同一处转折，用三种材料来画</b></p>
           <p>
-            <b>关键概念：从蛋彩到油画再到丙烯</b>
-          </p>
-          <p>
-            西方绘画媒介的三次重大转变形成了清晰的历史脉络：
-            <b>蛋彩画</b>（13—15世纪主流）以蛋黄为结合剂，干得快、色彩清丽但难以混合；
-            <b>油画</b>（15世纪至今）以干性油为结合剂，开启了色彩深度和光影表现的新纪元；
-            <b>丙烯画</b>（1950年代至今）以合成聚合物乳液为结合剂，快干、耐久、可水洗，
-            为当代艺术家提供了灵活的替代方案。
+            用<b>蛋彩</b>，可以排许多细笔，让深浅慢慢过渡。用<b>油画颜料</b>，趁湿把相邻两色接起来。常用的<b>丙烯</b>干得快，若一条边已经干了，可另调中间色来衔接。
           </p>
         </div>
 
@@ -273,7 +246,7 @@ export const OilPaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">2.6 健康与安全</h3>
         <div className="lesson-warning-box">
           <p>
-            <b>⚠ 油画安全须知</b>
+            <b>油画安全须知</b>
           </p>
           <p>
             松节油和矿物精等溶剂有毒且易燃，长期吸入蒸气可能损害神经系统和肝脏。
@@ -285,7 +258,7 @@ export const OilPaintingLesson: React.FC = () => {
         </div>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 无溶剂油画</div>
+          <div className="tip-label">无溶剂油画</div>
           <p>
             如果你对溶剂气味敏感或在家庭环境中作画，可以尝试"无溶剂油画"工作流：
             使用核桃油代替松节油清洗画笔，使用 Liquin 或核桃醇酸媒介调色，
@@ -500,10 +473,7 @@ export const OilPaintingLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">4.3 罩染 (Glazing)</h3>
         <p className="lesson-paragraph">
-          <span className="term">罩染<span className="term-en">Glazing</span></span>是间接画法
-          最具魔力的步骤：将透明颜料大量稀释后，薄薄地覆盖在已干的下层之上。
-          光线穿过透明的颜料层，被下方的不透明底层反射，再次穿过颜料层返回观者眼中——
-          这种<b>"内发光"</b>效果产生的色彩深度和纯度，是任何直接在调色板上混合颜料都无法达到的。
+          <span className="term">罩染<span className="term-en">Glazing</span></span>时，在已干的底画上薄薄铺一层透明色。透过这层颜色，原来的明暗起伏依然可见。先试一小块，底下的暗部若已经连成一片，就别再往那里罩。
         </p>
         <p className="lesson-paragraph">
           例如：在灰色底层上罩一层透明的茜草红，得到的深红色比直接将茜草红和白色、
@@ -532,7 +502,7 @@ export const OilPaintingLesson: React.FC = () => {
         </ol>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 等待干燥的智慧</div>
+          <div className="tip-label">怎样安排等干的时间</div>
           <p>
             间接画法的最大"缺点"往往也是它的最大"优点"：强制性的等待。
             每次等待干燥期间，画家可以退后审视、反思判断、发现问题——
@@ -545,10 +515,7 @@ export const OilPaintingLesson: React.FC = () => {
         <h2 className="lesson-section-title">五、笔触与肌理 (Brushwork &amp; Texture)</h2>
 
         <p className="lesson-paragraph">
-          油画的一个独特品质是<b>笔触本身可以成为强大的表现语言</b>。
-          同样的颜色，用不同的笔触施加，传达出截然不同的情感和能量。
-          从维米尔近乎隐形的平滑笔触，到梵高疯狂旋转的厚涂肌理——
-          笔触的选择是画家个人风格最核心的辨识特征之一。
+          取同样的颜色，一笔沿着梨腹的弧度转过去，另一笔横着压下去。退远些看，哪一笔让梨显得饱满？走笔的方向和笔端留下的厚薄，都会改变形体的观感。
         </p>
 
         <div className="artwork-example">
@@ -608,9 +575,7 @@ export const OilPaintingLesson: React.FC = () => {
         </p>
 
         <h3 className="lesson-subsection-title">5.5 笔触即情感</h3>
-        <p className="lesson-paragraph">
-          比较两位大师的笔触哲学，可以深刻理解笔触与情感的关系：
-        </p>
+        <p className="lesson-paragraph">看下面两位画家的局部。先沿一笔从头看到尾，再退回整幅，看看单独看很显眼的笔触在远处合成了什么。</p>
         <div className="lesson-table-wrap">
           <table className="lesson-table">
             <thead>
@@ -659,9 +624,7 @@ export const OilPaintingLesson: React.FC = () => {
         <h2 className="lesson-section-title">六、罩染与提白 (Glazing &amp; Highlights)</h2>
 
         <h3 className="lesson-subsection-title">6.1 罩染如何创造不可思议的色彩</h3>
-        <p className="lesson-paragraph">
-          罩染之所以能产生直接混色无法达到的色彩效果，根本原因在于<b>光的物理行为差异</b>：
-        </p>
+        <p className="lesson-paragraph">用同样两种颜色，在调色板上混合后涂一块，再分两层画一块。想解释两者的差别，要看光怎样从画面返回。</p>
         <div className="lesson-info-box">
           <p>
             <b>直接混合</b>：两种颜料在调色板上物理混合，颜料颗粒互相干扰吸收，
@@ -873,7 +836,7 @@ export const OilPaintingLesson: React.FC = () => {
         </ul>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 油画与丙烯可以"混用"</div>
+          <div className="tip-label">油画与丙烯可以"混用"</div>
           <p>
             一种高效的工作流是：用丙烯快速完成底层（着色底和基本色块），
             干后在丙烯底层上继续用油画颜料进行精细的塑造和罩染。
@@ -888,7 +851,7 @@ export const OilPaintingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">8.1 伦勃朗 — 光暗的炼金术士</h3>
         <p className="lesson-paragraph">
           <b>伦勃朗·范·莱因</b>（Rembrandt van Rijn, 1606—1669）是油画技法史上最伟大的名字之一。
-          他的独特之处在于将直接画法与间接画法<b>天才般地融合</b>：暗部使用极薄的透明颜料，
+          他常把两种画法用在同一幅画里。暗处的透明颜料铺得很薄，
           让深色调具有一种无底洞般的深邃感；亮部则堆积极厚的不透明铅白，
           形成近乎浮雕般的肌理。这种<b>"亮处厚、暗处薄"</b>的对比策略，
           使画面产生了戏剧性的光线从暗中涌出的效果——后人称之为
@@ -998,11 +961,7 @@ export const OilPaintingLesson: React.FC = () => {
           复杂色彩层次。
         </p>
         <p className="lesson-paragraph">
-          里希特的方法挑战了传统油画中"画家完全控制画面"的假设。
-          刮板拖过画面时，颜料的混合方式是不完全可预测的——但里希特通过选择颜色组合、
-          控制刮板压力和拖动速度、以及决定何时停止，在随机性与意图之间找到了精妙的平衡。
-          他的抽象画证明：<b>油画颜料的物质性——它的厚度、流动性、层叠特质——
-          本身就可以成为内容</b>，而非仅仅是描绘对象的工具。
+          刮板拖过湿色，底下的颜色有的被盖住，有的从缝里露出来。看里希特的画，可以挑一条刮痕追下去。它在哪里断了，哪里又被另一层横着截住？
         </p>
 
         <div className="artwork-example">
@@ -1019,26 +978,14 @@ export const OilPaintingLesson: React.FC = () => {
         </div>
 
         {/* ==================== 结语 ==================== */}
-        <h2 className="lesson-section-title">结语</h2>
+        <h2 className="lesson-section-title">最后做一张小色稿</h2>
 
         <p className="lesson-paragraph">
-          油画与丙烯代表了西方绘画媒介从传统到现代的完整光谱。油画以其五百年的深厚传统、
-          无与伦比的色彩深度和几乎无限的技法可能性，至今仍是许多画家心目中的"王者媒介"。
-          丙烯则以其便捷性、安全性和极高的适应性，为当代创作提供了高效的替代方案。
+          在<a href="#oil-painting/study">梨的罩染练习</a>里逐层开合，留心亮面、暗面各变了多少。回到纸板上，画两只同样大小的梨。一只直接调出颜色，另一只从明暗底稿画起。
         </p>
         <p className="lesson-paragraph">
-          无论你选择哪种媒介，最重要的是<b>深入理解你手中材料的特性</b>——
-          它如何干燥、如何叠加、如何与光线互动。当你真正理解了"肥盖瘦"的化学原理、
-          罩染的光学机制、厚涂的物理表现力之后，你会发现这些知识不仅是技术，
-          更是<b>通向个人艺术表达的自由之路</b>。正如提香用手指涂抹最后的色彩，
-          伦勃朗用笔杆在厚涂中刮出线条，梵高直接从管中挤出颜料——
-          每一位大师都在材料的物质性中找到了独属于自己的声音。
+          等两张都干了，放在同一处光线下看。哪一张的亮面更透？哪一张的果梗与梨身分得更清？把想保留的那种画法记在稿子背后。
         </p>
-
-        <blockquote className="lesson-quote">
-          <p>要成为一名好画家，需要四件事：柔软的心灵、精准的眼睛、轻灵的手，以及永远新鲜的颜色。</p>
-          <div className="lesson-quote-source">—— 伦勃朗·范·莱因 (Rembrandt van Rijn)</div>
-        </blockquote>
 
       </div>
     </div>

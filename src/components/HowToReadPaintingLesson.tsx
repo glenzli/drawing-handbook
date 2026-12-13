@@ -7,36 +7,21 @@ export const HowToReadPaintingLesson: React.FC = () => {
     <div className="lesson-container">
       <div className="lesson-content">
         <h1 className="lesson-title">如何读一幅画</h1>
-        <div className="lesson-title-en">How to Read a Painting — A Systematic Approach to Art Analysis</div>
+        <div className="lesson-title-en">How to Read a Painting</div>
 
         <p className="lesson-paragraph">
-          走进美术馆，我们常常经历这样的时刻：面对一幅名作，知道它很"重要"，却不知道该<b>看什么</b>、
-          <b>怎么看</b>、<b>为什么好</b>。我们匆匆扫过画面，读一眼说明牌，便移步下一幅。
-          这种"走马观花"的观看方式，恰恰错过了绘画艺术最深层的馈赠。
-          本章将提供一套系统的<b>读画方法论</b>——从直觉反应到形式分析，从图像学解读到历史语境考察——
-          帮助你真正"读懂"一幅画，就像阅读一部复杂而精妙的文学作品。
+          和朋友各看一眼同一幅画，转过身，说说刚才看见的东西。你先看见一张侧脸，他记住的是窗边一片白。回过头去看看，那张脸是不是正朝着窗外？
         </p>
-
-        <blockquote className="lesson-quote">
-          <p>一幅画不是用来解释的，而是用来感受的——但感受需要眼睛的训练，正如聆听音乐需要耳朵的教育。</p>
-          <div className="lesson-quote-source">—— 罗杰·弗莱 (Roger Fry)，英国艺术批评家</div>
-        </blockquote>
 
         {/* ==================== 1. 为什么要学会"读"画 ==================== */}
-        <h2 className="lesson-section-title">一、为什么要学会"读"画</h2>
+        <h2 className="lesson-section-title">一、第一次看画</h2>
 
-        <h3 className="lesson-subsection-title">1.1 "看"与"看见"的区别</h3>
+        <h3 className="lesson-subsection-title">1.1 再看一眼</h3>
         <p className="lesson-paragraph">
-          英语中有一个精妙的区分：<span className="term">looking<span className="term-en">看</span></span>与
-          <span className="term">seeing<span className="term-en">看见</span></span>。前者是眼睛接收光线的生理行为，
-          后者是大脑理解画面的认知过程。我们每天"看"无数图像——手机屏幕、广告牌、街景——
-          但真正"看见"它们的时刻少之又少。艺术鉴赏的核心训练，就是从被动的"看"过渡到主动的"看见"。
+          第一眼常常只够认出一个人、一间屋子。再看一眼，追一追目光的去向。桌边的人在看谁？有人也朝我们看过来吗？
         </p>
         <p className="lesson-paragraph">
-          心理学家发现，人类面对一幅画时的<b>平均注视时间仅为 8 至 15 秒</b>。
-          这个时间甚至不足以让眼睛完成一次完整的扫视。而据研究，要真正"进入"一幅复杂的画面，
-          至少需要<b>持续观看 5 到 10 分钟</b>。大量被我们忽略的细节——笔触方向、色彩过渡、
-          构图节奏、象征符号——都隐藏在那些我们"一扫而过"的区域中。
+          若画里没有人物，就挑一块颜色。找到它的边缘，沿着边走，直到颜色变了或被别的形挡住。这样慢慢看，常能从最熟悉的地方发现先前没留意的细节。
         </p>
 
         <div className="lesson-info-box">
@@ -51,27 +36,18 @@ export const HowToReadPaintingLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">1.2 视觉素养为何重要</h3>
         <p className="lesson-paragraph">
-          在一个被图像淹没的时代，<span className="term">视觉素养<span className="term-en">Visual Literacy</span></span>
-          已不仅仅是艺术爱好者的专属技能，而是现代公民的基本素质。广告、政治宣传、社交媒体——
-          无处不在的图像都在运用构图、色彩、符号来影响我们的判断。
-          学会分析绘画，实质上是培养一种<b>批判性的视觉思维</b>：理解图像如何被构建、如何传递信息、如何操纵情感。
+          <span className="term">视觉素养<span className="term-en">Visual Literacy</span></span>也用在画廊以外。例如，一张照片被裁去一半，画里两个人的关系可能就变了。看图时追问画框外还剩下什么，是个很有用的习惯。
         </p>
 
         <h3 className="lesson-subsection-title">1.3 鉴赏是可学习的技能</h3>
         <p className="lesson-paragraph">
-          一个常见的误解是："欣赏艺术需要天赋"或"我没有艺术细胞"。事实上，艺术鉴赏是一种
-          <b>完全可以通过系统训练获得的技能</b>。正如学习一门语言需要词汇和语法，读画需要掌握
-          视觉"词汇"（线条、色彩、形状）和视觉"语法"（构图法则、象征系统）。
-          本章所介绍的每一种方法，都是经过数十年学术研究验证的分析工具。
-          你不需要成为艺术家才能读懂一幅画——你只需要学会<b>如何提问</b>。
+          说「这间屋子很静」，是在记感受。再说「三个人低着头，手都停着，窗外也看不见人」，旁人就知道你是从哪里读出这份静的，也能说出他看法不同的理由。
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 慢下来的练习</div>
+          <div className="tip-label">慢下来的练习</div>
           <p>
-            下次去美术馆时，试试这个简单的练习：选择一幅画，在它面前坐下来，设定手机计时器为 10 分钟，
-            不看手机、不看说明牌，只是<b>安静地注视画面</b>。前两分钟你可能会觉得无聊，但第三分钟开始，
-            你会注意到之前完全忽略的细节。这就是"看见"的开始。
+            选一幅愿意多看一会儿的画，先不读旁边的说明。记下一件想问的事，再读画签。它回答了你的问题吗？回到画上，找一处能补充说明的细节。
           </p>
         </div>
 
@@ -79,9 +55,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
         <h2 className="lesson-section-title">二、第一印象法 (First Impression Method)</h2>
 
         <p className="lesson-paragraph">
-          任何严肃的画作分析，都应该从<b>信任你的直觉</b>开始。第一印象法不需要专业知识，
-          它依赖的是人类最原始的视觉与情感反应。这并非非理性的、不可靠的方法——
-          恰恰相反，你的第一反应往往精确地捕捉到了画家精心设计的<b>整体效果</b>。
+          第一印象很容易被后来读到的文字改写。不妨趁还没看解说时，给自己留一句原话，哪怕只是「那只手怎么这么亮？」
         </p>
 
         <h3 className="lesson-subsection-title">2.1 情感反应：这幅画让你感受到什么？</h3>
@@ -95,32 +69,17 @@ export const HowToReadPaintingLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">2.2 视觉焦点：什么最先吸引你的目光？</h3>
         <p className="lesson-paragraph">
-          画家从不随意安排画面。你的眼睛最先落在哪里，往往就是画家刻意设置的
-          <span className="term">焦点<span className="term-en">Focal Point</span></span>。
-          注意自己的视线轨迹：从焦点出发，你的目光接下来移向哪里？
-          是沿着一条对角线滑动，还是被某个手势引导到另一个区域？这条视线路径，
-          正是画家通过构图"编排"的<b>观看顺序</b>。
+          最先看见的地方，可以暂且记作你的<span className="term">视觉焦点<span className="term-en">Focal Point</span></span>。看看周围有没有明暗对比、手势或斜线把你引到那里。旁人先看到别处，也有可能。
         </p>
 
         <h3 className="lesson-subsection-title">2.3 记录你的初始印象</h3>
         <p className="lesson-paragraph">
-          艺术史学者建议：在开始任何系统分析之前，用几句话<b>写下你的第一印象</b>。
-          这一步看似简单，却有两个重要功能：其一，它迫使你把模糊的感觉转化为具体的语言；
-          其二，当你完成深度分析后，可以回头对照初始印象，看看你的直觉捕捉到了什么，
-          又遗漏了什么。这个对照过程本身就是一种极好的学习。
+          在纸上画一个和原作长宽相近的框，用三个点记下目光先后停过的地方。读完作品说明后再画一次。两回停在同一处吗？
         </p>
-
-        <blockquote className="lesson-quote">
-          <p>第一印象几乎总是正确的——问题在于我们能否用语言和理性去解释它、深化它、捍卫它。</p>
-          <div className="lesson-quote-source">—— 海因里希·沃尔夫林 (Heinrich Wölfflin)，瑞士艺术史家</div>
-        </blockquote>
 
         <div className="lesson-warning-box">
           <p>
-            <b>注意第一印象的局限：</b>第一印象受个人文化背景、情绪状态、观看环境等多种因素影响。
-            对一幅陌生文化的画作，你的第一印象可能完全偏离画家的意图——
-            例如，中国山水画中的大片留白可能被不了解东方美学的观者理解为"未完成"。
-            因此，第一印象是起点，不是终点。
+            <b>保留第一次的记录。</b>原作大小、屏幕亮度、展厅里站的位置都会影响观看。若第一次看的是小图，后来见到原作，可以把两次的记录并排留着。
           </p>
         </div>
 
@@ -372,15 +331,15 @@ export const HowToReadPaintingLesson: React.FC = () => {
               </tr>
             </thead>
             <tbody>
-              <tr><td>🌸 百合 (Lily)</td><td>纯洁、贞洁</td><td>圣母领报场景中天使手持百合</td></tr>
-              <tr><td>💀 骷髅 (Skull)</td><td>死亡、时间流逝 (Memento Mori)</td><td>虚空派静物画、圣哲罗姆书房</td></tr>
-              <tr><td>🐕 犬 (Dog)</td><td>忠诚、婚姻之信</td><td>扬·凡·艾克《阿尔诺芬尼夫妇像》</td></tr>
-              <tr><td>🕯️ 蜡烛 (Candle)</td><td>生命之短暂、神圣之光</td><td>熄灭的蜡烛常出现在虚空静物中</td></tr>
-              <tr><td>🍎 苹果 (Apple)</td><td>原罪、诱惑、堕落</td><td>亚当与夏娃题材</td></tr>
-              <tr><td>🐑 羔羊 (Lamb)</td><td>基督、牺牲、纯洁</td><td>《神秘羔羊之爱》（根特祭坛画）</td></tr>
+              <tr><td>百合 (Lily)</td><td>纯洁、贞洁</td><td>圣母领报场景中天使手持百合</td></tr>
+              <tr><td>骷髅 (Skull)</td><td>死亡、时间流逝 (Memento Mori)</td><td>虚空派静物画、圣哲罗姆书房</td></tr>
+              <tr><td>犬 (Dog)</td><td>忠诚、婚姻之信</td><td>扬·凡·艾克《阿尔诺芬尼夫妇像》</td></tr>
+              <tr><td>蜡烛 (Candle)</td><td>生命之短暂、神圣之光</td><td>熄灭的蜡烛常出现在虚空静物中</td></tr>
+              <tr><td>苹果 (Apple)</td><td>原罪、诱惑、堕落</td><td>亚当与夏娃题材</td></tr>
+              <tr><td>羔羊 (Lamb)</td><td>基督、牺牲、纯洁</td><td>《神秘羔羊之爱》（根特祭坛画）</td></tr>
               <tr><td>⚖️ 天平 (Scales)</td><td>正义、审判</td><td>最后审判场景</td></tr>
-              <tr><td>🪞 镜子 (Mirror)</td><td>虚荣、自知、真理</td><td>委拉斯开兹《宫娥》中的背景镜</td></tr>
-              <tr><td>🗝️ 钥匙 (Key)</td><td>圣彼得、天国之门</td><td>圣彼得持钥匙形象</td></tr>
+              <tr><td>镜子 (Mirror)</td><td>虚荣、自知、真理</td><td>委拉斯开兹《宫娥》中的背景镜</td></tr>
+              <tr><td>钥匙 (Key)</td><td>圣彼得、天国之门</td><td>圣彼得持钥匙形象</td></tr>
               <tr><td>⏳ 沙漏 (Hourglass)</td><td>时间流逝、死亡迫近</td><td>虚空派静物画</td></tr>
             </tbody>
           </table>
@@ -402,16 +361,16 @@ export const HowToReadPaintingLesson: React.FC = () => {
               </tr>
             </thead>
             <tbody>
-              <tr><td>🌲 松 (Pine)</td><td>长寿、坚贞</td><td>"岁寒三友"之一；松柏后凋，喻君子之节</td></tr>
-              <tr><td>🎋 竹 (Bamboo)</td><td>气节、虚心、正直</td><td>"岁寒三友"之一；苏东坡"宁可食无肉，不可居无竹"</td></tr>
-              <tr><td>🌸 梅 (Plum Blossom)</td><td>高洁、傲骨、报春</td><td>"岁寒三友"之一；寒冬独放，喻不屈精神</td></tr>
-              <tr><td>🪷 莲 (Lotus)</td><td>清廉、超脱、佛性</td><td>周敦颐《爱莲说》："出淤泥而不染"</td></tr>
-              <tr><td>🐦 鹤 (Crane)</td><td>仙逸、长寿、高雅</td><td>道教仙人常骑鹤；松鹤延年</td></tr>
-              <tr><td>🐟 鱼 (Fish)</td><td>富裕、有余 (谐音)</td><td>"年年有余"；双鱼寓幸福</td></tr>
-              <tr><td>🏔️ 山 (Mountain)</td><td>永恒、道、仁者</td><td>"仁者乐山"；山水画之精神主体</td></tr>
-              <tr><td>💧 水 (Water)</td><td>智慧、柔韧、生生不息</td><td>"智者乐水"；老子"上善若水"</td></tr>
-              <tr><td>🌙 月 (Moon)</td><td>团圆、思念、禅境</td><td>"明月几时有"；禅画常以月喻心</td></tr>
-              <tr><td>🦋 蝴蝶 (Butterfly)</td><td>自由、庄周梦蝶</td><td>庄子"物化"哲学；也谐音"耋"寓长寿</td></tr>
+              <tr><td>松 (Pine)</td><td>长寿、坚贞</td><td>"岁寒三友"之一；松柏后凋，喻君子之节</td></tr>
+              <tr><td>竹 (Bamboo)</td><td>气节、虚心、正直</td><td>"岁寒三友"之一；苏东坡"宁可食无肉，不可居无竹"</td></tr>
+              <tr><td>梅 (Plum Blossom)</td><td>高洁、傲骨、报春</td><td>"岁寒三友"之一；寒冬独放，喻不屈精神</td></tr>
+              <tr><td>莲 (Lotus)</td><td>清廉、超脱、佛性</td><td>周敦颐《爱莲说》："出淤泥而不染"</td></tr>
+              <tr><td>鹤 (Crane)</td><td>仙逸、长寿、高雅</td><td>道教仙人常骑鹤；松鹤延年</td></tr>
+              <tr><td>鱼 (Fish)</td><td>富裕、有余 (谐音)</td><td>"年年有余"；双鱼寓幸福</td></tr>
+              <tr><td>山 (Mountain)</td><td>永恒、道、仁者</td><td>"仁者乐山"；山水画之精神主体</td></tr>
+              <tr><td>水 (Water)</td><td>智慧、柔韧、生生不息</td><td>"智者乐水"；老子"上善若水"</td></tr>
+              <tr><td>月 (Moon)</td><td>团圆、思念、禅境</td><td>"明月几时有"；禅画常以月喻心</td></tr>
+              <tr><td>蝴蝶 (Butterfly)</td><td>自由、庄周梦蝶</td><td>庄子"物化"哲学；也谐音"耋"寓长寿</td></tr>
             </tbody>
           </table>
         </div>
@@ -477,7 +436,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 历史语境分析的注意事项</div>
+          <div className="tip-label">历史语境分析的注意事项</div>
           <p>
             注意不要陷入"传记谬误"——即把画作的一切都还原为画家的个人经历。
             画家不是在创作日记，而是在使用视觉语言进行创造性的表达。
@@ -678,25 +637,16 @@ export const HowToReadPaintingLesson: React.FC = () => {
         </p>
 
         {/* ==================== 8. 实战练习 ==================== */}
-        <h2 className="lesson-section-title">八、实战练习：全面分析一幅画</h2>
+        <h2 className="lesson-section-title">八、读一幅群像《夜巡》</h2>
 
-        <p className="lesson-paragraph">
-          现在，让我们将本章介绍的所有方法综合运用于一幅具体的画作——
-          伦勃朗的《夜巡》。这是西方艺术史上最具雄心的群体肖像画之一，
-          也是一幅充满谜团和争议的杰作。让我们逐步拆解它。
-        </p>
+        <p className="lesson-paragraph">先把画缩到能一眼看全。打开「自己试画」，圈出你先看到的几处亮光。等圈好了，再看明度对照图。</p>
 
         <ValueAnalyzer />
-        <p className="lesson-paragraph">伦勃朗，《夜巡》，1642 年，布面油画，阿姆斯特丹国立博物馆。先按自己的观看顺序记下三个细节，再读下文。</p>
+        <p className="lesson-paragraph">伦勃朗，《夜巡》，1642 年，布面油画，阿姆斯特丹国立博物馆。</p>
 
         <h3 className="lesson-subsection-title">8.1 第一印象</h3>
         <p className="lesson-paragraph">
-          站在这幅近 4 米高的巨作前，第一印象是<b>压倒性的戏剧张力</b>。
-          画面仿佛在你面前"爆发"——一群武装人物正在涌动、集结，空气中充满了能量和噪音。
-          光线不均匀地落在人群中，创造出强烈的明暗对比。
-          最先吸引目光的是画面中央两个人物：穿黑衣的指挥官和穿金色衣服的副手——
-          他们从暗色的人群中脱颖而出，成为无可争议的视觉焦点。
-          整体情绪是<b>庄严、激昂、混乱中的秩序</b>。
+          对照刚才的几个圈。若你先注意到黑衣男子伸出的手，看看手的下方，那件黄衣上还落着一只手的影子。若你先看到人群里的小女孩，沿她衣裙周围看一圈，哪些暗色把她衬了出来？
         </p>
 
         <h3 className="lesson-subsection-title">8.2 形式分析</h3>
@@ -799,7 +749,7 @@ export const HowToReadPaintingLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 美术馆观看的实用建议</div>
+          <div className="tip-label">美术馆观看的实用建议</div>
           <p>
             不要试图在一次参观中看完所有展品。选择<b>3 到 5 幅画</b>，每幅画前至少停留 10 分钟。
             带一个小笔记本，用文字或速写记录你的观察。
@@ -902,22 +852,10 @@ export const HowToReadPaintingLesson: React.FC = () => {
           </table>
         </div>
 
-        <blockquote className="lesson-quote">
-          <p>
-            世界上没有什么比一幅画更需要耐心的事情了。
-            你必须像一个猎人一样，长时间地等待在灌木丛后面，直到猎物出现。
-          </p>
-          <div className="lesson-quote-source">—— 保罗·塞尚 (Paul Cézanne)</div>
-        </blockquote>
-
         <div className="lesson-info-box">
-          <p><b>最后的提醒：没有"正确"的读法</b></p>
+          <p><b>给第一次的记录添一句话</b></p>
           <p>
-            本章介绍的所有方法都是<b>工具</b>，而非<b>规则</b>。
-            没有哪一种分析方法能"正确地"解读一幅画——因为伟大的艺术作品本质上是多义的、开放的。
-            不同的方法就像不同焦距的镜头：广角镜看到全景，微距镜看到细节，红外线看到肉眼看不见的东西。
-            最好的读画实践，是灵活地在不同方法之间切换，保持好奇心和谦逊，
-            并始终记住——<b>在所有分析的终点，是对美的体验和对人类创造力的敬畏</b>。
+            把最初写下的一句感受留在纸上，旁边补一处支持它的细节。若现在的看法变了，就写清楚是哪一处让你改了主意。
           </p>
         </div>
 

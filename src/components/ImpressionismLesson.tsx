@@ -7,50 +7,28 @@ export const ImpressionismLesson: React.FC = () => {
     <div className="lesson-container">
       <div className="lesson-content">
         <h1 className="lesson-title">印象派与后印象派</h1>
-        <div className="lesson-title-en">Impressionism &amp; Post-Impressionism — The Birth of Modern Art</div>
+        <div className="lesson-title-en">Impressionism and Post-Impressionism</div>
 
         <p className="lesson-paragraph">
-          在西方艺术史的漫长长河中，没有哪个时刻比<b>印象派的诞生</b>更具爆裂性和变革意义。
-          1874年春天，一群被官方沙龙拒之门外的年轻画家在巴黎一间摄影师的工作室里自发举办了展览，
-          他们挑战了自文艺复兴以来统治欧洲绘画近四百年的学院传统——从此，艺术的根本追问从
-          <b>"如何忠实地再现自然"</b>转向了<b>"如何真实地表达观看"</b>。这一看似微小的转变，
-          犹如打开了潘多拉之盒，引爆了20世纪一切现代艺术运动的火药桶：野兽派、立体主义、
-          表现主义、抽象艺术……都直接或间接地发端于印象派所点燃的那束光。
+          站近看莫奈画的水面，常能分清一道紫、一点粉和几笔绿。往后退，笔痕渐渐接在一起。有的成了浮叶，有的像映在水里的天空。
         </p>
         <p className="lesson-paragraph">
-          本章将从巴比松画派的户外写生革命讲起，经历印象派的黄金年代，深入新印象主义的科学色彩探索，
-          直至后印象派三杰——<b>塞尚、梵高、高更</b>——各自开辟的崭新道路。这不仅是一段风格演变的故事，
-          更是一部人类视觉解放的思想史。理解印象派，就是理解现代艺术的基因密码。
+          在<a href="#material-technique/study">《睡莲》的局部</a>里挑一小段倒影，先记住笔触的方向。再看修拉的<a href="#impressionism/study">《大碗岛的星期天下午》</a>。这回试试改变观看距离，树荫里的草地怎样从色点连成一片？
         </p>
-
-        <blockquote className="lesson-quote">
-          <p>在过去，画家画他们所知道的东西；现在，他们画他们所看见的东西。</p>
-          <div className="lesson-quote-source">—— 朱尔斯·拉福格 (Jules Laforgue)，法国象征主义诗人</div>
-        </blockquote>
 
         {/* ==================== 1. 前奏：巴比松画派与户外写生 ==================== */}
         <h2 className="lesson-section-title">一、前奏：巴比松画派与户外写生 (Prelude: The Barbizon School &amp; Plein Air)</h2>
 
         <p className="lesson-paragraph">
-          印象派并非凭空诞生。在莫奈举起画笔走向塞纳河畔之前，一代先驱已经悄然完成了从画室到田野的迁徙。
-          理解这些前奏，是理解印象派为何在19世纪70年代那个特定时刻爆发的关键。
+          十九世纪中叶，一些画家带着画具来到枫丹白露森林附近，在巴比松一带写生。看看他们画的树干和林间小路，地上有多少天光穿过树隙？
         </p>
 
         <h3 className="lesson-subsection-title">1.1 巴比松画派：走出画室的先驱</h3>
         <p className="lesson-paragraph">
-          19世纪30至60年代，一群法国画家聚集在巴黎南郊<b>枫丹白露森林</b>边的巴比松村，
-          开始了一场安静的革命。他们不再像学院派那样在昏暗的画室里依靠石膏模型和历史传说作画，
-          而是<b>直接走进自然</b>，用画笔记录真实的法国乡村景色。这群画家后来被称为
-          <span className="term">巴比松画派<span className="term-en">Barbizon School</span></span>。
+          十九世纪三十至六十年代，聚集在巴黎以南巴比松村一带的画家，后来被称为<span className="term">巴比松画派<span className="term-en">Barbizon School</span></span>。林木、田地和牧群，在他们的画里占了大半个画面。
         </p>
         <p className="lesson-paragraph">
-          <b>让-巴蒂斯特·卡米耶·柯罗</b>（Jean-Baptiste-Camille Corot, 1796—1875）是这一运动的灵魂人物。
-          他的风景画笼罩着一层银灰色的诗意薄雾，树木、湖泊、晨光在他笔下化为一首首视觉田园诗。
-          柯罗有一句名言——<b>"永远忠实于你的第一印象"</b>——这句话直接预言了印象派的核心信条。
-          <b>泰奥多尔·卢梭</b>（Théodore Rousseau, 1812—1867）则以更雄浑的笔触描绘枫丹白露的古老橡树，
-          被誉为巴比松画派的领袖。而<b>夏尔-弗朗索瓦·多比尼</b>（Charles-François Daubigny, 1817—1878）
-          更是将写生推向极致——他在一条改造的小船上顺河而下作画，专注于<b>水面的光影变化</b>，
-          这种对瞬间光线的执着直接启发了年轻的莫奈。
+          <b>柯罗</b>（Jean-Baptiste-Camille Corot，1796–1875）的风景里，树影和水面常笼在一片银灰里。<b>泰奥多尔·卢梭</b>（Théodore Rousseau，1812–1867）用较厚重的笔触描绘老橡树。<b>多比尼</b>（Charles-François Daubigny，1817–1878）还把小船改作画室，从很低的位置看水和两岸。
         </p>
 
         <div className="artwork-example">
@@ -59,25 +37,15 @@ export const ImpressionismLesson: React.FC = () => {
             <div className="artwork-title">维尔达弗雷 (Ville-d'Avray)</div>
             <div className="artwork-meta">让-巴蒂斯特·卡米耶·柯罗 · 约1867 · 布面油画 · 华盛顿国家美术馆</div>
             <div className="artwork-description">
-              柯罗标志性的银灰色调笼罩着整个画面，树木的轮廓在薄雾中若隐若现。
-              注意他如何以极简的笔触暗示树叶的颤动，这种对"氛围"而非"细节"的追求，
-              正是从巴比松通往印象派的桥梁。柯罗的风景诗意地模糊了"完成"与"未完成"的边界。
+              看树梢与天空相接的地方。树叶没有一片片勾出，几小簇深浅不一的灰聚在一起，间隙中还能透过天光。
             </div>
           </div>
         </div>
 
-        <h3 className="lesson-subsection-title">1.2 颜料管的革命：技术推动艺术变革</h3>
+        <h3 className="lesson-subsection-title">1.2 从画室到户外，画箱里带什么</h3>
         <p className="lesson-paragraph">
-          艺术革命有时由最平凡的发明所推动。<b>1841年</b>，美国画家<b>约翰·格弗·兰德</b>
-          （John Goffe Rand）发明了<b>可折叠锡管颜料</b>。在此之前，画家必须在画室里自己研磨颜料，
-          用动物膀胱袋储存——这些袋子既笨重又容易干燥泄漏。颜料管的出现让画家可以<b>随时随地打开一管现成的颜色</b>，
-          彻底解放了户外写生的可能性。雷诺阿后来说过一句半开玩笑的话：
+          1841 年，约翰·格弗·兰德（John Goffe Rand）为可挤压的金属颜料管申请了专利。画家早已在户外写生，能带上几管现成的油彩，收拾起画箱来方便了许多。
         </p>
-
-        <blockquote className="lesson-quote">
-          <p>没有颜料管，就没有塞尚，没有莫奈，没有毕沙罗，也就没有印象主义。</p>
-          <div className="lesson-quote-source">—— 皮埃尔-奥古斯特·雷诺阿 (Pierre-Auguste Renoir)</div>
-        </blockquote>
 
         <p className="lesson-paragraph">
           与此同时，<b>法国铁路网络的扩张</b>让画家可以在一两个小时内从巴黎抵达诺曼底海岸、
@@ -105,7 +73,7 @@ export const ImpressionismLesson: React.FC = () => {
         </ul>
 
         <div className="lesson-info-box">
-          <b>🌸 日本主义的影响链</b>：浮世绘 → 印象派（构图革新）→ 后印象派（平涂色面）→
+          <b>日本主义的影响链</b>：浮世绘 → 印象派（构图革新）→ 后印象派（平涂色面）→
           新艺术运动（装饰性线条）→ 野兽派（大胆色彩平涂）。日本版画对西方现代艺术的影响之深远，
           怎么估计都不过分。莫奈在吉维尼花园中修建的日本桥，本身就是这段跨文化对话的物质证据。
         </div>
@@ -161,49 +129,28 @@ export const ImpressionismLesson: React.FC = () => {
           </div>
         </div>
 
-        <h3 className="lesson-subsection-title">2.3 印象派的核心原则</h3>
-        <p className="lesson-paragraph">
-          尽管印象派画家之间的风格差异远大于人们通常的想象，但他们共享着以下几条根本信念：
-        </p>
+        <h3 className="lesson-subsection-title">2.3 留意光线和下笔的时间</h3>
+        <p className="lesson-paragraph">从下面几处看，能分辨出同一批参展的画家有哪些相近的画法。遇到例外，可以多停一会儿。</p>
 
         <div className="lesson-info-box">
-          <b>🎨 印象派四大核心原则</b><br /><br />
-          <b>1. 光是真正的主题（Light as Subject）</b>：
-          印象派画家的根本兴趣不在于物体本身，而在于<b>光线如何改变物体的外观</b>。
-          同一座大教堂在晨雾、正午和夕阳中呈现出完全不同的面貌——莫奈用整个系列来证明这一点。<br /><br />
-          <b>2. 色彩取代素描（Color over Drawing）</b>：
-          学院派以精确的轮廓线和明暗法塑形；印象派则认为<b>自然中不存在黑色轮廓</b>，
-          形体应该通过色彩的并置和对比来暗示。阴影不是黑的，而是紫色的、蓝色的、绿色的。<br /><br />
-          <b>3. 捕捉瞬间（The Fleeting Moment）</b>：
-          印象派追求的是某一个<b>不可重复的光线瞬间</b>——风吹动树叶的那一刻、
-          阳光穿过云层的那一秒。这要求快速的笔触和果断的决策。<br /><br />
-          <b>4. 户外直接作画（Plein Air Painting）</b>：
-          在自然光下直接面对母题作画，而非回到画室依靠记忆和素描稿重建场景。
+          <p><b>光线。</b>同一面墙，太阳照到和云影移过时，颜色怎样变化？</p>
+          <p><b>色彩。</b>看阴影与亮面相接的地方。哪里用线勾过，哪里只让两种颜色挨在一起？</p>
+          <p><b>时间。</b>风吹过树梢，地上的光斑转眼就换了位置。哪些形状得先记下来？</p>
+          <p><b>户外写生（Plein Air Painting）。</b>有些画家在户外起稿，回画室后还会继续修改。仅凭笔触奔放，难以断定一张画当场就已画完。</p>
         </div>
 
         <h3 className="lesson-subsection-title">2.4 碎色技法：并置而非混合</h3>
         <p className="lesson-paragraph">
-          印象派最具革命性的技术创新是
-          <span className="term">碎色<span className="term-en">Broken Color</span></span>技法。
-          传统学院派画法要求画家在调色板上将颜色充分混合，再平滑地涂到画布上，追求"看不见笔触"的完美表面。
-          印象派画家则反其道而行之：他们将<b>纯色或接近纯色的小笔触并列放置</b>在画布上，
-          让颜色在<b>观者的眼中</b>而非调色板上自行融合。这就是
-          <span className="term">视觉混色<span className="term-en">Optical Mixing</span></span>的原理。
+          画一片草地，先铺一层绿，再把偏黄、偏蓝的短笔触穿插进去，别急着揉匀。让这些细小的色块在画面上并置，便是<span className="term">碎色<span className="term-en">Broken Color</span></span>的一种画法。
         </p>
         <p className="lesson-paragraph">
-          例如，要表现一片绿色草地在阳光下的效果，印象派画家不会简单地混出一种绿色涂上去，
-          而是将<b>黄色、蓝色、绿色、甚至少量橙色和紫色</b>的小笔触交织在一起。
-          从近处看，这些笔触像一片色彩的马赛克；但退后几步，它们在视网膜上融合，
-          产生一种比直接混色更加<b>鲜亮、更有振动感</b>的绿色——因为光是加法混色，
-          而颜料混合是减法混色，碎色技法绕过了颜料混合时不可避免的灰化。
+          站远些，细小的色块渐渐难以分辨，眼睛会把邻近的几种颜色看成一片。这种现象叫<span className="term">视觉混色<span className="term-en">Optical Mixing</span></span>。在<a href="#color-theory/mix">调色与并置</a>里，试试把同样的颜色先并排放，再调在一起。
         </p>
 
         <div className="lesson-tip-box">
-          <span className="tip-label">💡 实践提示</span>
+          <span className="tip-label">实践提示</span>
           <p>
-            尝试碎色技法时，从远处观察你的画面。在30厘米处看起来是一团混乱的色点，
-            在两三米外可能会变成一片充满生命力的光影。关键是<b>笔触的大小要与观看距离匹配</b>：
-            大型画作可以用更粗犷的笔触，小幅作品则需要更精细的并置。
+            一张小画拿在手里看，若满眼都是分散的色点，可以把几处相近的颜色连起来。准备挂在远处的画，记得放到那个距离再看一次。
           </p>
         </div>
 
@@ -215,20 +162,12 @@ export const ImpressionismLesson: React.FC = () => {
           每位画家都有自己独特的关注点和风格。让我们逐一认识这些改变了艺术史走向的大师。
         </p>
 
-        <h3 className="lesson-subsection-title">3.1 克劳德·莫奈 — 光的追猎者</h3>
+        <h3 className="lesson-subsection-title">3.1 克劳德·莫奈的系列绘画</h3>
         <p className="lesson-paragraph">
-          <b>克劳德·莫奈</b>（Claude Monet, 1840—1926）是印象派最核心的人物，
-          也是将"捕捉光线"这一理念贯彻得最彻底的画家。如果说印象派是一场关于光的宗教，
-          那莫奈就是它最虔诚的教徒。他的一生可以被概括为一场<b>对光的无尽追猎</b>。
+          <b>克劳德·莫奈</b>（Claude Monet，1840–1926）曾一再画同一座教堂。同样是石头砌成的墙，早晨和傍晚，凹进去的门洞是什么颜色？
         </p>
         <p className="lesson-paragraph">
-          莫奈最伟大的创新是<span className="term">系列绘画<span className="term-en">Series Painting</span></span>
-          的概念。从1890年代开始，他不再满足于画一张风景，而是对<b>同一个母题</b>在不同时间、
-          不同光线条件下反复描绘：<b>干草垛</b>（Haystacks）系列约30幅，<b>鲁昂大教堂</b>（Rouen Cathedral）
-          系列约30幅，<b>睡莲</b>（Water Lilies）系列多达250余幅。通过这种近乎偏执的重复，
-          莫奈证明了一个激进的观点：<b>绘画的主题不是物体，而是光本身</b>。
-          同一座大教堂在清晨是蓝紫色的，在正午是金白色的，在夕阳中是橙红色的——
-          它们是同一座建筑，却是完全不同的绘画。
+          在莫奈的<span className="term">系列绘画<span className="term-en">Series Painting</span></span>中，草垛、白杨和鲁昂大教堂都曾反复出现。建筑的外形大致相同，恰好方便我们去比较色彩。
         </p>
 
         <div className="artwork-example">
@@ -240,10 +179,7 @@ export const ImpressionismLesson: React.FC = () => {
             <div className="artwork-title">睡莲 (Water Lilies)</div>
             <div className="artwork-meta">克劳德·莫奈 · 1906 · 布面油画 · 芝加哥艺术博物馆</div>
             <div className="artwork-description">
-              莫奈晚年的睡莲系列是印象派的终极成就。画面几乎消解了天空与水面的界限，
-              睡莲漂浮在一片由倒影、波光和色彩构成的无限空间中。
-              这些作品已经接近了抽象——如果你遮住标题，它们可以被看作纯粹的色彩场域。
-              艺术史学家因此将晚年莫奈视为抽象表现主义的先驱。
+              只看水面上的一片浮叶，再看叶子旁边映出的天空。叶子和倒影离得这么近，一处看起来浮在水面，一处却像在很远的地方。
             </div>
           </div>
         </div>
@@ -285,9 +221,7 @@ export const ImpressionismLesson: React.FC = () => {
             <div className="artwork-title">煎饼磨坊的舞会 (Bal du moulin de la Galette)</div>
             <div className="artwork-meta">皮埃尔-奥古斯特·雷诺阿 · 1876 · 布面油画 · 巴黎奥赛美术馆</div>
             <div className="artwork-description">
-              这是印象派最伟大的人物画之一。雷诺阿在蒙马特山顶的露天舞场实地写生，
-              捕捉了巴黎工人阶级周日午后的欢乐时光。注意阳光透过树叶在人物身上投下的蓝紫色斑点——
-              这些色斑在当时被批评家嘲笑为"尸体上的腐烂痕迹"，但它们恰恰是雷诺阿对真实光线最敏锐的观察。
+              在蒙马特露天舞场，阳光穿过树叶落到人群里。找一件浅色衣裙，看上面有几种蓝紫色。再看看同一片光到了深色外套上，留下了什么颜色。
             </div>
           </div>
         </div>
@@ -324,9 +258,7 @@ export const ImpressionismLesson: React.FC = () => {
           用温和而坚定的笔触记录了一个即将被工业化吞没的田园世界。
         </p>
         <p className="lesson-paragraph">
-          毕沙罗的伟大不仅在于他的画作，更在于他作为<b>导师和精神领袖</b>的角色。
-          他指导过塞尚（"我们都出自毕沙罗"，塞尚如是说）、高更，以及后来的新印象派画家修拉和西涅克。
-          他始终保持着开放的心态，晚年甚至一度采用了点彩技法来实验新的可能性。
+          毕沙罗曾和塞尚一起到户外写生，也与高更往来。找他们画过的相近景物，比较屋顶的斜面、树丛和田野。即使站得很近，两个人在画面上留下的笔触也可以相去很远。
         </p>
 
         <h3 className="lesson-subsection-title">3.5 贝尔特·莫里索 — 女性视角的先驱</h3>
@@ -366,7 +298,7 @@ export const ImpressionismLesson: React.FC = () => {
         </div>
 
         {/* ==================== 4. 印象主义的技法革命 ==================== */}
-        <h2 className="lesson-section-title">四、印象主义的技法革命 (The Technical Revolution)</h2>
+        <h2 className="lesson-section-title">四、印象派的笔触与色彩 (Brushwork and Color)</h2>
 
         <h3 className="lesson-subsection-title">4.1 色彩理论的实践应用</h3>
         <p className="lesson-paragraph">
@@ -384,7 +316,7 @@ export const ImpressionismLesson: React.FC = () => {
         </p>
 
         <div className="lesson-info-box">
-          <b>🔬 互补色阴影原理</b><br /><br />
+          <b>互补色阴影原理</b><br /><br />
           当阳光（暖黄色）照射在物体上时，阴影中不仅有光线缺失造成的暗度，
           还有视网膜对暖色的互补反应——产生冷紫/蓝色的视觉感受。印象派画家因此用
           <b>紫色和蓝色</b>取代了传统的黑色和棕色来画阴影，使画面即使在暗部也充满色彩。
@@ -398,11 +330,7 @@ export const ImpressionismLesson: React.FC = () => {
           印象派画家则<b>故意保留甚至强调笔触</b>，将每一道色痕视为<b>绘画行为本身的证据</b>。
         </p>
         <p className="lesson-paragraph">
-          这种"未完成感"在当时被视为懒惰和无能，但对后世而言意义深远：它首次宣告了
-          <b>绘画不仅仅是一扇透明的窗户——画布、颜料、笔触本身就是画面的组成部分</b>。
-          这一观念直接通往了20世纪的现代主义：从塞尚的几何笔触到梵高的漩涡笔触，
-          从野兽派的原始色块到抽象表现主义的行动绘画，画家的"手"——
-          而非画家描绘的"对象"——成为了艺术关注的核心。
+          画面上有些地方笔触很密，另一些地方只薄薄扫过一层。怎样判断一幅画已经画完？可以从一处略去细节的角落看起。多添几笔，能让画面更清楚，还是会把视线从别处引开？
         </p>
 
         <h3 className="lesson-subsection-title">4.3 光的"包络"</h3>
@@ -522,18 +450,14 @@ export const ImpressionismLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <span className="tip-label">🔬 分色主义的原理与局限</span>
+          <span className="tip-label">分色主义的原理与局限</span>
           <p>
-            分色主义的理论基础是<b>加法混色</b>——不同颜色的光混合时会变得更亮。
-            但颜料色点并非真正的光源，它们仍然遵循减法混色的部分规律，
-            因此纯粹的光学混色效果实际上只能<b>部分实现</b>。
-            修拉的画作之所以动人，不仅在于色彩科学的应用，更在于他对构图、对比和氛围的
-            整体把控。<b>科学是起点，但诗意才是终点。</b>
+            退远后，眼睛接收到的是相邻色点反射来的光。明度大致介于各色点之间，还和各自占的面积有关。两种亮色并排，未必比其中较亮的一种更亮。再看修拉画中紧挨的冷暖两色，边界处的对比也影响观感。
           </p>
         </div>
 
         {/* ==================== 6. 后印象主义三杰 ==================== */}
-        <h2 className="lesson-section-title">六、后印象主义三杰 (The Post-Impressionist Trinity)</h2>
+        <h2 className="lesson-section-title">六、后印象派的三位画家 (Post-Impressionism)</h2>
 
         <p className="lesson-paragraph">
           <span className="term">后印象主义<span className="term-en">Post-Impressionism</span></span>
@@ -545,10 +469,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">6.1 保罗·塞尚 — 现代艺术之父</h3>
         <p className="lesson-paragraph">
-          <b>保罗·塞尚</b>（Paul Cézanne, 1839—1906）是被毕加索称为<b>"我们所有人的父亲"</b>、
-          被马蒂斯称为<b>"我们所有人的指路人"</b>的画家。如果只能选一位19世纪画家作为
-          20世纪所有现代艺术运动的共同祖先，那一定是塞尚。他的伟大在于：在印象派解放了色彩之后，
-          他重新为绘画找到了<b>结构</b>。
+          保罗·塞尚（Paul Cézanne，1839–1906）常画苹果。看一枚苹果的边缘，那里有时留着一小段蓝线，有时又让背景的颜色挨上来。沿着这圈起伏，可以看出他怎样用颜色把苹果托起来。
         </p>
         <p className="lesson-paragraph">
           塞尚对印象派有一个著名的不满：他认为印象派太过专注于光线的变幻，
@@ -568,11 +489,7 @@ export const ImpressionismLesson: React.FC = () => {
 
         <h4 className="lesson-h4">多视点：打破单一透视</h4>
         <p className="lesson-paragraph">
-          塞尚的另一个革命性创新是在同一幅画中引入<b>多个视点</b>。
-          在他的静物画中，桌子的前沿和后沿常常不在同一水平线上，瓶子的椭圆口似乎从不同角度观看——
-          这不是"画错了"，而是塞尚有意为之。他相信，<b>真实的观看经验并非单点透视所能涵盖</b>，
-          因为我们的目光始终在移动，从不同角度审视同一个物体。
-          这种多视点的观念直接催生了毕加索和布拉克的立体主义。
+          再看桌子。把左右两段桌沿用直尺接起来，它们未必在一条线上。盘子像是从上面看，瓶子却像从侧面看。这样一来，我们在一张画里看见了几个不同的视点。
         </p>
 
         <blockquote className="lesson-quote">
@@ -727,7 +644,7 @@ export const ImpressionismLesson: React.FC = () => {
         </div>
 
         <div className="lesson-info-box">
-          <b>🔺 后印象派三杰的三条道路</b><br /><br />
+          <b>后印象派三杰的三条道路</b><br /><br />
           <b>塞尚 → 结构 → 立体主义（毕加索、布拉克）</b>：
           几何简化、多视点、色彩的建筑性使用<br /><br />
           <b>梵高 → 情感 → 表现主义（蒙克、基希纳、德国表现主义）</b>：
@@ -764,9 +681,7 @@ export const ImpressionismLesson: React.FC = () => {
         </blockquote>
 
         <p className="lesson-paragraph">
-          这句话被视为<b>现代主义形式主义</b>的奠基宣言——它首次明确宣告，
-          绘画的首要身份不是对外部世界的模仿，而是一个<b>由色彩和形式构成的自足的平面对象</b>。
-          纳比派的两位核心画家各有独特的贡献：
+          德尼这句话里有一个看画的次序。先把画当作涂着颜色的平面，看一块红靠着哪块绿，再去辨认红和绿各画的是什么。
         </p>
         <p className="lesson-paragraph">
           <b>皮埃尔·博纳尔</b>（Pierre Bonnard, 1867—1947）被称为"日本纳比"，
@@ -799,7 +714,7 @@ export const ImpressionismLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <span className="tip-label">🌉 从印象派到现代主义的桥梁</span>
+          <span className="tip-label">从印象派到现代主义的桥梁</span>
           <p>
             纳比派和象征主义看似边缘，但它们搭建了从19世纪到20世纪的关键桥梁：<br />
             • 纳比派的<b>"绘画即平面"</b>观念 → 野兽派和抽象艺术的形式自觉<br />
@@ -811,43 +726,27 @@ export const ImpressionismLesson: React.FC = () => {
         </div>
 
         {/* ==================== 8. 印象派的深远影响 ==================== */}
-        <h2 className="lesson-section-title">八、印象派的深远影响 (The Lasting Legacy)</h2>
+        <h2 className="lesson-section-title">八、把几代画家的作品并排看</h2>
 
-        <h3 className="lesson-subsection-title">8.1 从"画什么"到"怎么画"</h3>
+        <h3 className="lesson-subsection-title">8.1 题材相近，画法不同</h3>
         <p className="lesson-paragraph">
-          印象派最深远的遗产不在于任何具体的技法或风格，而在于一次<b>根本性的观念转变</b>：
-          从此以后，艺术的核心问题不再是"画什么"（题材的高贵等级），
-          而变成了<b>"怎么画"</b>（视觉的独特方式）、甚至<b>"为什么画"</b>（艺术的自我意识）。
+          选两幅画水面的作品。先用手遮住一半，单看水里一小段倒影。有人把倒影画成长长的竖笔，有人用横线把它打断。哪一种水面显得更平静？
         </p>
-        <p className="lesson-paragraph">
-          在印象派之前，一幅画的价值主要取决于它的题材——画历史的比画风景的高尚，
-          画风景的比画花瓶的高尚。印象派打破了这一等级制度：<b>一片睡莲池可以与最伟大的历史画比肩</b>。
-          因为价值不在于你画了什么，而在于你<b>如何看</b>。
-        </p>
-        <p className="lesson-paragraph">
-          这一观念的转变为20世纪的每一次艺术革命打开了大门：
-        </p>
+        <p className="lesson-paragraph">看过这两张，再翻到下一章，试着找找哪些画家把相近的笔法带到别的题材里。</p>
+        <p className="lesson-paragraph">下面几组作品可以搭配着看。</p>
         <ul className="lesson-list">
-          <li><b>野兽派</b>（Fauvism, 1905）：从印象派的碎色继续推进，将色彩从描述功能中完全解放</li>
-          <li><b>立体主义</b>（Cubism, 1907）：从塞尚的几何简化和多视点出发，彻底重组了空间</li>
-          <li><b>表现主义</b>（Expressionism, 1905—）：从梵高的情感笔触出发，将变形和夸张推向极致</li>
-          <li><b>抽象艺术</b>（Abstract Art, 1910—）：当"怎么画"比"画什么"更重要时，"不画任何东西"就成了逻辑的终点</li>
-          <li><b>抽象表现主义</b>（Abstract Expressionism, 1940s—）：莫奈晚年的睡莲直接启发了波洛克和罗斯科</li>
+          <li>看莫奈和马蒂斯怎样给树荫下的地面铺色。</li>
+          <li>看塞尚和立体主义画家怎样把桌面和桌上的器皿接在一起。</li>
+          <li>看梵高和表现主义画家笔下，一条轮廓线怎样随着形体弯转。</li>
+          <li>把莫奈晚年的睡莲和一幅抽象画并排，比较色块从哪里起，到哪里收。</li>
         </ul>
 
-        <h3 className="lesson-subsection-title">8.2 视觉民主化：每个人的观看都有价值</h3>
+        <h3 className="lesson-subsection-title">8.2 同一扇窗，两个时辰</h3>
         <p className="lesson-paragraph">
-          印象派的另一个深远影响是<b>视觉经验的民主化</b>。在学院时代，
-          只有经过学院训练的"正确"观看方式才被认为是有效的——理性的、解剖学的、几何学的。
-          印象派宣告了<b>个人感知的合法性</b>：每个人在特定时刻对光线和色彩的感受都是独特的、真实的、
-          值得记录的。莫奈画的不是"鲁昂大教堂"，而是<b>"我在这个早上看到的鲁昂大教堂"</b>——
-          这个"我"和"这个早上"是不可替代的。
+          在窗边挑一处能看见亮面和阴影的墙角。早上画一张，傍晚把纸放回原处，再画一张。先画影子的形，再调墙面的颜色。
         </p>
         <p className="lesson-paragraph">
-          这种对个体视觉经验的尊重，是现代艺术的基石。
-          它最终导向了一个结论：<b>如果每个人的观看都是独特的，那么每种观看方式都可以催生一种艺术风格。</b>
-          这就是为什么20世纪的艺术运动如此多元而分裂——不是因为艺术衰落了，
-          而是因为印象派打开了一扇门，让每个人都有权利以自己的方式看世界。
+          两张并排放，看阴影移了多少。若两张墙都用了同一种灰，下回在灰里加一点当时看见的冷色或暖色，再比一次。
         </p>
 
         <h3 className="lesson-subsection-title">8.3 各流派总览：从巴比松到象征主义</h3>
@@ -917,16 +816,8 @@ export const ImpressionismLesson: React.FC = () => {
           </table>
         </div>
 
-        <blockquote className="lesson-quote">
-          <p>
-            印象派是伟大的传统绘画的终结，也是一切我们所称之为"现代"的艺术的开端。
-            它是一扇枢纽门——向过去关闭，向未来敞开。
-          </p>
-          <div className="lesson-quote-source">—— 约翰·雷华德 (John Rewald)，《印象主义史》</div>
-        </blockquote>
-
         <div className="lesson-warning-box">
-          <b>⚠️ 常见误解</b><br /><br />
+          <b>常见误解</b><br /><br />
           <b>误解一："印象派画家画得'不好'"</b>——
           事实上，莫奈、德加、雷诺阿都接受过严格的学院训练，有着扎实的素描和构图能力。
           他们选择"松散"的笔触不是因为无法画得精确，而是一种<b>有意识的美学选择</b>。<br /><br />
@@ -943,16 +834,7 @@ export const ImpressionismLesson: React.FC = () => {
         </div>
 
         <div className="lesson-info-box">
-          <b>📖 本章要点回顾</b><br /><br />
-          <b>1.</b> 巴比松画派和颜料管的发明为印象派的诞生准备了物质和观念基础。<br />
-          <b>2.</b> 1874年的第一次独立展览标志着印象派的正式诞生，其核心是对光线、色彩和瞬间的追求。<br />
-          <b>3.</b> 碎色技法和互补色阴影是印象派最重要的技术创新。<br />
-          <b>4.</b> 莫奈、雷诺阿、德加、毕沙罗、莫里索、西斯莱各有独特的艺术关注和风格特征。<br />
-          <b>5.</b> 新印象主义（修拉）试图将印象派的色彩直觉建立在科学基础之上。<br />
-          <b>6.</b> 后印象派三杰——塞尚（结构）、梵高（情感）、高更（象征）——各自开辟了通往现代艺术的道路。<br />
-          <b>7.</b> 纳比派和象征主义搭建了从19世纪到20世纪的桥梁。<br />
-          <b>8.</b> 印象派最根本的遗产是将艺术的核心问题从"画什么"转变为"怎么画"和"怎么看"，
-          为一切现代艺术运动打开了大门。
+          <p><b>回到那片水面。</b>挑出三种颜色，画一张只有手掌大的小稿。先用短笔把颜色分开放，再退几步看。若水和浮叶混在一起，挑一片叶子，换个方向补两笔。</p>
         </div>
 
       </div>

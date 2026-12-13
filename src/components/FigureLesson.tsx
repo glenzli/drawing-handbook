@@ -14,28 +14,19 @@ export const FigureLesson: React.FC = () => {
       <div className="lesson-content">
         {/* ======== Title ======== */}
         <h1 className="lesson-title">人体与动态</h1>
-        <div className="lesson-title-en">Figure &amp; Gesture — Drawing the Living Form</div>
+        <div className="lesson-title-en">Figure and Gesture</div>
 
         <p className="lesson-paragraph">
-          人体是绘画中最古老、最复杂、也最令人着迷的题材。从旧石器时代洞穴壁画中粗犷的人形轮廓，
-          到古希腊雕塑中完美的理想化躯体，再到文艺复兴大师对解剖学的深入研究——
-          <b>人体绘画</b>始终是衡量艺术家造型能力的最高标准。人体拥有超过 200 块骨骼和 600 多块肌肉，
-          它们在皮肤之下构成了一个精密而美丽的机械系统。但绘画人体的目标并非机械地复制解剖结构，
-          而是要理解<b>结构如何产生形态，形态如何传递动态与情感</b>。
+          等车的人常把分量搁在一条腿上。看一眼他两只鞋的鞋跟，哪一只踩得实？沿这条腿往上看，膝盖、胯和肩排在什么位置？
         </p>
 
         <p className="lesson-paragraph">
-          本章将从<b>人体比例</b>的经典法则出发，依次介绍骨骼系统、主要肌群、重心与平衡、
-          动态速写等核心知识，再深入手部与面部的细节处理，最后通过对东西方人体大师的作品赏析，
-          帮助你建立一个完整的人体绘画知识框架。无论你的目标是严谨的写实素描、动感的插画设计，
-          还是自由奔放的速写表达，<b>对人体结构的深入理解</b>都将是你最坚实的基础。
+          用几根线先把站姿记下来。画完再查骨骼和肌肉，挑出一处能解释这张小稿的结构。譬如腰的一侧挤出一道褶，先看看这一侧的肩和胯是不是靠近了。
         </p>
 
         <div className="lesson-info-box">
           <p>
-            <b>本章核心：</b>人体绘画的精髓不在于死记硬背每一块肌肉的名称，而在于理解
-            <b>比例→骨骼→肌肉→动态</b>这条从内到外的逻辑链。当你能够感受到骨骼如何支撑、
-            肌肉如何拉伸、重心如何偏移时，你画出的人物才会真正"活"过来。
+            在<a href="#figure-and-gesture/study">木人练习</a>里把重量移到另一条腿。只画肩线和胯线，也能让人看出姿势变了。
           </p>
         </div>
 
@@ -57,11 +48,7 @@ export const FigureLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">1.1 七个半至八个头身的经典法则</h3>
 
         <p className="lesson-paragraph">
-          <span className="term">头身比<span className="term-en">Head-to-Body Ratio</span></span>
-          是人体比例中最基本的度量单位。以头部的高度（从头顶到下巴底部）作为一个基准单位，
-          正常成年人的身高约为<b>7.5 个头高</b>。然而在艺术实践中，为了让人物看起来更加挺拔优美，
-          画家们通常会使用<b>8 个头高</b>的理想化比例——这被称为
-          <span className="term">理想化法则<span className="term-en">Ideal Canon</span></span>。
+          用头顶到下巴的距离作一把小尺，量一量从头顶到脚底有几个头高，得到的就是<span className="term">头身比<span className="term-en">Head-to-Body Ratio</span></span>。成人写生常以七个半头高作起点。下面的八头身是便于分段的<span className="term">理想比例<span className="term-en">Ideal Canon</span></span>，画具体的人时仍要重新量。
         </p>
 
         <p className="lesson-paragraph">
@@ -73,7 +60,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 实用提示</div>
+          <div className="tip-label">实用提示</div>
           <p>
             一个简便的记忆方法：站立时手臂自然下垂，<b>指尖大约位于大腿中段</b>（约第 5 个头高处）；
             <b>肘关节大约位于腰线高度</b>（第 3 个头高处）；<b>两臂展开的距离约等于身高</b>（即"臂展 ≈ 身高"）。
@@ -353,7 +340,7 @@ export const FigureLesson: React.FC = () => {
         </ul>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 画家必知的关节规则</div>
+          <div className="tip-label">看关节怎样弯曲</div>
           <p>
             <b>肘部只能弯曲到约 145°</b>，不能反向弯曲；<b>膝盖只能弯曲到约 135°</b>，
             同样不能反向。如果你画的人物出现了关节"反关节"弯曲的情况，
@@ -691,7 +678,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 动态感的秘密</div>
+          <div className="tip-label">从肩胯看动势</div>
           <p>
             想要画出充满动态感的人物，关键不在于让四肢做出夸张的姿态，
             而在于让<b>重心偏离支撑面</b>。一个微微前倾的站姿就比一个两脚稳稳站立的人物
@@ -914,7 +901,7 @@ export const FigureLesson: React.FC = () => {
         </ul>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 手部速画技巧</div>
+          <div className="tip-label">手部速画技巧</div>
           <p>
             画手部时，先将手掌简化为一个<b>扁平的五边形或梯形</b>体块，
             再从上缘添加手指的方向线，最后加上拇指。不要一开始就画单根手指——
@@ -1213,7 +1200,7 @@ export const FigureLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 建议</div>
+          <div className="tip-label">建议</div>
           <p>
             理想的练习方式是<b>以写生为主，照片为辅</b>。如果你所在的城市有人体速写工作坊
             （life drawing session），尽量定期参加。在无法写生的时候，
@@ -1241,10 +1228,7 @@ export const FigureLesson: React.FC = () => {
         </ol>
 
         <p className="lesson-paragraph">
-          这个流程的关键在于：<b>如果前几步出了问题，后面的步骤再精致也无法挽救</b>。
-          一个姿态僵硬、比例失调的人物，即使你在上面画出了完美的肌肉纹理和细腻的皮肤质感，
-          它仍然是一幅失败的画。反过来，一个姿态生动、比例正确的人物，
-          即使只有简单的线条和概括的形体，也能给人以深刻的印象。
+          若站姿看着不稳，先把衣纹和肌肉遮掉。看承重脚的位置，再比肩线、胯线的斜度。有时把脚往里移一点，整张画就站住了。
         </p>
 
         <h3 className="lesson-subsection-title">8.3 计时练习的重要性</h3>
@@ -1307,9 +1291,7 @@ export const FigureLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">8.4 学习资源</h3>
 
-        <p className="lesson-paragraph">
-          以下是一些经过时间检验的人体绘画学习资源：
-        </p>
+        <p className="lesson-paragraph">碰到具体的难处，可以从下面几本书里挑一本对照。</p>
 
         <ul className="lesson-list">
           <li>
@@ -1334,18 +1316,9 @@ export const FigureLesson: React.FC = () => {
           </li>
         </ul>
 
-        <div className="lesson-quote">
-          <p>"人体是一切形态之母。理解了人体，你就理解了世间万物的结构原理。"</p>
-          <div className="lesson-quote-source">—— 莱奥纳多·达·芬奇 (Leonardo da Vinci)</div>
-        </div>
-
         <div className="lesson-info-box">
           <p>
-            <b>本章总结：</b>人体绘画是一个需要长期投入的领域，但它也是回报最丰厚的——
-            当你能够自如地用线条捕捉一个人的姿态、力量和情感时，
-            你会发现几乎所有其他绘画题材都变得更加容易。记住路径：
-            <b>比例奠基 → 骨骼架构 → 肌肉覆盖 → 重心平衡 → 动态速写 → 细节深入</b>。
-            从每天 10 分钟的速写练习开始，持续积累，终会达到得心应手的境界。
+            <b>留一张小稿。</b>同一个姿势画两遍。第一遍只画动态线，第二遍添上胸廓和骨盆。若第二张反而显得僵，看看是哪条轮廓把第一张的弧线拉直了。
           </p>
         </div>
 

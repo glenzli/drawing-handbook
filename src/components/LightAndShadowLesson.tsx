@@ -6,13 +6,12 @@ export const LightAndShadowLesson: React.FC = () => {
   return (
     <div className="lesson-container">
       <h1 className="lesson-title">光影与明暗</h1>
-      <div className="lesson-title-en">Light & Shadow — The Foundation of Form</div>
+      <div className="lesson-title-en">Light and Shadow</div>
 
       <div className="lesson-content">
         <p className="lesson-paragraph">
-          在桌上放一只白球。纸上已经有了一个圆，下一笔画在哪里，才能让人看出球落在桌上？
-          先看球和桌布相接的地方。再从这里往外看，一边是沿曲面转过去的暗部，一边是伸向桌面的投影。
-          把这两块形状画准，球还没有细画，就有了重量。
+          桌上有一只白球，纸上有一个圆。下一笔落在哪里，才能让人看出球搁在桌上？
+          从球底往外看，一块暗色沿球面转过去，另一块伸到桌面上。点「自己试画」，用两笔把它们分开。再把灯升高一点，看看哪一笔得改得多些。
         </p>
         <LightStudy />
         <p className="lesson-paragraph">
@@ -544,7 +543,7 @@ export const LightAndShadowLesson: React.FC = () => {
         </div>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 学习建议</div>
+          <div className="tip-label">学习建议</div>
           <p>找一扇在写生这段时间内没有阳光直射的窗。把杯子靠窗放，再往屋里挪半米，看反光和投影边缘怎样改变。</p>
         </div>
 
@@ -580,7 +579,7 @@ export const LightAndShadowLesson: React.FC = () => {
         </ul>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 技法选择建议</div>
+          <div className="tip-label">技法选择建议</div>
           <p>初学者建议从排线法入手，它既能训练手的控制力，又能培养对线条方向与形体关系的敏感度。
           在掌握排线后再尝试交叉排线，最后尝试揉擦法。避免一上来就用揉擦——
           很多初学者因为揉擦"看起来容易"而过早依赖它，结果反而不利于线条控制力的培养。</p>
@@ -716,7 +715,7 @@ export const LightAndShadowLesson: React.FC = () => {
           <p><b>收笔之前，退后几步</b></p>
           <p>从投影能判断主光来向吗？球面的转折有没有被一条硬线截断？</p>
           <p>把画缩小到手掌那么大，反光还在暗部里吗？如果有一块亮得跳出来，回到实物上重新比较。</p>
-          <p>最后遮住投影看一眼。再把它露出来，感受这一块暗形在画面里做了什么。</p>
+          <p>最后用一小片纸遮住投影，再把它抽掉。球底离桌面看起来有多远？</p>
         </div>
 
       </div>

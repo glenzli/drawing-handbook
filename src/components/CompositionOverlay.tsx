@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { DrawFirst } from '../studies/atelier/DrawFirst';
 import '../studies/atelier/atelier.css';
 
 const modes = [
@@ -19,16 +20,31 @@ const spiral = Array.from({length:361},(_,i)=>{
 }).join(' ');
 
 export function CompositionOverlay() {
-  const [mode,setMode] = useState(1);
+  const [mode,setMode] = useState(0);
   const [mirror,setMirror] = useState(false);
   const [alpha,setAlpha] = useState(90);
   const split = mode === 1 ? 1/3 : 1/(phi+1);
   const t = 100**2 / (100**2 + height**2);
+  const portrait=<img src={import.meta.env.BASE_URL + 'images/studies/mona.webp'} alt="达·芬奇《蒙娜丽莎》" loading="lazy" />;
   return <figure className="study-plate atelier" data-study="">
     <header className="study-head"><span className="study-kicker">构图观察</span><h4>《蒙娜丽莎》的画面骨架</h4>
-      <p>保留原画比例。每次只添一组线，比较画面边界与人物的关系。</p></header>
+      <p>先看两眼和双手离画框各有多远。只画几根线，能看出人物怎样坐着吗？</p>
+      <DrawFirst title="肖像在画框里的位置" id="portrait" width={640} height={954} subject={portrait}
+        task="用两个短点记下眼睛的位置，圈出两只手。顺着头顶、双肩和手臂，勾一个能容下人物的大形。"
+        checks={[
+          {label:'眼与手',hint:'两个小圈标出眼睛，大圈粗略框住双手。比较它们到画框左右两边的距离。哪一处比你以为的更偏左？',
+            guide:<svg className="trial-rule" viewBox="0 0 640 954" aria-hidden>
+              <circle cx="255" cy="223" r="19"/><circle cx="324" cy="220" r="19"/>
+              <ellipse cx="260" cy="795" rx="122" ry="83" vectorEffect="non-scaling-stroke"/>
+            </svg>},
+          {label:'三分线',hint:'上面那条横线经过下巴附近。若把眼睛移到这条线上，头顶的空白会怎样变化？',
+            guide:<svg className="trial-rule" viewBox="0 0 640 954" aria-hidden><path d="M213.33 0V954 M426.67 0V954 M0 318H640 M0 636H640"/></svg>},
+          {label:'大形',hint:'从头顶向两边展开，手臂收住下部。三角形只是读画的一种办法，实际轮廓在哪几处伸出斜边？',
+           guide:<svg className="trial-rule" viewBox={'0 0 100 '+height} aria-hidden><path d="M51 11L7 136H94Z"/></svg>}
+        ]}/>
+    </header>
     <div className="painting-grid">
-      <img src={import.meta.env.BASE_URL + 'images/studies/mona.webp'} alt="达·芬奇《蒙娜丽莎》" loading="lazy" />
+      {portrait}
       <svg viewBox={'0 0 100 ' + height} fill="none" stroke="#ffefb9" strokeWidth=".45" opacity={alpha/100} aria-hidden="true">
         {[split,1-split].map(k => (mode === 1 || mode === 2) && <g key={k}>
           <path d={'M'+100*k+' 0V'+height+' M0 '+height*k+'H100'} />

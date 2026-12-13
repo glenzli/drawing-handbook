@@ -20,7 +20,7 @@ export function Dashboard() {
         <div>
           <div className="book-eyebrow">Drawing Handbook</div>
           <h1>绘画基础手册</h1>
-          <p>从线条和形体起步，学习用光、用色与构图。跟着示范动笔，再回到原作里看画家的选择。</p>
+          <p>从一根线，画到一桌静物。跟着示范落笔，也可以先画一遍，再对照原作。</p>
           <a href="#line-and-shape">
             从第一章读起 <ArrowRight size={16} />
           </a>

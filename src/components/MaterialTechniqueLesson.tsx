@@ -7,63 +7,37 @@ export const MaterialTechniqueLesson: React.FC = () => {
     <div className="lesson-container">
       <div className="lesson-content">
         <h1 className="lesson-title">材料与技法鉴别</h1>
-        <div className="lesson-title-en">Materials &amp; Technique Identification — The Connoisseur's Eye</div>
+        <div className="lesson-title-en">Identifying Materials and Techniques</div>
 
         <p className="lesson-paragraph">
-          当我们站在一幅画前，最直觉的反应往往是"好看"或"不好看"。但一位受过训练的观者会追问更深层的问题：
-          <b>这幅画是用什么材料画的？画家运用了怎样的技法？这些技法属于哪个时代和流派？</b>
-          这些问题构成了<span className="term">鉴赏学<span className="term-en">Connoisseurship</span></span>的核心——
-          一种通过观察物质痕迹来理解艺术作品的能力。材料与技法鉴别不是冷冰冰的技术分析，
-          而是通往艺术家创作过程最亲密的通道：透过颜料的厚薄、笔触的走向、画布的纹理，
-          我们仿佛能看见数百年前那只手在画面上移动的姿态。
+          一条白线，可能是笔尖勾上去的，也可能是刮开深色露出的底层。只看缩小的图版，两条线很相像。放大以后，先看线的两边，颜料是鼓起来，还是向内陷进去？
         </p>
-
-        <blockquote className="lesson-quote">
-          <p>绘画的秘密在于材料之中。了解画家使用什么材料，就是了解他思考的方式。</p>
-          <div className="lesson-quote-source">—— 马克斯·德尔纳 (Max Doerner)，《绘画材料及其在艺术中的运用》</div>
-        </blockquote>
 
         {/* ==================== 1. 为什么要懂材料与技法 ==================== */}
         <h2 className="lesson-section-title">一、为什么要懂材料与技法 (Why Materials &amp; Techniques Matter)</h2>
 
         <p className="lesson-paragraph">
-          对许多观众而言，绘画是一种"结果"——他们看到的是完成的图像。但对鉴赏者而言，
-          绘画同时也是一种<b>"过程的遗迹"</b>。每一层颜料、每一道笔触、每一处画面的开裂，
-          都在讲述着一个关于<b>材料选择、技法决策和时间流逝</b>的故事。
-          理解材料与技法，至少有以下四个维度的意义：
+          从画面找制作的痕迹，是<span className="term">鉴赏学<span className="term-en">Connoisseurship</span></span>的一部分。先记下能看见的现象，再推想画家用了什么工具、哪一层画在前面。图版没有拍清的地方，暂且空着。
         </p>
 
         <h3 className="lesson-subsection-title">1.1 深化审美体验</h3>
         <p className="lesson-paragraph">
-          当你知道伦勃朗在暗部使用极薄的透明<span className="term">罩染<span className="term-en">Glazing</span></span>，
-          而在亮部堆砌厚重的<span className="term">堆塑<span className="term-en">Impasto</span></span>时，
-          你对光暗对比的感受会从模糊的"好看"升级为精确的理解——你知道那种深邃的暗色之所以如此透明，
-          是因为光线穿过了多层稀薄的颜料层；而亮部之所以如此耀眼，是因为厚重的颜料真的在物理意义上
-          <b>凸出于画面</b>，捕捉了展厅中的光线。这种理解让审美体验从平面走向立体。
+          在伦勃朗的一些肖像里，沿鼻梁和额头看，亮部的笔痕有厚度，暗处的色层薄得多。想分清厚涂与<span className="term">罩染<span className="term-en">Glazing</span></span>，最好能看到侧光下的局部，单看正面图里的亮度还不够。
         </p>
 
         <h3 className="lesson-subsection-title">1.2 断代与归属</h3>
         <p className="lesson-paragraph">
-          材料与技法是艺术史断代的重要依据。例如，如果一幅号称15世纪的画作使用了
-          <b>钛白</b>（Titanium White），那它一定是伪作——因为钛白颜料直到1921年才商业化生产。
-          同样，如果一幅"古典"油画的画布是机器织造的均匀棉布，而非手工亚麻布，
-          那么它的年代也值得怀疑。材料分析是<span className="term">真伪鉴别<span className="term-en">Authentication</span></span>的基石。
+          若检测出某种颜料出现的年代晚于画上的题年，先要弄清它在原画层里，还是在后来修补的一小块地方。位置不同，这条材料证据能说明的事也不同。
         </p>
 
         <h3 className="lesson-subsection-title">1.3 理解创作过程</h3>
         <p className="lesson-paragraph">
-          不同的材料塑造了不同的创作节奏。水彩画家必须<b>快速决策</b>，因为水彩干燥后难以修改；
-          油画家则可以在画布上反复推敲，甚至在数天后继续修改。丙烯画家享有快干的便利，
-          但也失去了油画缓慢混合的优雅。当你理解这些限制和可能性时，
-          你就能更好地欣赏画家在特定材料约束下所展现的<b>智慧与创造力</b>。
+          水彩在湿纸上很快漫开，油彩湿着时却能反复衔接。试着用两种材料各画一片云。哪一条边是笔尖带出来的，哪一条边要等水分自己散去才看得清？
         </p>
 
         <h3 className="lesson-subsection-title">1.4 艺术鉴赏的"侦探工作"</h3>
         <p className="lesson-paragraph">
-          材料与技法鉴别本质上是一种<b>视觉侦探术</b>。你在画面上寻找线索——画布的纹理是否透过颜料层显现？
-          笔触是流畅连贯还是斑驳干涩？颜料表面是光滑如镜还是粗糙如石？
-          这些物质层面的观察，加上历史知识和比较经验，能帮助你解读一幅作品的"物质传记"。
-          正如侦探阅读犯罪现场，鉴赏者阅读画面的物质痕迹。
+          <b>先练习描述。</b>打开<a href="#material-technique/study">《睡莲》的局部</a>，找两笔相交的颜色。哪一笔的边在交接处断了？若看不清，就写「两色在这里混在一起」，先别断定谁在上面。
         </p>
 
         <div className="lesson-info-box">
@@ -978,11 +952,7 @@ export const MaterialTechniqueLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">7.5 鉴别的局限</h3>
         <p className="lesson-paragraph">
-          必须诚实地指出，<b>真伪鉴别永远不是绝对确定的</b>。即使综合运用来源研究、风格分析和科学检测，
-          某些案例仍然存在争议。原因包括：一位画家可能在不同阶段风格变化极大；
-          工作室助手可能参与了大师的部分创作；某些伪造者的技术精湛到现有检测手段无法识破。
-          鉴定是一个<b>概率判断</b>，而非二元结论。最负责任的鉴定表述不是"这是真的"或"这是假的"，
-          而是"根据现有证据，这幅作品在多大程度上与已确认的某画家真迹一致"。
+          鉴定意见有时会随新材料而变。画面风格、收藏记录和检测结果若彼此不合，先列出分歧。仅凭屏幕上的图版，很难判断颜料成分，也不能据此给一幅画断代或定真伪。
         </p>
 
         <div className="lesson-info-box">
@@ -1111,18 +1081,8 @@ export const MaterialTechniqueLesson: React.FC = () => {
           </li>
         </ul>
 
-        <blockquote className="lesson-quote">
-          <p>要真正看见一幅画，你必须同时用两只眼睛看它：一只看它说了什么，另一只看它是怎么说的。</p>
-          <div className="lesson-quote-source">—— 恩斯特·贡布里希 (Ernst Gombrich)</div>
-        </blockquote>
-
         <div className="lesson-info-box">
-          <b>本章总结：</b>材料与技法鉴别是连接<b>物质世界</b>与<b>审美世界</b>的桥梁。
-          当你学会阅读一幅画的物质特征——它的基底、媒介、笔触、老化痕迹——你就获得了一种
-          更深层的观看方式。你不再仅仅是在欣赏一个图像，而是在与一个跨越时空的物质对象对话。
-          每一道龟裂纹是时间的刻痕，每一层罩染是画家深思熟虑的选择，
-          每一处后悔笔迹是创作过程的鲜活证据。这种阅读物质的能力，
-          正是将普通观众转变为真正鉴赏者的关键一步。
+          <p><b>再看开头那条白线。</b>在自己的色稿上，试着分别用留白、添白和刮出底色的办法作三条线。把它们拍下来，对照原稿，看看照片留下了哪些区别，又漏掉了哪些。</p>
         </div>
 
       </div>

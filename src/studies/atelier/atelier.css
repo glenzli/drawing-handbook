@@ -73,13 +73,9 @@
 
 .process-space { aspect-ratio:820/480; margin-bottom:208px; background:#f8f5ec; }
 .atelier .study-controls .follow { border-color:#ad7252; color:#803b21; }
-.atelier .study-controls .observe { border-color:#78a097; color:#315b55; }
 @media(max-width:540px){
   .process-space { margin-bottom:340px; }
   .atelier .process .steps button { padding-inline:3px; }
   .atelier .process .follow { order:2; margin-left:auto; }
   .atelier .process a { margin-left:0; margin-right:auto; flex-basis:48%; }
-  .atelier[data-study="still"] .process a { flex-basis:100%; }
-  .atelier .process .observe { flex:1; }
-  .atelier[data-study="still"] .process .follow { flex:1; }
 }

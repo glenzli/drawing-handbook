@@ -17,24 +17,19 @@ export const LineAndShapeLesson: React.FC = () => {
       <div className="lesson-content">
         {/* ===== Title ===== */}
         <h1 className="lesson-title">线条与形状</h1>
-        <div className="lesson-title-en">Line &amp; Shape — The Foundation of All Visual Art</div>
+        <div className="lesson-title-en">Line and Shape</div>
 
         {/* ================================================================
             SECTION 1 — 线条的本质 The Nature of Line
             ================================================================ */}
-        <h2 className="lesson-section-title">一、线条的本质</h2>
+        <h2 className="lesson-section-title">一、从一条线开始</h2>
 
         <p className="lesson-paragraph">
-          当你拿起一支笔，在纸面上留下第一道痕迹——那就是一条<b>线</b>。
-          <span className="term">线条<span className="term-en">Line</span></span>是视觉艺术中最原始、最本质的元素。
-          从婴儿握笔涂鸦的那一刻起，人类便与线条建立了不可分割的联系。
-          它是所有造型语言的起点，是画家与世界之间最直接的桥梁。
+          拿一支铅笔，画两条一样长的<b>线</b>。第一条慢慢拖过去，第二条从左到右一挥而过。把纸转过来，还认得出哪一条走得快吗？
         </p>
 
         <p className="lesson-paragraph">
-          在欧几里得几何学中，线被定义为"没有宽度的长度"——一个纯粹的数学抽象。
-          然而在艺术中，线条远比这丰富得多。一条艺术家画出的线，携带着<b>力度</b>、<b>速度</b>、<b>情感</b>和<b>意图</b>。
-          它既是工具，也是表达；既是描述，也是创造。正如保罗·克利所说：
+          看一条<span className="term">线条<span className="term-en">Line</span></span>，可以从两头看起。笔尖往下按，线就粗了。手已经往前走，笔还没完全离开纸，末端便拖出一截细尾巴。沿着粗细的变化，你常能猜到画这条线的手是怎么动的。
         </p>
 
         <blockquote className="lesson-quote">
@@ -43,16 +38,12 @@ export const LineAndShapeLesson: React.FC = () => {
         </blockquote>
 
         <p className="lesson-paragraph">
-          克利的这句话揭示了线条最迷人的本质：它是<b>运动的痕迹</b>。
-          每一条线都是时间和空间的记录——记录了画家的手从一个点移动到另一个点的过程。
-          这意味着线条天生就包含<b>方向感</b>、<b>节奏感</b>和<b>时间性</b>。
+          再试一次。让笔在半途停一停，接着转弯。停顿处多出的小黑点、转弯时手腕带出来的弧，都记下了这趟“散步”的节奏。
         </p>
 
         <h3 className="lesson-subsection-title">线、边缘与轮廓的区别</h3>
 
-        <p className="lesson-paragraph">
-          初学者往往将"线"与"边缘"混为一谈，但在严谨的艺术理论中，三者有明确的区别：
-        </p>
+        <p className="lesson-paragraph">桌上放一只白杯子。沿着杯口描一圈，再看实物。纸上有一道铅笔线，杯口那一圈是什么？</p>
 
         <ul className="lesson-list">
           <li>
@@ -75,43 +66,26 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="lesson-info-box">
           <p>
-            <b>关键概念：</b>现实世界中并不存在"线条"。
-            你看到的桌子边缘、山的轮廓、人脸的侧面——这些都是<b>边缘</b>，
-            而非真正的线。线条是艺术家发明的一种<b>抽象符号</b>，
-            用来代替和简化我们看到的复杂视觉信息。
-            理解这一点，是从初学者走向成熟画家的关键一步。
+            <b>找一找消失的边。</b>把杯子移到白墙前，转动它，让受光的一侧和墙面接近。轮廓有一段几乎看不清了。画到这里，笔也可以停一停。
           </p>
         </div>
 
         <h3 className="lesson-subsection-title">从洞穴到当代：线条的历史演变</h3>
 
         <p className="lesson-paragraph">
-          线条是人类最早的艺术语言。约<b>四万年前</b>，我们的祖先在法国拉斯科洞穴（Lascaux）
-          和西班牙阿尔塔米拉洞穴（Altamira）的岩壁上，用炭条和赭石画下了第一批线条——
-          那些奔跑的野牛、鹿和马的轮廓线，至今仍令人惊叹。
-          这些线条简洁有力，用最少的笔触捕捉了动物的神态与动势。
+          法国拉斯科洞穴和西班牙阿尔塔米拉洞穴的壁画里，有些动物只画出背、腹和几条腿，岩壁的起伏也成了躯体的一部分。用手指沿着背线走一遍，脊背从哪里隆起，又从哪里落下去？
         </p>
 
         <p className="lesson-paragraph">
-          古埃及艺术中，线条被赋予了严格的程式化规则——正面律（Frontalism）要求人物面部呈侧面、
-          肩膀呈正面，所有轮廓线都清晰分明、均匀统一。
-          古希腊的红绘陶器（Red-figure pottery）则展示了线条刻画人体解剖结构的惊人能力。
+          看古埃及壁画中的人物，常能同时看清侧面的鼻梁和正面的双肩。换到古希腊的红绘陶器上，沿着手臂内侧的细线，可以看出关节弯曲的方向。
         </p>
 
         <p className="lesson-paragraph">
-          中国艺术从一开始就将线条提升到了至高的地位。东晋顾恺之的
-          <span className="term">高古游丝描<span className="term-en">Archaic Gossamer Stroke</span></span>
-          细若游丝却绵延不绝，唐代吴道子的<em>兰叶描</em>则粗细起伏如兰叶飘动。
-          在中国传统绘画中，<b>线条本身就是艺术</b>，而非仅仅服务于造型。
+          中国画里有两种很适合放在一起看的衣纹。<span className="term">高古游丝描<span className="term-en">Archaic Gossamer Stroke</span></span>细长匀净，常用来形容顾恺之一路的线描。说到吴道子的衣纹，常提起<em>兰叶描</em>，线条中段按得重，两头提得轻。照着这两种笔路各画一道衣褶。
         </p>
 
         <p className="lesson-paragraph">
-          文艺复兴时期，达·芬奇用精密的轮廓线构建了完美的人体解剖，
-          而他的<em>晕涂法</em>（Sfumato）又刻意模糊了轮廓线，创造出如梦似幻的朦胧感。
-          到了19世纪，印象派几乎放弃了线条，转而用色彩和笔触来表现光影。
-          然而在20世纪，马蒂斯用极度简化的线条证明了一条线的力量可以超越千笔万刷。
-          当代艺术中，线条以各种面貌重新回到舞台中央——
-          从赛·托姆布雷（Cy Twombly）的狂草式涂鸦到草间弥生（Yayoi Kusama）的无限网点。
+          再看<a href="#composition-rules/study">《蒙娜丽莎》</a>的嘴角。达·芬奇用极细的明暗变化让边缘渐渐消失。和后面马蒂斯的线描相比，画家交代一次转折，各用了多少笔？
         </p>
 
         <div className="artwork-example">
@@ -160,7 +134,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 练习建议</div>
+          <div className="tip-label">练习建议</div>
           <p>
             尝试用铅笔画同一条曲线，第一遍轻按、第二遍重压、第三遍在起止处加重中间减轻。
             感受不同压力带来的不同"表情"。这是训练手部控制力的基础练习。
@@ -357,7 +331,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 实用技巧</div>
+          <div className="tip-label">实用技巧</div>
           <p>
             画结构线时使用<b>硬铅笔（H/2H）</b>轻轻画出，这样在后续步骤中容易擦除。
             不要省略结构线的步骤——即使是经验丰富的画家，
@@ -384,10 +358,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <p className="lesson-paragraph">
-          动态速写是每一位画家日常训练的核心。
-          许多艺术学院要求学生每天进行至少30分钟的动态速写——
-          画活人模特、画街头行人、画运动中的动物。
-          速度迫使你放弃细节，抓住本质。
+          等车时画一个迈步的人。来不及画鞋带，先抓住身子往哪边倾、哪只脚还踏在地上。人走远了就停笔，看看纸上能不能分辨出他在走还是在站。
         </p>
 
         <h3 className="lesson-subsection-title">排线 (Hatching & Cross-Hatching)</h3>
@@ -540,13 +511,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </blockquote>
 
         <p className="lesson-paragraph">
-          塞尚的这段话可能是艺术史上最具影响力的方法论宣言之一。
-          他指出了一个深刻的真理：<b>无论多么复杂的物体，
-          都可以被简化为几个基本的几何形体</b>。
-          人的头部是一个椭球体，躯干是一个圆柱体加上一个倒锥体，
-          一棵树的树冠是球体或椭球体，树干是圆柱体。
-          这种"几何简化"的思维方式，直接影响了毕加索和布拉克的
-          <span className="term">立体主义<span className="term-en">Cubism</span></span>运动。
+          试着按塞尚的办法画一棵树。先用一根略斜的圆柱和几个相叠的椭球定树干、树冠的位置。接着看实物，哪里长出一枝，哪里缺了一角？把这些偏离几何形的地方画出来，眼前这棵树才和别的树有了分别。
         </p>
 
         <h3 className="lesson-subsection-title">有机形状 (Organic Shapes)</h3>
@@ -618,7 +583,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 剪影测试</div>
+          <div className="tip-label">剪影测试</div>
           <p>
             检验你的角色设计是否成功，最简单的方法是<b>剪影测试</b>（Silhouette Test）：
             将角色填充为纯黑色，去除所有内部细节。
@@ -647,11 +612,7 @@ export const LineAndShapeLesson: React.FC = () => {
 
         <div className="lesson-warning-box">
           <p>
-            <b>⚠️ 常见误区：</b>
-            初学者最大的问题是<b>过早关注细节</b>。
-            还没有建立整体的形状关系，就开始画眼睛的瞳孔、纽扣的缝线。
-            这就像盖房子时还没打地基就开始贴壁纸。
-            永远记住：<b>先大形，后小形；先整体，后局部</b>。
+            还没定好两眼的高低，先别涂黑瞳孔。用一条轻线穿过两眼，看看它和头部的倾斜是否相称。纽扣与衣襟也可以这样比。
           </p>
         </div>
 
@@ -726,7 +687,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 负形练习</div>
+          <div className="tip-label">负形练习</div>
           <p>
             选择一把椅子作为对象。不要画椅子本身，
             而是<b>只画椅子周围和各部件之间的空隙形状</b>（负形）。
@@ -1078,7 +1039,7 @@ export const LineAndShapeLesson: React.FC = () => {
         </blockquote>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 跨媒介的共同原则</div>
+          <div className="tip-label">跨媒介的共同原则</div>
           <p>
             无论你选择哪种媒介，有一条原则是通用的：
             <b>线条和边缘是需要"管理"的资源</b>。
@@ -1092,62 +1053,22 @@ export const LineAndShapeLesson: React.FC = () => {
         {/* ================================================================
             CONCLUSION — 章节小结
             ================================================================ */}
-        <h2 className="lesson-section-title">章节小结</h2>
+        <h2 className="lesson-section-title">收笔前，再看一遍杯子</h2>
 
-        <p className="lesson-paragraph">
-          线条与形状是视觉艺术的双重基石。从史前洞穴到当代画廊，
-          从东方水墨到西方油画，线条始终是画家与世界对话的最基本语言。
-          在这一章中，我们学习了：
-        </p>
+        <p className="lesson-paragraph">把开头画的白杯换成一只有把的杯子。画三遍，每一遍换个着眼点。</p>
 
         <ol className="lesson-list">
-          <li>
-            <b>线条的本质</b>——线是运动的痕迹，是一种抽象符号，
-            区别于"边缘"和"轮廓"。
-          </li>
-          <li>
-            <b>线条的表现力</b>——通过控制粗细、速度、方向、质感和性格，
-            一条线可以传达无限丰富的情感信息。
-          </li>
-          <li>
-            <b>线条的类型</b>——轮廓线、结构线、动态线、排线和暗示线，
-            各有功能、各有场景。
-          </li>
-          <li>
-            <b>形状</b>——几何形状与有机形状的分类，
-            形状语言在角色设计中的运用，以及将复杂物体简化为基本形状的方法。
-          </li>
-          <li>
-            <b>正形与负形</b>——负形与正形同等重要，
-            Notan设计和中国画的留白是运用负形的经典范例。
-          </li>
-          <li>
-            <b>线条大师</b>——马蒂斯的简化、席勒的锋利、
-            吴道子的飘逸、丢勒的精密——不同的线条风格映射不同的艺术追求。
-          </li>
-          <li>
-            <b>线条在不同画种中的角色</b>——从素描的主角到水彩的隐退，
-            线条的策略随媒介而变化。
-          </li>
+          <li><b>看轮廓。</b>从杯沿走到杯底，试试哪一段可以提笔，让纸白接过去。</li>
+          <li><b>看空隙。</b>只画杯把围住的那一小块白。拿它核对杯把的弯度。</li>
+          <li><b>看结构。</b>轻轻补全杯口和杯底的椭圆。两条长轴的中点连起来，是否顺着杯身？</li>
         </ol>
 
         <div className="lesson-info-box">
           <p>
-            <b>下一步：</b>在下一章《明度与调子》（Value &amp; Tone）中，
-            我们将探索如何用明暗关系赋予扁平的线条和形状以
-            <b>三维体积感</b>和<b>空间深度</b>——
-            这是从"画线"走向"塑形"的关键一步。
+            把杯子放在一本厚书上。杯口是弧线，书的四条边都是直线。换个座位，哪些线的方向变了？带着这张小稿读<a href="#perspective">第二章《透视原理》</a>。
           </p>
         </div>
 
-        <blockquote className="lesson-quote">
-          <p>
-            线条是思想的直接表达。
-          </p>
-          <div className="lesson-quote-source">
-            —— 让-奥古斯特-多米尼克·安格尔（Jean-Auguste-Dominique Ingres）
-          </div>
-        </blockquote>
       </div>
     </div>
   );

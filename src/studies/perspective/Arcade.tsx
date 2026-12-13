@@ -85,7 +85,7 @@ function Wall({ draw, bays, shade }: { draw: Surface; bays: number; shade?: stri
   )
 }
 
-function Guides({ view }: { view: Projection }) {
+export function Guides({ view }: { view: Projection }) {
   const { point, horizon, front, side, vertical } = view
   // Where the left wall is hidden use the pavement to trace its direction.
   const depthEdges = view.visibleSide
@@ -121,7 +121,7 @@ function Guides({ view }: { view: Projection }) {
   )
 }
 
-function Box({ view }: { view: Projection }) {
+export function Box({ view }: { view: Projection }) {
   const { point } = view
   const frame = (y: number) => pane((x, z) => point(x, y, z), -A, -B, A, B)
   // Dashed lines are occluded. Redraw the visible faces with solid edges.

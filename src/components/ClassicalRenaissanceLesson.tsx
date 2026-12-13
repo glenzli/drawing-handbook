@@ -17,47 +17,31 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
       <div className="lesson-content">
         {/* ======== Title ======== */}
         <h1 className="lesson-title">古典到文艺复兴</h1>
-        <div className="lesson-title-en">
-          Classical to Renaissance — Two Thousand Years of Western Art
-        </div>
+        <div className="lesson-title-en">From Classical Antiquity to the Renaissance</div>
 
         <p className="lesson-paragraph">
-          西方美术的故事，可以被理解为一场跨越两千年的伟大对话——关于<b>如何再现可见世界</b>，
-          以及<b>为什么要再现可见世界</b>。古希腊人以理性探求完美的人体比例；罗马人以写实记录
-          帝国的面孔与荣光；中世纪的基督教世界转而仰望天国，将二维平面变成通向神圣的窗口；
-          而文艺复兴——这个词本身就意味着"<em>再生</em>"——则以惊人的能量重新拥抱了古典世界的
-          理想，并在透视法、解剖学与油画技法的三重革命中，为此后五百年的西方绘画奠定了基础。
+          先看一双脚。古希腊雕像中，两脚一实一虚，肩胯跟着一高一低。壁画里的人若也这样站，画家还须想办法让人看出脚下有地，身后有路。
         </p>
 
         <p className="lesson-paragraph">
-          这一章将带你走过这段漫长而激动人心的旅程。我们不仅要看到风格如何演变，更要理解
-          <b>每一次风格转变背后的思想动力</b>——是什么样的世界观、宗教信仰和哲学观念，
-          让不同时代的艺术家选择了截然不同的表达方式。
+          从陶瓶上的侧影到教堂里的马赛克，再到画着拱顶的壁画，脚与地面的关系很不一样。换一件作品，先看看人站在哪里，再看他的身体怎样转向周围的人。
         </p>
 
         <div className="lesson-info-box">
           <p>
-            <b>本章核心：</b>艺术风格的变化从不是"进步"或"退步"，而是人类在不同历史条件下
-            对"什么是真实""什么值得描绘"这些根本问题的不同回答。古希腊人眼中的"真实"是
-            数学化的理想美；中世纪人眼中的"真实"是灵魂与上帝的关系；文艺复兴人则相信，
-            通过科学观察自然，可以同时触及物质的真实与精神的崇高。
+            <b>看图时可以做个记号。</b>用一笔标出肩线，一笔标出胯线，再从颈窝向下垂一条线。它落在两脚之间，还是靠近一只脚？可以在<a href="#figure-and-gesture/study">人体练习</a>里先试一遍。
           </p>
         </div>
 
         {/* ================================================================
             SECTION 1: 古希腊罗马美术
             ================================================================ */}
-        <h2 className="lesson-section-title">一、古希腊罗马美术——理想与真实</h2>
+        <h2 className="lesson-section-title">一、古希腊与古罗马的人像和空间</h2>
 
         <h3 className="lesson-subsection-title">1.1 希腊理想主义与人体典范</h3>
 
         <p className="lesson-paragraph">
-          古希腊艺术的核心追求可以用一个词来概括：
-          <span className="term">理想化<span className="term-en">Idealism</span></span>。
-          希腊艺术家并不致力于描绘某个特定个体的模样，而是要创造<b>比现实更完美的形象</b>——
-          一种经过理性提纯的美。这种美学信念深深植根于希腊哲学：柏拉图认为可见世界不过是
-          永恒"<em>理念</em>"（Idea）的影子，而艺术家的任务正是透过不完美的现象去逼近那个
-          完美的原型。
+          说古希腊雕塑中的<span className="term">理想化<span className="term-en">Idealism</span></span>，可以先看雕刻家怎样安排各部分的比例。肩有多宽，腿有多长，站着不动时，身体两侧的轮廓又有什么差别？
         </p>
 
         <p className="lesson-paragraph">
@@ -124,23 +108,14 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         <div className="lesson-tip-box">
           <span className="tip-label">观察要点</span>
           <p>
-            从黑绘到红绘的转变，不仅是技法的革新，更反映了希腊艺术从"装饰性剪影"
-            向"空间中的立体人物"这一根本观念的转变。红绘风格中流畅的线条允许画家
-            展现三维空间的暗示，这与同时期希腊雕塑追求自然主义的趋势遥相呼应。
+            黑绘在深色剪影上刻线，红绘则在留出的陶土色上用笔画线。找一个弯着的膝盖，比较两种画法怎样交代膝头的骨节和腿肚的转折。
           </p>
         </div>
 
         <h3 className="lesson-subsection-title">1.3 罗马美术：肖像写实与装饰壁画</h3>
 
         <p className="lesson-paragraph">
-          罗马人在艺术上的贡献与希腊人截然不同。如果说希腊人追求的是<b>理想</b>，
-          罗马人追求的则是<b>真实</b>。这一差异在
-          <span className="term">肖像雕塑<span className="term-en">Portraiture</span></span>
-          中最为鲜明：罗马肖像以极其写实的手法刻画个人面貌，包括皱纹、疣子、秃顶、
-          松弛的肌肤——所有希腊雕塑家会刻意回避的"不完美"。这种
-          <span className="term">不加修饰的写实<span className="term-en">Verism</span></span>
-          传统源于罗马贵族家庭保存祖先蜡制面具的习俗，反映了一种以<b>个人德行</b>
-          （而非抽象美感）为核心的价值观。
+          罗马肖像中，有些老人脸上的皱纹、松弛的皮肤刻得很细。换到皇帝的肖像，面容和身材又常经过修饰。两种做法都见于罗马，选哪一种，与像是为谁做的、摆在哪里有关。
         </p>
 
         <p className="lesson-paragraph">
@@ -386,13 +361,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
 
         <div className="lesson-info-box">
           <p>
-            <b>为什么中世纪艺术"看起来平面"？</b>中世纪艺术家并非不能画出空间深度——
-            庞贝壁画的技巧虽然失传了许多，但并不是完全不可恢复。关键在于，
-            中世纪基督教神学将物质世界视为暂时的"流放之地"，灵魂的真正家园在天国。
-            因此，画面中的空间深度、自然光影和身体质量感——这些都属于"尘世"的视觉经验——
-            被有意识地抑制了。取而代之的是金色背景（永恒的光）、
-            等级透视（精神重要性决定大小）和正面姿态（与神圣的直接对视）。
-            这不是技巧的退步，而是<b>目的的转变</b>。
+            <b>金底的画，空间在哪里？</b>先把背景遮住，看袍袖的褶线怎样绕过胳膊，看谁的衣摆挡住了旁人的脚。即使身后没有画出通往远方的路，画家仍能用遮挡和衣纹交代体积与前后。
           </p>
         </div>
 
@@ -408,19 +377,13 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         {/* ================================================================
             SECTION 3: 早期文艺复兴
             ================================================================ */}
-        <h2 className="lesson-section-title">三、早期文艺复兴——打破千年沉睡</h2>
+        <h2 className="lesson-section-title">三、早期文艺复兴的壁画与透视</h2>
 
         <p className="lesson-paragraph">
-          <span className="term">文艺复兴<span className="term-en">Renaissance</span></span>
-          一词来自法语，意为"再生"（Rinascita），指的是古典希腊罗马文化的复兴。
-          但这绝不是简单的"复古"——文艺复兴是人类精神的一次巨大跃迁：
-          从以<b>上帝</b>为中心的世界观转向以<b>人</b>为中心的世界观。
-          <span className="term">人文主义<span className="term-en">Humanism</span></span>
-          哲学家们宣称："人是万物的尺度"——人的理性、人的创造力、人的尊严值得最崇高的礼赞。
-          这一观念的转变，深刻地改变了艺术的面貌。
+          <span className="term">文艺复兴<span className="term-en">Renaissance</span></span>有「再生」之意。古代的雕像、建筑和文献又成了研究的对象。<span className="term">人文主义<span className="term-en">Humanism</span></span>者研读古典著作，画家也从古代人物像中揣摩身体的比例与姿势。教堂里的故事仍有人画，讲故事的手法却在变化。
         </p>
 
-        <h3 className="lesson-subsection-title">3.1 乔托——现代绘画之父</h3>
+        <h3 className="lesson-subsection-title">3.1 乔托画中的人物与场地</h3>
 
         <p className="lesson-paragraph">
           <b>乔托·迪·邦多纳</b>（Giotto di Bondone，约1267–1337）被瓦萨里称为
@@ -476,7 +439,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
           直到现代主义画家们决定"关上窗户"。
         </p>
 
-        <h3 className="lesson-subsection-title">3.3 马萨乔——透视法的伟大实践</h3>
+        <h3 className="lesson-subsection-title">3.3 马萨乔怎样画出拱顶的深度</h3>
 
         <p className="lesson-paragraph">
           <b>马萨乔</b>（Masaccio，1401–1428）虽然年仅27岁便英年早逝，
@@ -550,25 +513,17 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         <div className="lesson-tip-box">
           <span className="tip-label">发展线索</span>
           <p>
-            对比乔托（约1305年）→ 马萨乔（约1427年）→ 波提切利（约1485年），
-            你可以清晰地看到早期文艺复兴的发展轨迹：从"让人物拥有体量"到"让空间拥有数学精度"，
-            再到"在科学基础上重新追求诗意和美"。这三位画家代表了三个递进的阶段，
-            也预示了盛期文艺复兴三巨头即将完成的终极综合。
+            把乔托、马萨乔和波提切利的人物放在一起看。乔托笔下衣袍的褶子，马萨乔画里的地面，波提切利笔下飞动的衣带，各自怎样帮你看出身体的姿势？
           </p>
         </div>
 
         {/* ================================================================
             SECTION 4: 盛期文艺复兴
             ================================================================ */}
-        <h2 className="lesson-section-title">四、盛期文艺复兴——巨人的时代</h2>
+        <h2 className="lesson-section-title">四、盛期文艺复兴的三位画家</h2>
 
         <p className="lesson-paragraph">
-          <span className="term">盛期文艺复兴<span className="term-en">High Renaissance</span></span>
-          （约1490–1527年）是西方艺术史上最集中、最灿烂的黄金时代。在短短三十多年间，
-          三位天才——<b>列奥纳多·达·芬奇</b>、<b>米开朗基罗</b>和<b>拉斐尔</b>——
-          将前辈们一个多世纪的探索推向了巅峰，达到了<b>技术完美与精神深度</b>的空前统一。
-          此后的艺术家们面对的不再是"如何进步"的问题，而是"完美之后如何超越"的焦虑——
-          这一焦虑催生了矫饰主义和巴洛克等后续运动。
+          <span className="term">盛期文艺复兴<span className="term-en">High Renaissance</span></span>通常指十五世纪末至十六世纪初的这段时期。看达·芬奇、米开朗基罗和拉斐尔的群像时，可以追着一个人的手势，看下一双手如何应答。
         </p>
 
         <h3 className="lesson-subsection-title">4.1 列奥纳多·达·芬奇——科学与神秘</h3>
@@ -634,15 +589,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">4.2 米开朗基罗——人体的史诗</h3>
 
         <p className="lesson-paragraph">
-          如果说列奥纳多代表了文艺复兴的<b>科学精神</b>，那么<b>米开朗基罗·博纳罗蒂</b>
-          （Michelangelo Buonarroti，1475–1564）则代表了它的<b>英雄精神</b>。
-          米开朗基罗首先认为自己是一位雕塑家——他坚信雕塑是最崇高的艺术形式，
-          因为它最接近上帝创造亚当的行为。他的艺术核心是
-          <span className="term">人体<span className="term-en">Human Figure</span></span>，
-          但不是列奥纳多那种精确的解剖学记录，而是一种被超人力量充盈的、
-          饱含精神张力的<b>英雄化人体</b>。瓦萨里将这种品质称为
-          <span className="term">可怖的崇高<span className="term-en">Terribilità</span></span>——
-          一种令人敬畏、甚至令人恐惧的精神强度。
+          <b>米开朗基罗·博纳罗蒂</b>（Michelangelo Buonarroti，1475–1564）既作雕塑，也画壁画。他笔下的身体常在转动。先看胸口朝哪边，再看膝盖指向哪里，两者之间的扭转使坐着的人物也有了动势。
         </p>
 
         <div className="artwork-example">
@@ -677,11 +624,7 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">4.3 拉斐尔——和谐的理想</h3>
 
         <p className="lesson-paragraph">
-          <b>拉斐尔·桑西</b>（Raphael Sanzio，1483–1520）被后世誉为三巨头中"最完美"的画家。
-          如果列奥纳多是深不可测的天才、米开朗基罗是令人敬畏的巨人，那么拉斐尔则是
-          <b>和谐、优雅与从容</b>的化身。他有一种非凡的能力：
-          将前辈和同代人的一切成就——列奥纳多的晕涂法、米开朗基罗的人体力量感、
-          佩鲁吉诺的空间清晰度——融合为一种毫无冲突的、令人心旷神怡的完美整体。
+          <b>拉斐尔·桑西</b>（Raphael Sanzio，1483–1520）画《雅典学院》，在几级台阶上安放了许多人物。有的成群交谈，有的独自倚坐。试着找找其中的空隙，它们把哪些人分成了一组？
         </p>
 
         <div className="artwork-example">
@@ -770,16 +713,10 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         {/* ================================================================
             SECTION 5: 北方文艺复兴
             ================================================================ */}
-        <h2 className="lesson-section-title">五、北方文艺复兴——另一种真实</h2>
+        <h2 className="lesson-section-title">五、北方文艺复兴的油画</h2>
 
         <p className="lesson-paragraph">
-          当意大利人在透视法和人体解剖学中寻找真实的时候，阿尔卑斯山以北的画家们
-          走上了一条截然不同的道路。
-          <span className="term">北方文艺复兴<span className="term-en">Northern Renaissance</span></span>
-          （主要指尼德兰、德意志和法兰西地区，15–16世纪）不太关心数学化的空间构造和理想化的人体比例，
-          而是以一种近乎痴迷的精度<b>描绘物质世界的表面质感</b>——毛皮的光泽、金属的反光、
-          织物的褶皱、木纹的肌理。如果说意大利文艺复兴的核心词是"<b>构造</b>"（construction），
-          那么北方文艺复兴的核心词则是"<b>描绘</b>"（description）。
+          在<a href="#classical-renaissance/study">《阿尔诺芬尼夫妇像》的凸面镜</a>里，还能看见画框这边的房间。留意镜面有多小，再找找窗户、人物的背影和门口的身影。画家把一间屋子的两面放在同一幅画里。
         </p>
 
         <h3 className="lesson-subsection-title">5.1 扬·凡·艾克——油画的先驱</h3>
@@ -991,105 +928,51 @@ export const ClassicalRenaissanceLesson: React.FC = () => {
         {/* ================================================================
             SECTION 6: 文艺复兴的遗产
             ================================================================ */}
-        <h2 className="lesson-section-title">六、文艺复兴的遗产——三大革命</h2>
+        <h2 className="lesson-section-title">六、从画面到画家</h2>
 
         <p className="lesson-paragraph">
-          文艺复兴不仅是一个风格时期，更是一场深刻的<b>文化范式转移</b>（paradigm shift），
-          它从根本上重新定义了"艺术"的含义、"艺术家"的身份和"绘画"的可能性。
-          回顾这一时代的遗产，可以归纳为三大革命性贡献：
+          前面看过的作品，有些很适合拿来临一小段。遇到拱顶、转身的人物或一块发亮的织物，动笔的方法也要跟着变。
         </p>
 
-        <h3 className="lesson-subsection-title">6.1 透视法革命——空间的理性化</h3>
+        <h3 className="lesson-subsection-title">6.1 拱顶与地面</h3>
 
         <p className="lesson-paragraph">
-          <span className="term">线性透视法<span className="term-en">Linear Perspective</span></span>
-          的发明是文艺复兴最具深远影响的技术创新。它建立了一套数学化的方法，
-          将三维空间精确地投射到二维平面上——此后五百年的西方绘画（直到塞尚和立体主义）
-          都建立在这一基础之上。透视法不仅是一种技法，更是一种<b>世界观</b>：
-          它将观者置于世界的中心，确认了个人视角的权威性——
-          这与文艺复兴人文主义对个人理性的推崇完全一致。
+          临马萨乔的建筑，先用<span className="term">线性透视<span className="term-en">Linear Perspective</span></span>找出视平线。格子顶向远处一排排收窄，最容易画错的是间隔。先定最近和最远的一排，再分中间几排。
         </p>
 
-        <h3 className="lesson-subsection-title">6.2 解剖学革命——身体的知识化</h3>
+        <h3 className="lesson-subsection-title">6.2 转身的人物</h3>
 
         <p className="lesson-paragraph">
-          文艺复兴艺术家对<span className="term">人体解剖学<span className="term-en">Anatomy</span></span>
-          的研究达到了空前的深度。列奥纳多·达·芬奇亲自解剖了至少30具尸体，
-          绘制了大量精确到令现代医生惊叹的解剖学图稿。米开朗基罗对肌肉结构和运动力学的理解
-          使他能够创造出前所未有的动态人体。这种将<b>科学观察融入艺术实践</b>的做法，
-          从根本上改变了人物画的标准——此后，任何严肃的画家都必须懂得
-          骨骼、肌肉和关节如何工作。
+          临一段手臂，先摸摸自己的肘关节。屈伸时，外侧有一处始终摸得到的骨点，内侧却会折出皱褶。学一点<span className="term">解剖<span className="term-en">Anatomy</span></span>，下笔时就知道哪些地方该交代清楚。
         </p>
 
-        <h3 className="lesson-subsection-title">6.3 油画革命——色彩的解放</h3>
+        <h3 className="lesson-subsection-title">6.3 油彩的薄与厚</h3>
 
         <p className="lesson-paragraph">
-          从凡·艾克到威尼斯画派（提香、乔尔乔内），
-          <span className="term">油画<span className="term-en">Oil Painting</span></span>
-          技法的成熟极大地扩展了画家的表现能力。相比于快速干燥、不易修改的蛋彩画和湿壁画，
-          油画的慢干特性允许画家反复修改、逐层叠加，创造出前所未有的<b>色彩深度、
-          光影微妙度和质感真实感</b>。到16世纪中叶，油画已经取代蛋彩成为欧洲绘画的
-          主流媒介——这一主导地位一直持续到今天。
+          在<span className="term">油画<span className="term-en">Oil Painting</span></span>里，织物暗处的深红和折角处的一小笔亮色，可以用不同厚薄的颜料来画。把凡·艾克的衣褶和提香的衣褶放在一起看，哪一处能看见笔走过的痕迹？
         </p>
 
-        <h3 className="lesson-subsection-title">6.4 艺术家身份的诞生</h3>
+        <h3 className="lesson-subsection-title">6.4 谁留下了画家的名字</h3>
 
         <p className="lesson-paragraph">
-          在中世纪，画家和雕塑家被视为<b>手艺人</b>（artisan），与石匠、木匠属于同一行会。
-          他们通常匿名工作，不在作品上签名，也不被认为从事"智力劳动"。文艺复兴彻底改变了
-          这一状况。画家和雕塑家被重新定义为
-          <span className="term">自由艺术<span className="term-en">Liberal Arts</span></span>
-          的实践者——他们的工作需要深厚的知识（数学、解剖学、光学、哲学），
-          与诗人和哲学家平起平坐。列奥纳多写道："绘画是一门科学。"
-          米开朗基罗和拉斐尔被教皇以"神圣"相称——艺术家从匿名的工匠上升为
-          <b>受尊敬的个人天才</b>，这一身份认同延续至今。
+          一幅祭坛画往往由作坊里好几个人合作完成。今天我们多半只记得一位画家的名字。签名、委托文书和后来写成的传记，各自留下了哪些人的工作？
         </p>
 
         <div className="lesson-info-box">
           <p>
-            <b>瓦萨里的关键角色：</b>乔尔乔·瓦萨里（Giorgio Vasari）于1550年出版的
-            《艺苑名人传》（Le Vite de' più eccellenti pittori, scultori, e architettori）
-            是西方美术史上第一部系统性的艺术家传记集。他将从契马布埃到米开朗基罗的
-            艺术发展描述为一个不断进步的历程——从"笨拙的中世纪"到"辉煌的文艺复兴"。
-            虽然这种线性进步论后来受到了质疑，但瓦萨里确立了一个至关重要的观念：
-            <b>艺术有历史，值得被记录和研究</b>——他因此被称为"艺术史之父"。
+            乔尔乔·瓦萨里（Giorgio Vasari）在 1550 年出版的《艺苑名人传》（Le Vite）中，把许多画家、雕塑家和建筑师的生平串在一起。他欣赏米开朗基罗，也常把前人写成一步步向这位后辈靠近。读这部书时，记得把传记中的记载与作者的品评分开。
           </p>
         </div>
 
         <h3 className="lesson-subsection-title">6.5 从文艺复兴到矫饰主义</h3>
 
         <p className="lesson-paragraph">
-          盛期文艺复兴在达到巅峰之后，几乎立即开始了内部的瓦解。当完美已经被达·芬奇、
-          米开朗基罗和拉斐尔穷尽，下一代艺术家面临着一个令人焦虑的问题：
-          <b>还能往哪里走？</b>答案是
-          <span className="term">矫饰主义<span className="term-en">Mannerism</span></span>
-          （约1520–1600年）——一种有意偏离文艺复兴规范的风格，
-          以拉长的人体比例、反常的色彩搭配、扭曲的空间和自我指涉的优雅来标示自己的个性。
-          帕尔米贾尼诺的《长颈圣母》和蓬托尔莫的《卸下圣体》是矫饰主义最典型的代表作。
-          矫饰主义不是文艺复兴的"衰落"，而是在完美的压力下寻找新出路的创造性回应——
-          它最终将通往巴洛克时代的戏剧性爆发。
+          十六世纪的意大利，有些画家把人物的颈项、手指和躯干拉得很长。看帕尔米贾尼诺的《长颈圣母》，试着顺着肩头向下比一比身长。到了下一章，我们还会在<span className="term">矫饰主义<span className="term-en">Mannerism</span></span>作品里看到这样的比例。
         </p>
-
-        <div className="lesson-quote">
-          <p>
-            "绘画是自然一切可见事物的唯一模仿者……它是一门学问，
-            不为那些不了解自然的人所知。"
-          </p>
-          <div className="lesson-quote-source">
-            —— 列奥纳多·达·芬奇，《论绘画》（Trattato della Pittura）
-          </div>
-        </div>
 
         <div className="lesson-info-box">
           <p>
-            <b>总结：</b>从古希腊的理想化人体到庞贝壁画的空间幻觉，从拜占庭金色马赛克的
-            超越性光芒到哥特教堂中彩色玻璃的物质性光辉，从乔托的朴素革命到达·芬奇的
-            科学诗意——这两千年的艺术演变并非简单的"进步"线索，而是一连串对
-            "如何在平面上表达人类对世界的理解"这一永恒命题的不同回答。
-            文艺复兴为这些回答提供了一套强有力的工具（透视、解剖、油画），
-            但它也留下了一个新的问题——当工具已经完善，艺术的意义还能在哪里寻找？
-            这个问题将驱动此后五百年的西方艺术走过巴洛克、浪漫主义、印象派、
-            直到现代主义的漫长旅程。
+            <b>合上书之前，回看一双脚。</b>找一尊立像，再找一幅多人壁画。即使把脸遮住，仍能分出谁站得稳，谁正要迈步吗？
           </p>
         </div>
 

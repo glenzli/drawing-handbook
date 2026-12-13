@@ -16,14 +16,10 @@ export const ChinesePaintingLesson: React.FC = () => {
     <div className="lesson-container">
       <div className="lesson-content">
         <h1 className="lesson-title">中国画</h1>
-        <div className="lesson-title-en">Chinese Painting — Ink, Spirit, and the Tao of Brush</div>
+        <div className="lesson-title-en">Chinese Painting</div>
 
         <p className="lesson-paragraph">
-          中国画是世界上历史最悠久、体系最完整的绘画传统之一。它不仅仅是一种视觉艺术，更是
-          <b>哲学、文学、书法与绘画四位一体</b>的文化结晶。从新石器时代彩陶上的鱼纹与蛙纹，
-          到唐代吴道子"吴带当风"的壁画巨制，再到宋元文人画的清逸高远，中国画走过了一条与西方绘画
-          截然不同的道路——它不追求对自然的精确模仿，而追求对自然<b>精神</b>的深刻领悟与表达。
-          一支毛笔，一方砚台，一张宣纸，一锭松烟墨，便是一个完整的宇宙。
+          找一枝竹子，仔细看一组叶子从哪儿生出来，再看叶尖朝向哪里。把笔尖蘸饱墨，落笔稍按，行笔渐提，送出叶尖。画过一回再看竹子，往往会发现，方才那几片叶子画得太齐了。
         </p>
 
         <blockquote className="lesson-quote">
@@ -32,10 +28,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         </blockquote>
 
         <p className="lesson-paragraph">
-          张璪这八个字，道出了中国画最根本的创作理念：向外师法自然万物，向内汲取心灵的感悟。
-          它既不是纯粹的"写生"，也不是凭空的臆造，而是在<b>自然与心灵之间寻找共振</b>的艺术。
-          本章将从哲学基础出发，系统讲解中国画的工具、技法、分类与审美，
-          带你进入这个以"气韵生动"为最高追求的艺术世界。
+          张璪说的「造化」，眼前的一枝竹便是。叶子有正有侧，有的被遮住大半。哪几片值得落墨，哪几片可以略去，却要等你把它们放进画里才知道。
         </p>
 
         {/* ================================================================
@@ -43,27 +36,17 @@ export const ChinesePaintingLesson: React.FC = () => {
             ================================================================ */}
         <h2 className="lesson-section-title">一、中国画的哲学与美学</h2>
 
-        <h3 className="lesson-subsection-title">1.1 天人合一：宇宙观的艺术化</h3>
+        <h3 className="lesson-subsection-title">1.1 天人合一与山水画</h3>
         <p className="lesson-paragraph">
-          <span className="term">天人合一<span className="term-en">Unity of Heaven and Human</span></span>
-          是中国哲学的根本命题，也是中国画最深层的精神根基。这一观念认为，人不是自然的对立面，
-          而是自然的一部分；画家作画不是"征服"自然、"再现"自然，而是与自然<b>融为一体</b>。
-          山水画中的人物往往极小，隐于山林溪涧之间，正体现了人在天地间的谦卑位置。
+          读山水画，先找画里的人。有时过了桥，顺着一条山径，才看见树下有个行人。人画得这样小，一方面显出山的高大，一方面也给看画的人指了一条入山的路。
         </p>
         <p className="lesson-paragraph">
-          这种哲学直接决定了中国画的构图方式：不采用西方的<b>焦点透视</b>（将世界纳入人眼的框架），
-          而采用<span className="term">散点透视<span className="term-en">Shifting Viewpoint</span></span>
-          （让视点随画面移动，如同人在山水中漫步）。正是"天人合一"的思想，
-          才产生了长卷画这种独特的形式——观者展开画卷，如同亲自行走于山水之间。
+          谈到<span className="term">天人合一<span className="term-en">Unity of Heaven and Humanity</span></span>，可以回想这条山径。沿途的人怎样渡水，住在哪里？一座小桥、几间屋舍，就能把山水和人的日常起居连在一起。
         </p>
 
         <h3 className="lesson-subsection-title">1.2 写意与写实：似与不似之间</h3>
         <p className="lesson-paragraph">
-          中国画的核心美学张力在于
-          <span className="term">写意<span className="term-en">Xieyi / Freehand Expression</span></span>与
-          <span className="term">写实<span className="term-en">Realistic Representation</span></span>之间的平衡。
-          "写意"不是简单的"不像"，而是<b>越过外形，直达精神</b>。
-          齐白石有一句名言完美概括了这一理念：
+          <span className="term">写意<span className="term-en">Xieyi / Freehand Expression</span></span>常用很少的笔墨交代物象。笔数越少，越要看准。画一尾虾，虾身弓到几分、长须如何探出去，都得从观察中来。
         </p>
 
         <blockquote className="lesson-quote">
@@ -72,13 +55,10 @@ export const ChinesePaintingLesson: React.FC = () => {
         </blockquote>
 
         <p className="lesson-paragraph">
-          "似与不似之间"——这是中国画独特的审美地带。西方古典绘画追求"似"（像照片一样精确），
-          西方现代抽象画追求"不似"（完全脱离物象），而中国画自始至终坚守在这两极之间的微妙地带。
-          一只虾，寥寥数笔，透明的身体、弹跳的动态、水中的灵动——什么都"像"，
-          但你不能拿它跟真虾一一对照。这正是中国画最高明之处。
+          看齐白石的虾，试着分辨，哪几笔让你认出那是虾，哪几笔又让你看出它在水里游动？再遮住长须，看看少了什么。
         </p>
 
-        <h3 className="lesson-subsection-title">1.3 气韵生动：最高的审美标准</h3>
+        <h3 className="lesson-subsection-title">1.3 怎样看「气韵生动」</h3>
         <p className="lesson-paragraph">
           南齐谢赫在《古画品录》中提出
           <span className="term">六法<span className="term-en">Six Principles of Painting</span></span>，
@@ -97,8 +77,9 @@ export const ChinesePaintingLesson: React.FC = () => {
             <li><b>经营位置</b> — 布局构图</li>
             <li><b>传移模写</b> — 临摹学习前人作品</li>
           </ol>
-          <p>注意六法的排序：<b>气韵生动</b>居首，<b>应物象形</b>（像不像）只排第三。
-          这说明在中国画的价值体系中，精神表达远高于形象再现。</p>
+          <p>
+            把谢赫的六法放在一幅画上试试。画飞鸟，翼尖折向哪里关乎「应物象形」，那一笔的轻重疾徐关乎「骨法用笔」。合起来看，一只鸟能不能飞得起来，就说到「气韵生动」了。
+          </p>
         </div>
 
         <h3 className="lesson-subsection-title">1.4 以形写神与意境</h3>
@@ -110,19 +91,13 @@ export const ChinesePaintingLesson: React.FC = () => {
           这一观点深刻影响了后世所有画科：山水要有山水之"神"，花鸟要有花鸟之"神"。
         </p>
         <p className="lesson-paragraph">
-          在"以形写神"基础上进一步发展的是
-          <span className="term">意境<span className="term-en">Artistic Conception / Poetic Mood</span></span>的概念。
-          意境不是画面中某个具体的元素，而是整体画面所营造出的<b>精神氛围</b>——
-          它可能是"空山新雨后"的清新，可能是"大漠孤烟直"的苍茫，
-          也可能是"独钓寒江雪"的孤寂。意境的高下，最终决定了一幅中国画的品格。
+          <span className="term">意境<span className="term-en">Poetic Mood</span></span>很难从一笔一物里单独指出来。同是一条小船，靠着村口的埠头，或横在空阔的江心，画里的情味就不同。
         </p>
 
         <div className="lesson-tip-box">
           <span className="tip-label">理解要点</span>
           <p>
-            西方绘画的最高追求是<b>"真"（Truth）</b>——无论是古典写实的视觉真实，
-            还是现代主义的情感真实。而中国画的最高追求是<b>"意"（Meaning/Resonance）</b>——
-            一种超越形象的精神共鸣。理解这一根本差异，是理解中国画的钥匙。
+            把纸折成两个小框，各画一叶舟，大小不变。一张添几间屋、一排柳树，另一张只在远处点两笔淡山。拿远了看，两条船给你的感觉有什么差别？
           </p>
         </div>
 
@@ -852,16 +827,12 @@ export const ChinesePaintingLesson: React.FC = () => {
             ================================================================ */}
         <h2 className="lesson-section-title">七、三大类别 (Three Major Categories)</h2>
 
-        <h3 className="lesson-subsection-title">7.1 山水画：最高的画科</h3>
+        <h3 className="lesson-subsection-title">7.1 山水画</h3>
         <p className="lesson-paragraph">
-          <span className="term">山水画<span className="term-en">Landscape Painting / Shanshui</span></span>
-          在中国画的等级体系中被视为最高的画科——这与西方将历史画列为最高等级形成了有趣的对比。
-          西方重视的是人的故事，中国重视的是天地自然。
+          看一幅<span className="term">山水画<span className="term-en">Landscape Painting / Shanshui</span></span>，不妨先顺着水走。溪涧在哪里被石头挡住，又从哪里露出来？这些断续处，常是分出前后几层山的地方。
         </p>
         <p className="lesson-paragraph">
-          山水画不是对自然风景的"写生"，而是画家对自然的<b>精神提炼与诗意再造</b>。
-          北宋<b>郭熙</b>在《林泉高致》中提出了山水画的
-          <span className="term">三远法<span className="term-en">Three Distances</span></span>：
+          再将目光从水边移到山上。北宋郭熙论山水，讲到<span className="term">三远<span className="term-en">Three Distances</span></span>。
         </p>
         <ul className="lesson-list">
           <li>
@@ -892,7 +863,7 @@ export const ChinesePaintingLesson: React.FC = () => {
           是中国画三大画科中与自然生命最亲近的一科。
         </p>
         <p className="lesson-paragraph">
-          花鸟画的核心美学是"<b>以物喻志</b>"——每一种花卉、每一种鸟都有其象征意义：
+          花鸟画里常有借物寄意的画法。下面列出几种常见的联想，具体到一幅作品，还要看题款、时令和画里搭配的其他物象。
         </p>
         <ul className="lesson-list">
           <li><b>梅兰竹菊</b> — "四君子"，象征高洁品格。梅之傲骨、兰之幽雅、竹之气节、菊之隐逸</li>
@@ -1083,11 +1054,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         </div>
 
         <p className="lesson-paragraph">
-          <b>八大山人</b>（朱耷）是明末清初最伟大的画家之一，也是中国画史上最具个性的艺术家。
-          作为明朝宗室后裔，他在明亡后出家为僧，后又还俗，一生经历了国破家亡的巨大创痛。
-          这种痛苦转化为他画面中独特的"冷逸"气质：
-          画中的鸟常以<b>白眼向人</b>、鱼似笑非笑、石头岌岌可危地倒悬——
-          一切都带着一种<b>荒诞、孤愤而又超然</b>的意味。
+          <b>八大山人</b>（朱耷）是明朝宗室后裔，明亡后出家为僧。他画鸟，有时只把瞳仁点在眼圈的一角，留下很大一块白。用纸遮住那一点墨，再移开，鸟的神态就变了。
         </p>
         <p className="lesson-paragraph">
           在技法上，八大山人是<b>大写意</b>的极致。他的用笔极为简练——
@@ -1100,14 +1067,10 @@ export const ChinesePaintingLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">9.4 齐白石：雅俗共赏的大师</h3>
         <p className="lesson-paragraph">
-          <b>齐白石</b>（1864-1957）是中国近现代最负盛名的画家。
-          他出身湖南农家，做过木匠，27岁才正式学画，大器晚成。
-          齐白石最伟大的贡献是将中国画从文人的"象牙塔"中解放出来，
-          融入<b>民间审美</b>和<b>生活气息</b>——他画虾、画蟹、画白菜、画蚱蜢，
-          把最普通的乡村事物提升为高雅的艺术，实现了"雅俗共赏"的境界。
+          <b>齐白石</b>（1864–1957）出身湖南农家，做过木匠。他画虾蟹，也画白菜、丝瓜、蚱蜢。看他笔下的草虫，留意触须和足节用笔有多细，再和旁边一笔铺开的叶子比一比。
         </p>
         <p className="lesson-paragraph">
-          齐白石笔下的<b>虾</b>是中国画史上最著名的意象之一——
+          齐白石画<b>虾</b>，
           以淡墨画出透明的躯体，以浓墨点出眼睛和钳足，
           寥寥数笔便将虾在水中弹跳游动的灵动感表现得淋漓尽致。
           他曾说画虾"经过了十年的观察和十年的练习"，可见其用功之深。
@@ -1147,65 +1110,37 @@ export const ChinesePaintingLesson: React.FC = () => {
         {/* ================================================================
             SECTION 10 — 中西方绘画的根本差异
             ================================================================ */}
-        <h2 className="lesson-section-title">十、中西方绘画的根本差异</h2>
+        <h2 className="lesson-section-title">十、对读《富春山居图》与《最后的晚餐》</h2>
 
-        <p className="lesson-paragraph">
-          中国画与西方绘画是两个在<b>不同哲学土壤</b>中生长出来的完整艺术体系。
-          它们不是"先进"与"落后"的关系，而是<b>两种不同世界观的视觉表达</b>。
-          理解它们的根本差异，有助于我们更深刻地欣赏各自的独特之美。
-        </p>
+        <p className="lesson-paragraph">把一卷山水和一幅壁画放在一起，先问一个很实在的问题。人站在哪里看这幅画？</p>
 
-        <h3 className="lesson-subsection-title">10.1 哲学根基</h3>
+        <h3 className="lesson-subsection-title">10.1 手里的卷，墙上的画</h3>
         <p className="lesson-paragraph">
-          西方绘画植根于古希腊哲学的<b>理性主义</b>传统——
-          追求通过观察和分析来认识世界的"真相"。
-          从文艺复兴的解剖学研究到印象派的光学实验，
-          西方画家始终在用科学的方法解构视觉经验。
+          打开<a href="#chinese-art-history/fuchun">《富春山居图》</a>，只展一段。等到这段山坡快收尽了，再往前展一截。刚才还靠边的树丛，这时移到了眼前。
         </p>
         <p className="lesson-paragraph">
-          中国画则植根于<b>道家与禅宗</b>的哲学传统——
-          追求与自然的合一，强调直觉、感悟与"言外之意"。
-          中国画家不试图用画面"解释"自然，而是试图通过画面<b>"暗示"</b>自然的精神。
-          老子说"大象无形"，庄子说"得意忘形"——
-          这些哲学思想直接影响了中国画"重意轻形"的美学取向。
+          再看<a href="#perspective/supper">《最后的晚餐》</a>。长桌横在前面，两侧墙壁向里退。站在正面，能一眼看清整间屋子和桌旁的人。
         </p>
 
-        <h3 className="lesson-subsection-title">10.2 透视：焦点与游移</h3>
+        <h3 className="lesson-subsection-title">10.2 视点落在哪里</h3>
         <p className="lesson-paragraph">
-          西方绘画自文艺复兴以来建立了严格的
-          <span className="term">焦点透视<span className="term-en">Linear Perspective</span></span>
-          体系——画面上有一个（或几个）固定的灭点，所有平行线汇聚于此，
-          模拟人眼从一个固定位置观看世界的效果。这产生了强烈的空间纵深感和"画面如窗"的幻觉。
+          沿天花板和两侧墙面向深处延长几条边线，看它们靠近谁。<span className="term">线性透视<span className="term-en">Linear Perspective</span></span>在这里既交代房间的进深，也把目光引到桌子中央。
         </p>
         <p className="lesson-paragraph">
-          中国画则采用
-          <span className="term">散点透视<span className="term-en">Multiple/Shifting Viewpoint</span></span>
-          ——画面中没有固定的视点，观者的视线可以随画面自由移动。
-          一幅长卷画中，前段可能是俯视，中段变为平视，末段又转为仰视。
-          这种"移步换景"的透视方式与中国园林的设计理念异曲同工——
-          它不是固定一个点去"看"，而是"走进"画面中去"体验"。
+          换回长卷，顺着近岸走一段，又能越过水面看见对岸。说手卷有<span className="term">游移的视点<span className="term-en">Shifting Viewpoint</span></span>，可以具体指出，展到哪里，你从平望江面变成了俯看山脚。
         </p>
 
-        <h3 className="lesson-subsection-title">10.3 光影：明暗法与墨色层次</h3>
+        <h3 className="lesson-subsection-title">10.3 远近的层次</h3>
         <p className="lesson-paragraph">
-          西方绘画极其重视<b>光源</b>和<b>阴影</b>的表现——
-          从卡拉瓦乔的强烈明暗对比到伦勃朗的"荷兰光"，
-          光影是西方画家塑造立体感和戏剧性的首要手段。
+          看壁画尽头的窗。窗外的山颜色浅，轮廓也比桌边的人物软。把窗遮住，屋子还在，目光却很难再走得那么远了。
         </p>
         <p className="lesson-paragraph">
-          中国画则<b>几乎不表现固定光源</b>。画面中的山石树木没有明确的"受光面"和"背光面"，
-          取而代之的是通过<b>墨色的浓淡</b>来暗示远近和质感。
-          中国画家认为，固定光源是一个瞬间的、偶然的条件，
-          而他们要表现的是超越特定时空条件的、事物的<b>"本质"</b>面貌。
+          在长卷中找一处近树和远山相接的地方。比比两处用墨的浓淡，再看近树的枝叶有多密，远山的笔痕又隔得多开。两者一起交代了距离。
         </p>
 
-        <h3 className="lesson-subsection-title">10.4 空间：填满与留白</h3>
+        <h3 className="lesson-subsection-title">10.4 两岸之间的白</h3>
         <p className="lesson-paragraph">
-          西方油画通常<b>填满整个画面</b>——天空、地面、背景，每一寸画布都被覆盖。
-          而中国画大量使用
-          <span className="term">留白<span className="term-en">Negative Space / Liu Bai</span></span>
-          ——画面中有大片未着墨的区域，可以是天空、水面、雾气，也可以什么都不是。
-          留白不是"没画完"，而是画面中最有<b>呼吸感</b>和<b>想象空间</b>的部分。
+          沿着江岸看，白处有时宽，有时收窄。两岸都没有画满，水面的走向却很清楚。<span className="term">留白<span className="term-en">Reserved Space</span></span>的形状，是岸边那些落了墨的地方定下来的。
         </p>
 
         <blockquote className="lesson-quote">
@@ -1214,115 +1149,60 @@ export const ChinesePaintingLesson: React.FC = () => {
         </blockquote>
 
         <p className="lesson-paragraph">
-          "计白当黑"——把空白当作黑色的笔墨一样来经营、来计算。
-          留白不是被动的"没有"，而是主动的"安排"。
-          八大山人画一条鱼在纸上，周围全是空白——那空白就是水。
-          倪瓒画远山与近石之间的大片空白——那就是浩渺的太湖。
-          中国画的留白是一种<b>以虚写实</b>的高级智慧。
+          临一小段江面，先勾两岸之间那块白的外形。若江面显得局促，试着挪开一处伸进水里的坡脚，往往比在水上添几条波纹管用。
         </p>
 
-        <h3 className="lesson-subsection-title">10.5 终极目标</h3>
+        <h3 className="lesson-subsection-title">10.5 画两张小稿</h3>
         <p className="lesson-paragraph">
-          西方古典绘画的终极目标是<b>再现</b>（Representation）——
-          在二维平面上创造三维世界的幻觉，让观者"看到"一个逼真的场景。
-          西方现代绘画的目标则转向<b>表现</b>（Expression）——
-          表达画家的内在情感或观念。
+          各用半张明信片大小的纸。一张只画长桌、后窗和墙角的斜线。另一张只取长卷中的一段，涂出山的深浅，水面空着。
         </p>
         <p className="lesson-paragraph">
-          中国画的终极目标则是<b>意境</b>（Artistic Conception）——
-          在画面中营造一种超越形象的精神氛围，
-          引发观者的联想与感悟。中国画不试图让你"看到"什么，
-          而是让你"感受到"什么。一幅好的中国画，
-          应当如一首好诗——<b>言有尽而意无穷</b>。
+          把原图盖住，让旁人指指哪一处最远，再请他沿着画里的路走一走。若他在某处停住了，回到原作，看看你漏了哪一处衔接。
         </p>
 
         <div className="lesson-table-wrap">
           <table className="lesson-table">
             <thead>
               <tr>
-                <th>比较维度</th>
-                <th>中国画</th>
-                <th>西方绘画（古典）</th>
+                <th>看哪里</th>
+                <th>《富春山居图》</th>
+                <th>《最后的晚餐》</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>哲学根基</td>
-                <td>道家、禅宗——天人合一、直觉感悟</td>
-                <td>古希腊理性主义——分析、观察、再现</td>
+                <td>从近处入画</td>
+                <td>看脚下的坡岸怎样转入江湾。</td>
+                <td>看长桌两头离画边有多远。</td>
               </tr>
               <tr>
-                <td>透视方法</td>
-                <td>散点透视（移步换景、多视点）</td>
-                <td>焦点透视（单一视点、灭点）</td>
+                <td>找远处</td>
+                <td>隔江的山用了多淡的墨？</td>
+                <td>穿过后窗，还能望见什么？</td>
               </tr>
               <tr>
-                <td>光影处理</td>
-                <td>不表现固定光源，以墨色浓淡暗示层次</td>
-                <td>严格表现光源与阴影（明暗法）</td>
-              </tr>
-              <tr>
-                <td>空间处理</td>
-                <td>大量留白，以虚写实</td>
-                <td>通常填满画面，以实写实</td>
-              </tr>
-              <tr>
-                <td>色彩观</td>
-                <td>"墨分五色"，以墨为主，设色为辅</td>
-                <td>色彩是核心要素，追求丰富的色调</td>
-              </tr>
-              <tr>
-                <td>线条功能</td>
-                <td>线条是独立的艺术元素（书画同源）</td>
-                <td>线条主要用于勾勒轮廓，服务于形象</td>
-              </tr>
-              <tr>
-                <td>主要媒材</td>
-                <td>水墨、宣纸、毛笔</td>
-                <td>油画颜料、画布、硬笔/板刷</td>
-              </tr>
-              <tr>
-                <td>画面文字</td>
-                <td>诗书画印四位一体</td>
-                <td>一般不在画面上书写文字</td>
-              </tr>
-              <tr>
-                <td>最高画科</td>
-                <td>山水画（自然为尊）</td>
-                <td>历史画（人为尊）</td>
-              </tr>
-              <tr>
-                <td>终极目标</td>
-                <td>意境——言有尽而意无穷</td>
-                <td>再现——逼真的视觉幻觉</td>
+                <td>检查小稿</td>
+                <td>两岸的空隙能让水路通到远处吗？</td>
+                <td>屋顶的线和墙上的线收向同一处吗？</td>
               </tr>
             </tbody>
           </table>
         </div>
 
         <div className="lesson-warning-box">
-          <p><b>避免简单的优劣判断</b></p>
+          <p><b>比较时，先说画名</b></p>
           <p>
-            中西方绘画是在不同文化语境中发展出的不同艺术体系，
-            不存在谁"更高级"的问题。散点透视不是"不懂"焦点透视，
-            不画光影不是"不会"画光影——它们是基于不同哲学立场的<b>自觉选择</b>。
-            当代最好的艺术家往往同时汲取中西方绘画的营养，
-            如赵无极以西方抽象语言表达东方意境，吴冠中以水墨精神改造油画构图。
-            理解差异，是为了更好地理解各自的美。
+            「这幅壁画的边线向中间收拢」，可以指给别人看。若把这句话推广到所有欧洲绘画，换一幅画就未必合用。谈手卷也一样。
           </p>
         </div>
 
         {/* ================================================================
             结语
             ================================================================ */}
-        <h2 className="lesson-section-title">结语</h2>
+        <h2 className="lesson-section-title">回到一枝竹</h2>
 
         <p className="lesson-paragraph">
-          中国画的学习，从来不是一件可以速成的事。古人说"十年磨一剑"，
-          而中国画的功夫更在画外——读诗、练字、观山川、悟人生，
-          这些"非绘画"的修养最终都会融入你的每一笔每一墨。
-          齐白石衰年变法时已近六十，黄公望画《富春山居图》时年近八十——
-          在中国画的世界里，<b>时间是最好的老师</b>。
+          再看开头那枝竹。这一次先别落笔，记住一组叶子的俯仰，移开目光，凭记忆画下来。少画了哪一片，添了哪一片？
         </p>
 
         <blockquote className="lesson-quote">
@@ -1331,10 +1211,7 @@ export const ChinesePaintingLesson: React.FC = () => {
         </blockquote>
 
         <p className="lesson-paragraph">
-          执起你的毛笔，研开一池墨，铺上一张宣纸。
-          不必急于画出一幅完美的山水，先从一根线条开始——
-          感受毛笔在宣纸上的摩擦、墨色的浓淡变化、提按之间的呼吸节奏。
-          这一根线条，连接的是你与千年以来无数中国画家的<b>同一条血脉</b>。
+          对照<a href="#chinese-painting/study">墨竹的运笔示范</a>，挑一组叶重画。若叶尖发钝，试着在行笔中把笔锋提起来。若三片叶挤成一团，先看看叶与叶之间留下的白。
         </p>
 
       </div>

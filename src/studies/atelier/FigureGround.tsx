@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { DrawFirst } from './DrawFirst';
 import './atelier.css';
 
 const profile = 'M161 0 Q163 15 187 21 C205 25 214 32 220 55 Q224 72 216 80 '
@@ -15,6 +16,22 @@ export function FigureGround() {
   const [view, setView] = useState(0);
   const [trace, setTrace] = useState(false);
   return <figure className="study-plate atelier" data-study="vase" aria-label="鲁宾之壶的图底转换">
+    <header className="study-head">
+      <span className="study-kicker">正形与负形</span><h4>一条边，两个形</h4>
+      <p>看白瓶左侧的轮廓，再跟着黑色的额头、鼻尖和下巴走一遍。</p>
+      <DrawFirst id="profile" title="花瓶与侧脸共用的边" width={930} height={486}
+        task="从上边的小点画到下边的小点，只画左侧那条边。先看脸画一次，再看瓶身哪里收得最窄。"
+        subject={<svg viewBox="0 0 620 324" role="img" aria-label="两张黑色侧脸夹着白色花瓶">
+          {[0,1].map(i=><path key={i} d={profile+'H0V0Z'} transform={i?'translate(620 0) scale(-1 1)':undefined} fill="#232428"/>)}
+        </svg>}
+        anchors={<svg viewBox="0 0 620 324" aria-hidden><circle cx={161} cy={1} r={5} fill="#bd6531"/><circle cx={122} cy={323} r={5} fill="#bd6531"/></svg>}
+        checks={[
+          {label:'鼻尖',hint:'鼻尖向瓶子里伸得最远。比一比两侧鼻尖之间的空白，再看嘴唇和下巴留出的宽度。',
+            guide:<svg className="trial-rule" viewBox="0 0 620 324" aria-hidden><path d="M256 144H364" strokeDasharray="4 3"/><circle cx="258" cy="144" r="5"/></svg>},
+          {label:'轮廓',hint:'顺着青线比一比额头、鼻子和嘴唇的转折。只改一处，看看黑脸和白瓶怎样一起变。',
+            guide:<svg className="trial-rule" viewBox="0 0 620 324" aria-hidden><path d={profile}/></svg>}
+        ]}/>
+    </header>
     <svg viewBox="0 0 620 324" role="img" aria-label="白色花瓶与两张相向的侧脸共用轮廓">
       <rect width="620" height="324" fill={view===2 ? '#c7d4ce':'#fffdf8'} />
       {[false,true].map(mirror => <g key={String(mirror)} transform={mirror ? 'translate(620 0) scale(-1 1)' : undefined}>

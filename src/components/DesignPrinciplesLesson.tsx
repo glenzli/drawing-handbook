@@ -16,20 +16,11 @@ export const DesignPrinciplesLesson: React.FC = () => {
       <div className="lesson-content">
         {/* ======== Title ======== */}
         <h1 className="lesson-title">视觉设计原理</h1>
-        <div className="lesson-title-en">Visual Design Principles — The Grammar of Visual Expression</div>
+        <div className="lesson-title-en">Principles of Visual Design</div>
 
         <p className="lesson-paragraph">
-          如果说<b>线条、形状、色彩、明暗</b>是绘画的"词汇"，那么<b>设计原理</b>就是将这些词汇组织为
-          有意义"句子"的<b>语法</b>。一位画家可以拥有出色的素描技巧和敏锐的色彩感觉，但如果不理解设计原理，
-          作品往往会停留在"好看的习作"层面，无法真正打动人心。从古希腊的帕特农神庙到蒙德里安的格子画，
-          从敦煌壁画到毕加索的《格尔尼卡》——一切伟大的视觉艺术背后，都隐藏着相同的设计逻辑。
-          本章将系统讲解七大核心设计原理，帮助你从"看到什么画什么"跨越到"想表达什么就能表达什么"。
+          画一排大小相同的黑点。把中间两个挪近些，远看它们就容易凑成一对。再把其中一个点换成红色，目光还落在同一处吗？
         </p>
-
-        <blockquote className="lesson-quote">
-          <p>设计不是装饰，设计是使事物运作的方式。</p>
-          <div className="lesson-quote-source">—— 史蒂夫·乔布斯 (Steve Jobs)</div>
-        </blockquote>
 
         {/* ================================================================
             SECTION 1: 设计原理概述
@@ -38,12 +29,8 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">1.1 艺术元素与设计原理的区别</h3>
         <p className="lesson-paragraph">
-          初学者常常将<span className="term">艺术元素<span className="term-en">Elements of Art</span></span>与
-          <span className="term">设计原理<span className="term-en">Principles of Design</span></span>混为一谈，
-          但二者有本质区别。<b>艺术元素</b>是构成视觉作品的基本"原材料"——线条、形状、色彩、明度、质感、空间和形体；
-          而<b>设计原理</b>则是组织和安排这些原材料的"规则"或"策略"——节奏、对比、统一、强调、比例等等。
-          打个比方：元素是厨房里的食材（盐、糖、肉、菜），原理则是烹饪技法（炒、炖、蒸、烤）。
-          同样的食材，不同的技法会做出完全不同的菜肴。
+          画五棵树，树干的线条、树冠的形状、叶子的颜色，都是<span className="term">艺术元素<span className="term-en">Elements of Art</span></span>。
+          五棵树等距排开，像一排行道树。三棵挨紧，两棵隔远，便有了疏密。说到这些元素彼此怎样安排，就用得上节奏、对比、平衡等<span className="term">设计原理<span className="term-en">Principles of Design</span></span>。
         </p>
 
         <div className="lesson-table-wrap">
@@ -73,29 +60,15 @@ export const DesignPrinciplesLesson: React.FC = () => {
           </table>
         </div>
 
-        <h3 className="lesson-subsection-title">1.2 为什么理解设计原理能让艺术超越装饰</h3>
+        <h3 className="lesson-subsection-title">1.2 同样的花纹，怎样改变画面</h3>
         <p className="lesson-paragraph">
-          <b>装饰</b>（Decoration）的核心目的是"好看"——它关注表面的愉悦感，比如对称的花纹、和谐的配色。
-          而<b>艺术表达</b>（Expression）的核心目的是"沟通"——它要传递情感、思想、叙事或对世界的独特观察。
-          设计原理正是将装饰提升为表达的关键桥梁。当你理解了<b>节奏可以制造紧张或松弛</b>、
-          <b>对比可以引导视线</b>、<b>统一可以创造氛围</b>，你就不再是凭直觉"碰运气"，
-          而是有意识地操控画面，让观者的眼睛和心灵按照你设计的路径移动、停顿、感受。
+          画一件条纹衬衫。条纹若都平行等宽，纸面上就像铺开一块布。让条纹绕着手臂转过去，在肘弯处挤紧些，衣袖便有了体积。花纹既能装饰衣料，也能帮你画出衣料下面的形体。
         </p>
 
         <div className="lesson-info-box">
-          <p><b>核心观念</b></p>
-          <p>
-            设计原理不是僵化的教条。它们是对数千年人类视觉经验的总结与提炼。理解它们的目的不是让你
-            画画时"对着清单打勾"，而是帮助你培养一种<b>结构性的视觉直觉</b>——当你画了上千幅画之后，
-            这些原理会内化为本能，你甚至不再需要刻意思考它们。但在学习阶段，
-            明确地认识和练习每一条原理，是建立这种直觉最有效的路径。
-          </p>
+          <p><b>把两张小稿摆在一起</b></p>
+          <p>只改动一个地方，比如两根线的间距。若改了大小，又改了颜色，回头便难说清哪一笔起了作用。</p>
         </div>
-
-        <blockquote className="lesson-quote">
-          <p>学会规则像个专家，然后打破规则像个艺术家。</p>
-          <div className="lesson-quote-source">—— 巴勃罗·毕加索 (Pablo Picasso)</div>
-        </blockquote>
 
         {/* ================================================================
             SECTION 2: 节奏与韵律
@@ -161,7 +134,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">🎵 音乐类比</div>
+          <div className="tip-label">音乐类比</div>
           <p>
             把视觉节奏想象为音乐的节拍：<b>规则节奏</b>是节拍器的均匀滴答；
             <b>交替节奏</b>是华尔兹的"强-弱-弱"；<b>渐变节奏</b>是渐强（crescendo）或渐弱（diminuendo）；
@@ -336,7 +309,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
 
         <div className="lesson-warning-box">
           <p>
-            <b>⚠️ 对比的度</b>：对比越强，视觉冲击力越大，但也越容易让画面显得割裂。
+            <b>对比的度</b>：对比越强，视觉冲击力越大，但也越容易让画面显得割裂。
             一幅好画中的对比应该是<b>有层次的</b>——主对比最强（用于引导视线到焦点），
             次级对比中等（用于丰富画面），微弱对比遍布全画（用于维持统一感）。
             如果所有地方的对比都同样强烈，反而会让画面失去重点——正如一段文字全部加粗就等于没有加粗。
@@ -513,7 +486,7 @@ export const DesignPrinciplesLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 实用检查法</div>
+          <div className="tip-label">实用检查法</div>
           <p>
             完成一幅画后，尝试<b>眯起眼睛</b>看它——眯眼会过滤掉细节，只留下最基本的明暗和色块关系。
             此时，如果你的视线能清晰地被吸引到一个主要区域，说明你的焦点是成功的。
@@ -631,11 +604,9 @@ export const DesignPrinciplesLesson: React.FC = () => {
         </div>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">🎨 练习建议</div>
+          <div className="tip-label">练习建议</div>
           <p>
-            在你的下一幅画中，有意识地留出至少占画面总面积 1/4 到 1/3 的"呼吸空间"——
-            不要急于用笔墨填满每一个角落。记住：<b>留白不是偷懒，而是最高级的构图决策</b>。
-            一个精心设计的空白区域，其表现力可能超过任何精工细作的细节。
+            画一段岸和一叶舟。把舟挪近岸边，留出一片水，再把舟放到水面正中。两次留下的空白各是什么形状？哪一张显得船离岸更远？
           </p>
         </div>
 
@@ -903,39 +874,22 @@ export const DesignPrinciplesLesson: React.FC = () => {
         {/* ================================================================
             Conclusion
             ================================================================ */}
-        <h2 className="lesson-section-title">本章小结</h2>
+        <h2 className="lesson-section-title">再画一回江上的船</h2>
 
         <p className="lesson-paragraph">
-          视觉设计原理是连接"技法"与"表达"的桥梁。通过本章的学习，我们系统梳理了七个核心概念：
+          回到<a href="#design-principles/study">江面上的小舟</a>，把三分线收起来。试着画三张小稿，每张只动一处。
         </p>
 
         <ol className="lesson-list">
-          <li><b>节奏与韵律</b>：通过重复、交替、渐变和流动来创造视觉"拍子"，引导观者的眼睛在画面中移动。</li>
-          <li><b>对比</b>：利用差异（明暗、色彩、大小、质感、形状）来创造视觉兴趣、建立层次和引导视线。</li>
-          <li><b>统一与多样</b>：在整体感和变化性之间寻找平衡——统一防止混乱，多样防止单调。</li>
-          <li><b>主次关系与视觉重心</b>：通过对比、隔离和汇聚创造焦点层级，引导观者进行一场视觉旅行。</li>
-          <li><b>疏密与虚实</b>：中国画论中对空间关系的深刻思考——留白不是空无，而是充满可能性的意境空间。</li>
-          <li><b>比例与尺度</b>：从古典的理想比例到现代的刻意变形，比例是意义的载体。</li>
-          <li><b>中国画论中的构图思想</b>：谢赫六法、气韵生动、经营位置——东方美学为构图理论注入了独特的哲学维度。</li>
+          <li>只挪船。看桅杆和岸上树干的间距，找一处疏密有变化的位置。</li>
+          <li>只改船的大小。换一条大船，两岸之间的江面显得宽了还是窄了？</li>
+          <li>抹去帆上的朱色。若小舟仍很显眼，留意它和水面的明暗差别。</li>
         </ol>
 
         <div className="lesson-info-box">
-          <p><b>学以致用</b></p>
-          <p>
-            去美术馆或在线画廊中选择三幅你喜欢的画。对于每一幅画，尝试分析：
-            ① 画家使用了哪种类型的节奏？② 最强的对比发生在哪里？③ 视觉焦点在哪里，是怎么创造的？
-            ④ 哪里是"密"、哪里是"疏"？⑤ 有没有刻意的比例变形？
-            用本章学到的语言来"阅读"一幅画，你会发现自己的观看方式已经发生了根本的改变。
-          </p>
+          <p><b>对照原稿</b></p>
+          <p>把三张画并排放，退到看不清树枝的地方。先看见的是帆还是岸？若你想让帆先被看见，哪张只需再动一笔？</p>
         </div>
-
-        <blockquote className="lesson-quote">
-          <p>
-            好的构图是你看一幅画时能感受到的最强烈的东西。
-            它比色彩、比主题更先到达你的意识。
-          </p>
-          <div className="lesson-quote-source">—— 亨利·马蒂斯 (Henri Matisse)</div>
-        </blockquote>
 
       </div>
     </div>

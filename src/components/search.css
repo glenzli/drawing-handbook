@@ -7,6 +7,7 @@
 }
 .studio-header button svg { width:16px; height:16px; }
 .studio-header button.all-practice { color:var(--accent-dim); }
+.studio-header button.all-drawing { color:var(--info); }
 .studio-header button:hover { background:var(--bg-elevated); }
 .search-dialog {
   padding:0; margin:auto; width:min(680px,94vw); color:var(--text-primary); background:var(--bg-surface);
@@ -40,7 +41,8 @@
 @media(max-width:580px){
   .studio-header .open-search span { display:none; }
   .studio-header .open-search svg { width:19px; height:19px; }
-  .studio-header button.all-practice { font-size:13px; padding:6px 0; }
+  .studio-header button { font-size:13px; padding:6px 4px; min-height:38px; }
+  .studio-header button.all-practice { padding-right:0; }
   .studio-header .book-search { gap:4px; }
   .search-dialog { margin:0 auto; width:100vw; max-width:none; border:0; border-radius:0; }
   .search-panel { height:100dvh; padding-bottom:env(safe-area-inset-bottom); }
@@ -48,4 +50,9 @@
   .search-filters { padding:8px; gap:3px; justify-content:space-between; }
   .search-filters button { flex:1; font-size:13px; padding:6px 0; }
   .search-summary, .search-results a { padding-inline:14px; }
+}
+@media(max-width:370px){
+  .studio-header button:is(.all-practice,.all-drawing) svg { display:none; }
+  .studio-header .book-search { gap:2px; }
+  .studio-header h2 { font-size:18px; }
 }

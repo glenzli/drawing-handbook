@@ -48,6 +48,24 @@ for (const [make, steps] of [
   });
 }
 
+test('the leaf is placed, outlined and turned toward the light before the final veins', () => {
+  const stages = stillLife();
+  // This strip across the middle of the leaf is clear of the pear and pot.
+  const strokes = stages.map(({ marks }) => {
+    const points = [];
+    const point = (x, y) => {
+      if (x > 530 && x < 590 && y < 226) points.push(y);
+    };
+    for (const draw of marks) draw({ beginPath() {}, moveTo: point, lineTo: point, stroke() {} }, 1);
+    return points;
+  });
+  assert.ok(strokes.every((layer) => layer.length));
+  const span = (layer) => Math.max(...layer) - Math.min(...layer);
+  assert.ok(span(strokes[1]) > span(strokes[0]) + 25);
+  assert.ok(Math.min(...strokes[3]) < Math.min(...strokes[2]) - 10);
+  assert.ok(strokes[5].length < strokes[3].length);
+});
+
 test('a fractional stroke ends on the current segment', () => {
   const path = [];
   const mark = stroke(

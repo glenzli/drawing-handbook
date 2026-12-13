@@ -170,6 +170,8 @@ export function vein(t: number, f: number): Point {
   return [495 + t * 128, 201 + t * 20 - 25 * curl + f * curl * 21 + 3 * Math.sin(t * 7)];
 }
 
+export const reviewSteps = { 比例: '量比例', 椭圆: '定轮廓', 明暗: '分明暗' } as const;
+
 export function stillLife(): Stage[] {
   const random = pencilSeed(1816);
   const draft: Draw[] = [],
@@ -177,7 +179,7 @@ export function stillLife(): Stage[] {
     shade: Draw[] = [],
     values: Draw[] = [],
     finish: Draw[] = [],
-    stem: Draw[] = [];
+    detail: Draw[] = [];
   function trace(to: Draw[], path: Point[], alpha: number, width: number, noise = 0.75, ink = clay) {
     const points: Point[] = path.map(([x, y]) => [
       x + (random() - 0.5) * noise,
@@ -369,67 +371,77 @@ export function stillLife(): Stage[] {
   arc(finish, motif.center, 374, 76, 0.265, 1, 0.6, 2.2);
   arc(finish, motif.center, 75, 44, 0, 1, 0.62, 2.3);
   arc(finish, motif.center, 62, 40, 1, 2, 0.69, 1.4);
-  for (let i = 0; i < 8; i++)
-    trace(
-      stem,
-      [
-        [477, 235],
-        [484, 215],
-        [494, 203],
-        [499, 184],
-      ],
-      0.56,
-      1.35,
-      4.5,
-      dark
-    );
+  // Lay in the whole silhouette before modelling either half of the leaf.
+  // Generate its strokes last to keep the deterministic hatching on the pot.
+  const stalk: Point[] = [
+    [477, 235],
+    [485, 219],
+    [494, 201],
+    [499, 184],
+  ];
+  const leafLine = (side: number, start = 0, end = 1) =>
+    Array.from({ length: 42 }, (_, n) => vein(start + ((end - start) * n) / 41, side));
+  trace(draft, stalk, 0.42, 1.35);
+  trace(draft, [vein(0, 0), vein(0.4, 0), vein(1, 0)], 0.37, 1.2);
+  trace(shape, stalk, 0.48, 1.65, 1.3);
+  trace(shape, leafLine(0), 0.48, 1.25);
+  for (const side of [-1, 1]) trace(shape, leafLine(side), 0.46, 1.18);
+
   for (let i = 0; i < 68; i++) {
     const t = i / 68;
-    const path: Point[] = Array.from({ length: 10 }, (_, n) => vein(t + (1 - t) * n * 0.021, n / 9));
-    trace(stem, path, 0.48 + random() * 0.21, 1.72, 1.3, dark);
-    trace(
-      stem,
-      Array.from({ length: 10 }, (_, n) => vein(t + (1 - t) * n * 0.019, -n / 9)),
-      0.22 + random() * 0.22,
-      1.17
-    );
+    const hatching = (side: number) =>
+      Array.from({ length: 10 }, (_, n) => vein(t + (1 - t) * n * 0.021, (side * n) / 9));
+    trace(shade, hatching(1), 0.38 + random() * 0.17, 1.68, 1.3, dark);
+    trace(values, hatching(-1), 0.17 + random() * 0.18, 1.17);
+    if (i % 2 === 0) trace(values, hatching(1), 0.28, 1.34, 1.3, dark);
   }
-  for (const f of [-1, 0, 1])
-    trace(
-      stem,
-      Array.from({ length: 42 }, (_, n) => vein(n / 41, f)),
-      0.81,
-      1.54,
-      1,
-      dark
-    );
+  for (let i = 0; i < 6; i++) trace(finish, stalk, 0.56, 1.35, 4.5, dark);
+  trace(finish, leafLine(1, 0, 0.67), 0.64, 1.62, 1, dark);
+  // A few secondary veins leave the light edge open to the paper.
+  trace(detail, leafLine(0, 0, 0.7), 0.65, 1.38, 1, dark);
+  for (let i = 1; i < 8; i++) {
+    const t = i / 10;
+    for (const side of [1, -1]) {
+      const path = Array.from({ length: 14 }, (_, n) => {
+        const f = n / 13;
+        return vein(t + 0.18 * f, side * f * (0.38 + 0.5 * f));
+      });
+      trace(detail, path, side > 0 ? 0.58 : 0.36, 1.05, 0.44, dark);
+    }
+  }
+  trace(detail, leafLine(-1, 0.76), 0.53, 1.14);
+  trace(detail, leafLine(1, 0.87), 0.71, 1.22, 0.55, dark);
 
   return [
     {
-      name: '量比例',
-      guide: '先比瓶与梨的高度。瓶的中轴竖直，梨的中轴微斜。把两条轴和最低点标在纸上。',
+      name: reviewSteps.比例,
+      guide: '先比瓶与梨身的高度，标出中轴和底线。顺着梨梗往上，轻轻带一笔，定出叶尖的位置。',
       marks: draft,
     },
     {
-      name: '转椭圆',
-      guide: '顺着轴线画瓶口和瓶底。瓶颈收进去、瓶肩转出来。梨挡住瓶腹时，把被遮的线留轻。',
+      name: reviewSteps.椭圆,
+      guide: '瓶口、瓶底的椭圆要对准中轴。梨挡住瓶腹处用轻线。顺着叶子中间的弧线，勾出两侧叶缘。',
       marks: shape,
     },
-    { name: '分明暗', guide: '光从左上方来。先把瓶口内侧、背光面与桌上投影归到暗的一组。', marks: shade },
+    {
+      name: reviewSteps.明暗,
+      guide: '光从左上方来。把瓶口内侧、背光面和桌上投影归到暗部。叶子向下翻的那半片也在暗里。',
+      marks: shade,
+    },
     {
       name: '接灰面',
-      guide: '排线换两三个方向，顺着瓶肩转折。用更短的线画梨，保留迎光处的纸色。',
+      guide: '排线顺着瓶肩转，用短线画梨。叶片朝上的一面轻轻排一层，留些纸色。',
       marks: values,
     },
     {
       name: '压重音',
-      guide: '重色集中在瓶口、瓶底和梨的下缘。把投影画得贴住桌面，留意远处的影边比近处松。',
+      guide: '加深瓶口和两处接触桌面的暗缝。梨梗插入梨身的一端压重，靠梗的下侧叶缘也稍稍加深。',
       marks: finish,
     },
     {
-      name: '添枝叶',
-      guide: '最后看叶脉的走向，一面密、一面疏。退后几步检查主次，换一组器物再试一次。',
-      marks: stem,
+      name: '收叶脉',
+      guide: '从主脉向叶尖斜着带出几根侧脉，向外渐轻。退远看，若先看到一排线，就把亮面上的几根减淡。',
+      marks: detail,
     },
   ];
 }

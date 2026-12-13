@@ -1,7 +1,7 @@
 import { width, height } from './sheet.ts';
 import { motif } from './stillLife.ts';
 
-export const reviewSteps = { 比例: '量比例', 椭圆: '转椭圆', 明暗: '分明暗' } as const;
+export { reviewSteps } from './stillLife.ts';
 
 const [mouthY, mouthRadius] = motif.mouth;
 const [footY, footRadius] = motif.foot;

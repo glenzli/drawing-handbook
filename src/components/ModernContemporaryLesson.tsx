@@ -7,28 +7,15 @@ export const ModernContemporaryLesson: React.FC = () => {
     <div className="lesson-container">
       <div className="lesson-content">
         <h1 className="lesson-title">现代主义与当代艺术</h1>
-        <div className="lesson-title-en">Modernism &amp; Contemporary — The Radical Century of Art Revolution</div>
+        <div className="lesson-title-en">Modern and Contemporary Art</div>
 
         <p className="lesson-paragraph">
-          从1905年至今的一百二十年间，艺术经历了人类文明史上最剧烈、最多元的变革。如果说
-          从文艺复兴到印象派的五个世纪是艺术在<b>再现与表达</b>之间的缓慢钟摆，那么20世纪就是
-          钟摆被彻底打碎、碎片四散飞舞的时代。<b>野兽派</b>释放了色彩，<b>立体主义</b>解构了形体，
-          <b>抽象主义</b>抛弃了再现，<b>达达</b>嘲讽了艺术本身，<b>波普</b>消解了高低雅俗的边界，
-          而<b>观念艺术</b>最终宣告：艺术可以不再是物品，而仅仅是一个思想。
-          这一章将带你穿越这段眼花缭乱的旅程——从马蒂斯的烈焰色彩到沃霍尔的复制工厂，
-          从马列维奇的黑色方块到史密森的螺旋堤——理解每一次"破坏"背后的建设性意义。
+          把一幅人物画翻转过来，先看最大的两块颜色怎样相接。转回正面，刚才那条斜线也许成了鼻梁，旁边一片绿成了脸颊上的阴影。认出画的是谁以后，那片绿看上去还一样吗？
         </p>
-
-        <blockquote className="lesson-quote">
-          <p>每一个创造行为首先都是一个破坏行为。</p>
-          <div className="lesson-quote-source">—— 巴勃罗·毕加索 (Pablo Picasso)</div>
-        </blockquote>
 
         <div className="lesson-info-box">
           <p>
-            <b>阅读提示：</b>本章涵盖的运动数量极多，每个运动都足以写成一本专著。
-            这里提供的是一份"地图"而非"百科全书"——帮助你建立总体框架，理解各运动之间的因果逻辑。
-            建议结合上一章（印象派与后印象派）连续阅读，理解现代艺术如何从塞尚、梵高、高更的遗产中生长出来。
+            <b>初读时只选两件作品就好。</b>一件能认出题材，一件找不到熟悉的形象。都用三四根线记下来，看看哪一件更难画。
           </p>
         </div>
 
@@ -44,14 +31,10 @@ export const ModernContemporaryLesson: React.FC = () => {
           <span className="term">野兽派<span className="term-en">Fauvism</span></span>之名由此而来。
         </p>
         <p className="lesson-paragraph">
-          野兽派的核心理念极其简洁：<b>色彩不必再服从于自然的真实</b>。
-          天空可以是红色的，人脸可以是绿色的，只要色彩本身能传达情感和能量。
-          这一突破直接继承了后印象派——尤其是<b>梵高</b>的表现性色彩和<b>高更</b>的象征性用色，
-          但野兽派将其推向了更极端的境地。印象派追求的是光的"真实"色彩；
-          野兽派追求的是心灵的"真实"色彩。
+          用绿色画一张脸，放在红墙前和放在蓝窗帘前，效果很不一样。看野兽派画家的用色，可以从背景看起，再回来看这张脸。
         </p>
 
-        <h3 className="lesson-subsection-title">1.2 马蒂斯：色彩的国王</h3>
+        <h3 className="lesson-subsection-title">1.2 马蒂斯的人像与色彩</h3>
         <p className="lesson-paragraph">
           <span className="term">亨利·马蒂斯<span className="term-en">Henri Matisse</span></span>
           （1869–1954）是野兽派无可争议的领袖，也是20世纪最伟大的色彩大师之一。
@@ -120,12 +103,8 @@ export const ModernContemporaryLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 理解要点</div>
-          <p>
-            野兽派的革命性不在于"画得乱"，而在于确立了一个原则：<b>色彩是自主的表现手段</b>，
-            不必模仿自然。这个原则一旦确立，就为后续所有抽象艺术打开了大门。
-            野兽派本身是短暂的（仅约三年），但其遗产是永久的。
-          </p>
+          <div className="tip-label">理解要点</div>
+          <p>临摹一个局部，把人物脸上的颜色改成接近肤色的褐黄，背景一笔不动。再看原来的画，哪里的对比变弱了？</p>
         </div>
 
         {/* ==================== 2. 立体主义 ==================== */}
@@ -133,12 +112,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">2.1 从塞尚到立体主义</h3>
         <p className="lesson-paragraph">
-          如果野兽派解放了色彩，那么<span className="term">立体主义<span className="term-en">Cubism</span></span>
-          则解构了形体。这是20世纪最具革命性的艺术运动，它彻底颠覆了自文艺复兴以来统治西方绘画
-          五百年的<b>单点透视</b>法则。立体主义的基因可以直接追溯到
-          <b>保罗·塞尚</b>（Paul Cézanne）。塞尚曾说"要用圆柱、球体、锥体来处理自然"——
-          他将自然形态简化为几何结构，并在同一幅画中采用微妙的多重视角。
-          毕加索和布拉克从这一遗产出发，将其推向了逻辑的极端。
+          在<span className="term">立体主义<span className="term-en">Cubism</span></span>静物里，瓶子有时只剩半个瓶口和一段侧边。把两处连起来试试，画里还有哪些碎片能拼回到瓶子上？
         </p>
 
         <h3 className="lesson-subsection-title">2.2 《亚维农少女》：现代艺术的"大爆炸"</h3>
@@ -252,7 +226,7 @@ export const ModernContemporaryLesson: React.FC = () => {
             <div className="artwork-title">呐喊 (The Scream)</div>
             <div className="artwork-meta">爱德华·蒙克 · 1893 · 纸板上油彩、蛋彩与粉彩 · 奥斯陆国家美术馆</div>
             <div className="artwork-description">
-              现代焦虑的终极图腾。蒙克将内心的恐惧投射到整个风景中——天空的血色波纹、
+              从人物向外看，脸的轮廓在风景中也能找到。天空的血色波纹、
               峡湾的扭曲倒影与中央那个骷髅般的人物融为一体。这不是一个人在尖叫，
               而是整个宇宙在尖叫。蒙克创造了四个版本，此为1893年的蛋彩-油画版。
             </div>
@@ -298,13 +272,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">4.1 哲学的飞跃：没有对象的艺术</h3>
         <p className="lesson-paragraph">
-          <span className="term">抽象艺术<span className="term-en">Abstract Art</span></span>
-          的诞生是20世纪艺术史上最根本的事件之一。从洞穴壁画到印象派，
-          三万年的绘画史始终以"再现可见世界"为基本前提——即使是最自由的画家，
-          画面中也总有可辨认的物体。抽象主义彻底切断了这条脐带：
-          <b>一幅画可以不描绘任何东西</b>，仅凭线条、色彩、形状和肌理本身来表达意义。
-          这不仅是一种风格的变化，更是一种<b>本体论层面的转变</b>——
-          艺术的本质从"再现"转向了"存在"。
+          看一幅<span className="term">抽象画<span className="term-en">Abstract Art</span></span>，从一条看得最清楚的线开始。在<a href="#modern-contemporary/study">康定斯基的画</a>里沿线走一遍，记下它经过哪些颜色，在哪里与另一条线相遇。
         </p>
 
         <h3 className="lesson-subsection-title">4.2 康定斯基：抽象的先知</h3>
@@ -501,7 +469,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         </div>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 达达 vs 超现实主义</div>
+          <div className="tip-label">达达 vs 超现实主义</div>
           <p>
             达达是<b>否定性的</b>——它要摧毁一切，包括艺术本身；超现实主义是<b>肯定性的</b>——
             它要建设新的创作方法论，开拓无意识的领域。达达说"不"，超现实主义说"是，但在梦里"。
@@ -514,11 +482,7 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">6.1 艺术之都从巴黎到纽约</h3>
         <p className="lesson-paragraph">
-          第二次世界大战彻底改变了全球艺术的权力地图。大量欧洲前卫艺术家
-          ——蒙德里安、恩斯特、达利、布勒东等——流亡美国，将现代主义的种子带到了纽约。
-          战后的美国凭借强大的经济实力和文化自信，催生了第一个真正的<b>美国本土前卫运动</b>：
-          <span className="term">抽象表现主义<span className="term-en">Abstract Expressionism</span></span>
-          ，也被称为"纽约画派"（New York School）。从此，世界艺术的中心从巴黎转移到了纽约。
+          第二次世界大战期间，一些欧洲艺术家移居美国，蒙德里安、恩斯特等人曾在纽约工作。画廊、展览和艺术家之间的来往，让纽约的年轻画家有机会近距离接触不同的抽象绘画和超现实主义作品。
         </p>
         <p className="lesson-paragraph">
           抽象表现主义不是一种统一的风格，而是一群在纽约活动的画家共享的某些<b>态度</b>：
@@ -756,31 +720,18 @@ export const ModernContemporaryLesson: React.FC = () => {
           探索了运动影像作为艺术媒介的独特可能性。
         </p>
 
-        <h3 className="lesson-subsection-title">8.5 数字艺术与AI艺术：最新的前沿</h3>
+        <h3 className="lesson-subsection-title">8.5 数字艺术与生成图像</h3>
         <p className="lesson-paragraph">
-          进入21世纪，数字技术正在从根本上改变艺术的创作和传播方式。
-          <span className="term">数字艺术<span className="term-en">Digital Art</span></span>
-          涵盖了从计算机生成图像、交互装置到虚拟现实体验的广阔领域。
-          <b>拉斐尔·罗扎诺-海默</b>（Rafael Lozano-Hemmer）的交互装置让观众的身体动作
-          控制建筑表面的光影；<b>teamLab</b>团队创造了沉浸式的数字花海和瀑布。
+          看<span className="term">数字艺术<span className="term-en">Digital Art</span></span>，要留意作品怎样随时间变化。拉斐尔·罗扎诺-海默（Rafael Lozano-Hemmer）的一些装置把观众的动作变成建筑上的光影。若只看一张展览照片，便错过了动作与影子一来一往的过程。
         </p>
         <p className="lesson-paragraph">
-          最近几年，<span className="term">AI艺术<span className="term-en">AI Art</span></span>
-          成为最具争议的前沿。2018年，由AI生成的肖像画《埃德蒙·德·贝拉米》
-          在佳士得拍卖行以43万美元成交。生成式AI工具使得任何人都能通过文字描述创造图像——
-          这再次提出了杜尚在一百年前提出的问题：<b>创造力的本质是什么？
-          艺术家的角色是什么？</b>是手工技巧？是审美判断？还是概念的选择？
-          这些问题在AI时代获得了前所未有的紧迫性。
+          讨论<span className="term">AI 艺术<span className="term-en">AI Art</span></span>时，可以从一件作品怎样做成说起。以《埃德蒙·德·贝拉米》为例，图像怎样生成，哪一张被挑出来，最后怎样装裱展出，是几个不同的问题。单看成品很难分辨这些环节，需要查阅作者的制作记录。
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 "艺术向何处去？"</div>
+          <div className="tip-label">写一则看展笔记</div>
           <p>
-            回顾120年的现代与当代艺术史，一个清晰的趋势是：<b>艺术的边界不断扩展</b>——
-            从画布到装置，从物体到观念，从画廊到荒野，从手工到数字。
-            每一次扩展都伴随着"这还是艺术吗？"的质疑，而历史的回答似乎总是：是的，这也是艺术。
-            在AI时代，这个问题再次被尖锐地提出。也许更有意义的问题不是"这是不是艺术"，
-            而是"这件作品给人类带来了什么样的体验和思考"。
+            挑一件互动作品，给一位没到过现场的朋友写三句话。写下你走进展厅时看见什么，做了什么，周围又发生了什么变化。若只给他看一张照片，他会漏掉哪一步？
           </p>
         </div>
 
@@ -788,8 +739,7 @@ export const ModernContemporaryLesson: React.FC = () => {
         <h2 className="lesson-section-title">九、现代艺术运动总览表</h2>
 
         <p className="lesson-paragraph">
-          下表汇总了本章涵盖的所有主要现代艺术运动，帮助你建立清晰的时间线和比较框架。
-          注意，许多运动在时间上是重叠的——20世纪的艺术不是线性接力，而是多声部的合唱。
+          年代一栏只标出大致的活跃时期。把起止时间重叠的几行连起来看，会发现同一座城市里也可能有几群画家同时在做很不同的事。
         </p>
 
         <div className="lesson-table-wrap">
@@ -901,22 +851,9 @@ export const ModernContemporaryLesson: React.FC = () => {
 
         <div className="lesson-info-box">
           <p>
-            <b>一条红线：</b>纵观这张表，你会发现一条贯穿整个20世纪的红线——
-            <b>不断追问"什么是艺术"</b>。每一个运动都在重新定义艺术的边界：
-            野兽派说色彩可以不忠于自然，立体主义说形体可以被打碎，
-            抽象主义说画面可以不描绘任何东西，达达说任何东西都可以是艺术，
-            观念艺术说艺术可以仅仅是一个想法。这种持续的自我质疑和边界扩展，
-            正是现代艺术最根本的特征——也是它至今仍充满活力的原因。
+            <b>回到开头的两张小稿。</b>用手遮住画名，请旁人从本章的图版里找出原作。他若一眼认出来，是凭哪处细节，还是凭整张画的疏密？
           </p>
         </div>
-
-        <blockquote className="lesson-quote">
-          <p>
-            伟大的艺术家不是做别人做过的事的人，也不是做别人做不到的事的人，
-            而是做别人没有想到要做的事的人。
-          </p>
-          <div className="lesson-quote-source">—— 阿梅迪奥·莫迪利亚尼 (Amedeo Modigliani)</div>
-        </blockquote>
 
       </div>
     </div>

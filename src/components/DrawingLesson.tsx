@@ -17,27 +17,19 @@ export const DrawingLesson: React.FC = () => {
       <div className="lesson-content">
         {/* ===== Title ===== */}
         <h1 className="lesson-title">素描</h1>
-        <div className="lesson-title-en">Drawing &amp; Sketching — The Foundation of All Visual Arts</div>
+        <div className="lesson-title-en">Drawing and Sketching</div>
 
         {/* ================================================================
             SECTION 1 — 素描的定义与地位
             ================================================================ */}
-        <h2 className="lesson-section-title">一、素描的定义与地位</h2>
+        <h2 className="lesson-section-title">一、素描能记下什么</h2>
 
         <p className="lesson-paragraph">
-          <span className="term">素描<span className="term-en">Drawing</span></span>，
-          是一切造型艺术的基础。从最广义的角度看，素描是指以单色（或极少的颜色）在二维平面上
-          通过线条、明暗和质感来再现三维形体的艺术实践。无论你最终选择油画、水彩、雕塑还是数字艺术，
-          素描能力都是你最核心的<b>视觉思维工具</b>。
+          桌上放着一只陶瓶。你可以用两三根线记下瓶口的宽窄，也可以花一个下午，把瓶身从亮转暗的那一段慢慢画足。这两张画都叫<span className="term">素描<span className="term-en">Drawing</span></span>。本章主要用铅笔、炭笔和红粉笔，练习用线和调子交代形体。
         </p>
 
         <p className="lesson-paragraph">
-          在意大利文艺复兴时期，一个关键词主宰了所有艺术家的工作室——
-          <span className="term">disegno<span className="term-en">设计/素描</span></span>。
-          这个词同时意味着"图画"和"设计/构思"，它将动手描绘与智性构思合为一体。
-          佛罗伦萨学派认为 <em>disegno</em> 是绘画、雕塑和建筑这三种艺术的共同父亲（<em>padre delle tre arti</em>）。
-          瓦萨里在《艺苑名人传》中更是将其提升到了近乎神圣的地位：素描不仅是手上的技巧，
-          更是心灵对自然法则的领悟。
+          意大利语 <em>disegno</em> 既有图画的意思，也有构思、设计的意思。在文艺复兴时期的画室里，画家可以在一张纸上反复试几种手势，再决定人物的手搁在哪里。
         </p>
 
         <blockquote className="lesson-quote">
@@ -45,12 +37,7 @@ export const DrawingLesson: React.FC = () => {
           <div className="lesson-quote-source">—— 让-奥古斯特-多米尼克·安格尔（Jean-Auguste-Dominique Ingres）</div>
         </blockquote>
 
-        <p className="lesson-paragraph">
-          安格尔的这句名言揭示了素描最本质的特点：它不容伪装。在色彩中，你可以用瑰丽的调子掩盖造型上的软弱；
-          但在素描面前，每一根线条都暴露着画家对形体的<b>理解深度</b>、对比例的<b>判断力</b>，
-          以及对空间的<b>感知能力</b>。素描是最直接的"思维可视化"——铅笔到纸面的距离，
-          就是思想到现实的距离。
-        </p>
+        <p className="lesson-paragraph">在习作上留着试探的轻线。新线与旧线隔开的一点距离，正好能告诉你，起初把瓶肩看宽了多少。</p>
 
         <h3 className="lesson-subsection-title">素描的类型</h3>
 
@@ -81,9 +68,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="lesson-info-box">
           <p>
-            <b>核心概念：</b>素描不仅仅是"黑白画"或"用铅笔画画"这么简单。它是一种<b>思维方式</b>——
-            通过观察、分析和简化，将复杂的三维世界转译为二维平面上的视觉语言。
-            米开朗基罗说过："一个人用脑而非用手来画画。"（Si dipinge col cervello et non con le mani.）
+            <b>试着换一支笔。</b>用铅笔尖和炭条侧面各画一次瓶身。前者适合找瓶口的转折，后者一落纸就能铺出一片暗面。
           </p>
         </div>
 
@@ -92,10 +77,7 @@ export const DrawingLesson: React.FC = () => {
             ================================================================ */}
         <h2 className="lesson-section-title">二、工具材料</h2>
 
-        <p className="lesson-paragraph">
-          工欲善其事，必先利其器。素描工具虽然看似简单——铅笔和纸——但每一种材料的特性
-          都会深刻影响最终效果。了解工具，是掌握素描的第一步。
-        </p>
+        <p className="lesson-paragraph">在同一张纸的边上，先试出一支笔能画的最轻和最重的两笔。再让它们中间多出三层灰。</p>
 
         <h3 className="lesson-subsection-title">铅笔：H-B-F 分级系统</h3>
 
@@ -196,7 +178,7 @@ export const DrawingLesson: React.FC = () => {
         </div>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 实用建议</div>
+          <div className="tip-label">实用建议</div>
           <p>
             初学者不必一次性购买全套铅笔。建议先备齐 <b>2H、HB、2B、4B、6B</b> 五支，
             即可覆盖从精细线条到浓重暗部的全部需求。随着经验增长，再根据自己的习惯扩充。
@@ -287,7 +269,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="lesson-warning-box">
           <p>
-            <b>⚠ 注意：</b>使用定画液时务必在通风良好的环境中操作，保持30厘米以上的喷涂距离，
+            <b>注意：</b>使用定画液时务必在通风良好的环境中操作，保持30厘米以上的喷涂距离，
             薄薄多层地喷涂。单次喷涂过厚会导致作品颜色变深、纸面泛黄。
             柳枝炭作品尤其需要定画液保护，否则稍一触碰就会模糊。
           </p>
@@ -335,7 +317,7 @@ export const DrawingLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 交叉排线的角度控制</div>
+          <div className="tip-label">交叉排线的角度控制</div>
           <p>
             第二层线条与第一层的交叉角度通常在 <b>30°–60°</b> 之间效果最好。
             如果两层线条接近垂直（90°），会产生生硬的"网格"感；如果角度太小（接近平行），
@@ -503,12 +485,9 @@ export const DrawingLesson: React.FC = () => {
         </div>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 练习方法</div>
+          <div className="tip-label">练习方法</div>
           <p>
-            从身边的日常物品开始练习结构素描：一个苹果是球体，一个杯子是圆柱体，
-            一本书是长方体。先用极轻的线条画出几何体的"骨架"，标注中心线和对称轴，
-            然后在几何体的基础上逐步修正为物体的真实轮廓。<b>每天坚持练习10-15分钟</b>，
-            一个月后你会发现自己对形体的理解有质的飞跃。
+            画苹果，先轻轻画一个球，再比对轮廓。哪一侧比球鼓？果梗周围往里凹了多少？留下几段起稿线，回头就能看见自己改过的地方。
           </p>
         </div>
 
@@ -579,7 +558,7 @@ export const DrawingLesson: React.FC = () => {
 
         <div className="lesson-warning-box">
           <p>
-            <b>⚠ 常见错误——过早过深：</b>初学者最常犯的错误是在素描早期就把暗部画到最深，
+            <b>常见错误——过早过深：</b>初学者最常犯的错误是在素描早期就把暗部画到最深，
             导致后期无法在此基础上进一步区分明暗层次。记住，铅笔素描的最大暗度是有限的——
             如果你在中间调就用尽了最暗的色调，那么暗面和投影就无处可去了。
             始终给最深的黑色"留余量"，确保画面具有完整的色调阶梯。
@@ -590,7 +569,7 @@ export const DrawingLesson: React.FC = () => {
         <p className="lesson-paragraph">
           摆一只瓶子和一个梨，让梨挡住一部分瓶身。也可以用下图做写生对象。
           伸直手臂，竖起铅笔，让笔尖对着瓶口，用拇指在笔杆上标出瓶底的位置。
-          保持手臂伸直，把这段距离的一半移到梨旁边比一比。先轻轻起稿，再看示范。
+          保持手臂伸直，把这段距离的一半移到梨旁边比一比。量梨身时别把梗和叶子算进去，起稿时却要把叶尖也定下来，看看右边还留了多少空。
         </p>
         <ProcessPlate kind="still" />
         <p className="lesson-tip-box">
@@ -604,10 +583,7 @@ export const DrawingLesson: React.FC = () => {
         <h2 className="lesson-section-title">六、石膏像写生</h2>
 
         <p className="lesson-paragraph">
-          走进世界上几乎任何一所专业美术学院，你都会看到教室里排列着白色的
-          <span className="term">石膏像<span className="term-en">Plaster Cast</span></span>。
-          这种看似古老的教学方式已经延续了数百年，至今仍是学院派素描训练的核心环节。
-          为什么石膏像如此重要？
+          <span className="term">石膏像<span className="term-en">Plaster Cast</span></span>通体颜色接近，灯位又可以固定。眼窝为什么显得深，颧骨上哪一小片亮面转向了灯，都可以慢慢看。
         </p>
 
         <h3 className="lesson-subsection-title">石膏像训练的价值</h3>
@@ -674,7 +650,7 @@ export const DrawingLesson: React.FC = () => {
         </blockquote>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 石膏写生的基本步骤</div>
+          <div className="tip-label">石膏写生的基本步骤</div>
           <p>
             1. <b>定位构图</b>——确定石膏像在画面中的位置和大小比例。<br />
             2. <b>大形概括</b>——用直线切出石膏像的整体外轮廓和主要转折。<br />
@@ -737,7 +713,7 @@ export const DrawingLesson: React.FC = () => {
         </ul>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 培养日常速写习惯</div>
+          <div className="tip-label">培养日常速写习惯</div>
           <p>
             每天坚持画 <b>10-15分钟</b> 的速写，哪怕只是在通勤路上用手机查看参考图来画。
             速写不追求完美——追求的是<b>观察的频率</b>和<b>手眼协调的持续训练</b>。
@@ -760,24 +736,16 @@ export const DrawingLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">长期作业</h3>
 
         <p className="lesson-paragraph">
-          与速写相对的是<span className="term">长期作业<span className="term-en">Long Study</span></span>——
-          耗时数小时到数十小时（甚至更长）的严谨素描作品。传统学院的长期素描作业可能要求
-          学生在同一幅画上持续工作 <b>20-60个课时</b>（每课时约3小时），
-          逐步深入地刻画每一个细节。
+          一张<span className="term">长期作业<span className="term-en">Long Study</span></span>往往分几次画完。每次收笔前记下灯位、椅子和静物的位置，下一次尽量回到相同的角度。
         </p>
 
         <p className="lesson-paragraph">
-          长期作业训练的核心能力包括：<b>持续观察的耐心</b>——在数十小时中始终保持对对象的
-          新鲜感知；<b>整体把控力</b>——在局部深入的同时不丧失对全局的统一感；
-          以及<b>精确的造型能力</b>——在大量的时间投入中将形体和光影推向极致的准确。
+          隔一天重看，先别接着画昨天的细部。把最亮、最暗的两块和实物比较，再看它们之间那片灰的宽窄。若大关系变了，先改大块。
         </p>
 
         <div className="lesson-info-box">
           <p>
-            <b>平衡之道：</b>理想的素描训练应当同时包含大量速写和适量的长期作业。
-            俄罗斯美术教育家推荐的比例大约是：<b>70% 的练习时间用于速写和短期练习，
-            30% 用于长期深入作业</b>。速写保持你的敏锐和活力，长期作业则磨练你的
-            深度和精度。两者缺一不可。
+            <b>短稿和长稿可以画同一组东西。</b>先用短稿试两个角度，挑一张画得久些。画到中途觉得琐碎，就把短稿放在旁边，找出最初吸引你的那块形状。
           </p>
         </div>
 
@@ -951,40 +919,18 @@ export const DrawingLesson: React.FC = () => {
         </blockquote>
 
         {/* --- 总结 --- */}
-        <h3 className="lesson-subsection-title">大师素描的共同启示</h3>
+        <h3 className="lesson-subsection-title">临摹时看哪一笔</h3>
 
-        <p className="lesson-paragraph">
-          纵观这些跨越五个世纪、横跨东西方的素描大师，我们可以发现几个共同的特质：
-        </p>
+        <p className="lesson-paragraph">从上面的作品里挑一小块，裁到能看清笔迹的大小。临一遍，再换一种用笔。</p>
 
         <ul className="lesson-list">
-          <li>
-            <b>持续不断的练习</b>——达·芬奇、米开朗基罗和徐悲鸿都是终身不辍的速写者，
-            每天都以素描作为思考和观察的工具。
-          </li>
-          <li>
-            <b>深入的结构理解</b>——伟大的素描不是对表面的复制，而是对内在结构的透彻把握。
-            解剖学知识和对几何形体的理解是他们共同的基石。
-          </li>
-          <li>
-            <b>个人风格的勇敢追求</b>——每位大师都在学院训练的基础上发展出了鲜明的个人语言：
-            达·芬奇的精密，米开朗基罗的力量，安格尔的优雅，珂勒惠支的激情，
-            徐悲鸿的中西融合。
-          </li>
-          <li>
-            <b>真诚的表达</b>——正如安格尔所说，素描是艺术的诚实。
-            这些大师的作品之所以动人，最终是因为其中蕴含的真诚——
-            对自然的真诚、对艺术的真诚、对人类情感的真诚。
-          </li>
+          <li>先找一处转折。轮廓线在这里断开，还是加重了？</li>
+          <li>再挑一小片排线。把笔路换个方向，看看体积有没有变化。</li>
+          <li>最后留意纸白。若把两片亮色之间的浅灰擦掉，两个面还分得开吗？</li>
         </ul>
 
         <div className="lesson-info-box">
-          <p>
-            <b>学习建议：</b>选择一位你最欣赏的素描大师，收集并临摹他/她的作品。
-            临摹不是机械地复制，而是通过亲手重走大师的笔迹来理解其<b>思考方式</b>——
-            他为什么在这里用轮廓排线？她为什么在那里加重压力？
-            每一个笔触背后都有一个选择，而理解这些选择，就是你成长的开始。
-          </p>
+          <p>把原作、临本和改过的稿子叠起来轮流看。哪一处形体塌下去了？找到原作中撑住它的那一笔，再试一次。</p>
         </div>
 
       </div>

@@ -9,7 +9,7 @@ export const PerspectiveLesson: React.FC = () => {
       <div className="lesson-content">
         {/* ======== Title ======== */}
         <h1 className="lesson-title">透视原理</h1>
-        <div className="lesson-title-en">Perspective — The Geometry of Seeing</div>
+        <div className="lesson-title-en">Perspective</div>
 
         <p className="lesson-paragraph">
           把一本厚书平放在桌上，坐着看一眼，再站起来看。露出的封面多了，书脊却没有变长。
@@ -19,8 +19,7 @@ export const PerspectiveLesson: React.FC = () => {
 
         <div className="lesson-info-box">
           <p>
-            <b>先试一笔。</b>把下面的门廊看作一只大盒子。关掉辅助线，用铅笔在纸上画下屋顶和墙脚的四条长边。
-            顺着每一条边轻轻延长，猜一猜它们会在哪里相遇。打开辅助线，核对你刚才的判断。
+            <b>先试一笔。</b>把门廊看成一只盒子。选好角度，点「自己试画」，从两个小点连出墙角。先添屋檐和墙脚，最后才画视平线。留着这张稿，等看过灭点再改。
           </p>
         </div>
 

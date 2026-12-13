@@ -131,6 +131,11 @@
   .light-sliders span + span { grid-column: 3; }
   .light-sliders input { grid-column: 2; grid-row: 1; height: 36px; min-width: 0; }
 }
+@container sphere (max-width: 344px) {
+  .light-actions { gap:6px; }
+  .light-study .light-actions button { font-size:14px; padding-inline:7px; }
+  .light-actions button:last-child svg { display:none; }
+}
 @media print {
   .light-actions, .light-dial { display: none; }
 }

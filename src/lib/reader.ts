@@ -34,8 +34,24 @@ const also: Partial<Record<ChapterId, Record<string, string>>> = {
   'chinese-art-history': { fuchun: '展读《富春山居图》' },
 };
 
+const drawingRoutes = new Set([
+  'line-and-shape/vase',
+  'perspective/study',
+  'perspective/supper',
+  'light-and-shadow/study',
+  'composition-rules/study',
+  'figure-and-gesture/study',
+  'drawing/still',
+  'how-to-read/study',
+]);
+
 export const practiceLinks = chapters.flatMap(({ id }) =>
-  Object.entries({ study: studies[id], ...also[id] }).map(([section, label]) => ({ id, section, label }))
+  Object.entries({ study: studies[id], ...also[id] }).map(([section, label]) => ({
+    id,
+    section,
+    label,
+    drawFirst: drawingRoutes.has(id + '/' + section),
+  }))
 );
 
 export const featured = [

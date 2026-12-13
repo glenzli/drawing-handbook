@@ -24,7 +24,7 @@ svg.lucide { flex: none; stroke-width: 1.65; }
 .dashboard-hero > div { max-width: 410px; }
 .book-eyebrow { letter-spacing: .15em; text-transform: uppercase; font-size: 11px; font-weight: 650; color: var(--accent-dim); }
 .dashboard h1 { font: 700 clamp(32px,5.2vw,48px)/1.3 var(--font-serif); margin: 10px 0 12px; letter-spacing: .02em; }
-.dashboard-hero p { max-width: 25em; color: var(--text-secondary); font-size: 15px; line-height: 1.85; }
+.dashboard-hero p { max-width: 21em; color: var(--text-secondary); font-size: 15px; line-height: 1.85; text-wrap:balance; }
 .dashboard-hero a { width: fit-content; margin-top: 23px; padding: 8px 16px; background: var(--text-primary); color: var(--bg-root); border-radius: 6px; font-size: 14px; }
 .dashboard-hero a:hover { background: var(--accent-dim); }
 .dashboard .resume { flex-wrap: wrap; margin-top: 14px; color: var(--accent-dim); font-size: 14px; }
@@ -35,7 +35,9 @@ svg.lucide { flex: none; stroke-width: 1.65; }
 .studio-nav nav a { font-size: 14px; border: 1px solid var(--border-subtle); padding: 7px 12px 7px 7px; border-radius: 8px; gap: 12px; }
 .studio-nav img { width: 35%; aspect-ratio: 1.55; border-radius: 4px; object-fit: cover; }
 .studio-nav nav svg, .chapter-link > svg { color: var(--text-muted); margin-left: auto; }
-.studio-nav a:hover, .chapter-list article:hover { background: var(--bg-elevated); }
+.studio-nav a:is(:hover,:focus-visible), .chapter-list article:hover { background: var(--bg-elevated); }
+.studio-nav a:is(:hover,:focus-visible) { border-color:var(--border-default); }
+.studio-nav a:is(:hover,:focus-visible) svg { color:var(--accent-dim); }
 .part-section header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 10px; }
 .part-section header span { font-size: 12px; color: var(--text-muted); }
 .part-section header span:first-child { color: var(--accent-dim); font-weight: 600; }
@@ -44,7 +46,7 @@ svg.lucide { flex: none; stroke-width: 1.65; }
 .dashboard .chapter-link { gap: 15px; align-items: baseline; }
 .chapter-link > span { color: var(--text-muted); font-size: 13px; font-variant-numeric: tabular-nums; width: 24px; flex:none; }
 .chapter-link h3 { font-size: 17px; font-weight: 620; }
-.chapter-link p { font-size: 14px; color: var(--text-muted); margin-top: 4px; }
+.chapter-link p { font-size: 14px; color: var(--text-muted); margin-top: 4px; text-wrap:pretty; }
 .dashboard .practice-link { color: var(--accent-dim); font-size: 13px; width:fit-content; margin: 9px 0 0 39px; }
 .practice-link:hover, .resume:hover, .quick-study:hover { text-decoration: underline; }
 .reader-bar {
@@ -81,6 +83,8 @@ svg.lucide { flex: none; stroke-width: 1.65; }
 .lesson-title-en { font-size: .93rem; }
 .lesson-paragraph, .lesson-list li { line-height:1.95; font-size:1.045rem; }
 .lesson-content .lesson-section-title { border-color: var(--border-default); }
+.lesson-section-title, .lesson-subsection-title, .lesson-h4, .study-head h4 { text-wrap:balance; }
+.lesson-paragraph { text-wrap:pretty; }
 .lesson-container .lesson-table { line-height:1.75; }
 .lesson-quote p { font-family:var(--font-serif); }
 .lesson-info-box, .lesson-warning-box, .lesson-tip-box, .lesson-quote { border-radius:0 6px 6px 0; }
@@ -126,13 +130,15 @@ svg.lucide { flex: none; stroke-width: 1.65; }
 }
 @media(max-width:560px) {
   :root { --gutter:16px; }
-  .dashboard-hero { min-height:345px; align-items:flex-start; padding:24px 20px; }
+  .dashboard-hero { min-height:330px; align-items:flex-start; padding:21px 20px; }
   .dashboard-hero::before {
-    background:linear-gradient(var(--bg-elevated) 28%,color-mix(in srgb,var(--bg-elevated) 93%, transparent) 35%,transparent 83%),url('/images/handbook-hero.jpg') 65% bottom/auto 72% no-repeat;
+    background:linear-gradient(var(--bg-elevated) 30%,color-mix(in srgb,var(--bg-elevated) 95%,transparent) 41%,transparent 74%),url('/images/handbook-hero.jpg') right bottom/auto 63% no-repeat;
   }
   .dashboard-hero > div { max-width:100%; }
-  .dashboard-hero p { font-size:14px; max-width:24em; }
+  .dashboard-hero p { font-size:14px; max-width:21em; }
   .dashboard-hero a { margin-top:14px; }
+  .dashboard .studio-nav { margin-top:26px; }
+  .studio-nav nav { margin-top:10px; }
   .studio-nav nav a { gap:7px; padding:5px 5px 8px; font-size:13px; flex-direction:column; }
   .studio-nav img { width:100%; max-width:none; aspect-ratio:2.1; }
   .studio-nav nav svg, .reader-bar button span, .part-section header span[lang] { display:none; }

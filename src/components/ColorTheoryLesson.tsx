@@ -10,11 +10,10 @@ export const ColorTheoryLesson: React.FC = () => {
     <div className="lesson-container">
       <div className="lesson-content">
         <h1 className="lesson-title">色彩理论</h1>
-        <div className="lesson-title-en">Color Theory — The Language of Light and Pigment</div>
+        <div className="lesson-title-en">Color Theory</div>
 
         <p className="lesson-paragraph">
-          在一幅画里，白墙的背光面可能比深色屋顶的受光面还暗。写生时，先遮住物体的轮廓，
-          把墙和屋顶当作两块色纸，问自己哪一块亮、哪一块暖。<b>比较相邻的颜色</b>，是这一章的第一课。
+          窗外的白墙落在阴影里，深色屋顶晒着太阳。把两块颜色分别放到一张白纸的小孔里看，哪一块更亮？拿开纸再比一次。看颜色时，旁边的颜色也参与了判断。
         </p>
 
         <ContrastStudy />
@@ -618,8 +617,7 @@ export const ColorTheoryLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">10.3 临摹大师的色彩</h3>
         <p className="lesson-paragraph">
-          回看莫奈的《睡莲》，选水面、倒影、浮叶和花朵各一块。在纸上画一张手掌大的小稿，
-          只保留四块色，尽量接近原画的面积关系。最后再补两三笔细色，看它们改变了什么。
+          在<a href="#color-theory/monet">《睡莲》</a>里选一小片水面。把水、倒影、浮叶和花各调成一种颜色，在纸上按原画的大小关系铺开。最后只加两三笔细色。哪一笔让叶子从水里浮了起来？
         </p>
 
         <h3 className="lesson-subsection-title">10.4 观察眼前的颜色</h3>

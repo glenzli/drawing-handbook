@@ -16,49 +16,31 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
       <div className="lesson-content">
         {/* ======== Title ======== */}
         <h1 className="lesson-title">巴洛克到浪漫主义</h1>
-        <div className="lesson-title-en">Baroque to Romanticism — Three Centuries of Artistic Revolution</div>
+        <div className="lesson-title-en">From Mannerism to Realism</div>
 
         <p className="lesson-paragraph">
-          从16世纪中叶到19世纪中叶，西方艺术经历了一段波澜壮阔的演变历程。文艺复兴在达·芬奇、
-          米开朗基罗和拉斐尔手中达到了完美的巅峰——但正如任何达到极致的事物一样，接下来的问题是：
-          <b>在完美之后，艺术何去何从？</b>这个问题驱动了此后三百年间一个又一个艺术运动的交替更迭。
-          从<span className="term">矫饰主义<span className="term-en">Mannerism</span></span>对完美的刻意扭曲，
-          到<span className="term">巴洛克<span className="term-en">Baroque</span></span>的戏剧性爆发，
-          从<span className="term">洛可可<span className="term-en">Rococo</span></span>的轻盈愉悦，
-          到<span className="term">新古典主义<span className="term-en">Neoclassicism</span></span>的严肃回归，
-          再到<span className="term">浪漫主义<span className="term-en">Romanticism</span></span>对个人情感的热烈拥抱——
-          每一次转折都是对前一代的反叛，也是对艺术本质的重新追问。
+          在委拉斯开兹的《宫娥》里，前面有一条很亮的裙子，后墙上还开着一扇明亮的门。先遮住门，看看屋子变得多深。再把手挪到裙子上，留意周围几个人的脸。
         </p>
 
         <div className="lesson-info-box">
           <p>
-            <b>本章核心：</b>理解这三百年的艺术史，关键在于把握一个"钟摆"式的节奏——
-            理性与感性、秩序与自由、理想与现实之间的反复摇摆。每个运动都不是凭空出现的，
-            它既是对前一时代的回应，也植根于当时的哲学、政治与社会变革。掌握这种
-            "作用力与反作用力"的逻辑，你就掌握了阅读整部西方艺术史的钥匙。
+            <b>比较两幅画时，先找一个共同之处。</b>同样是一束斜光，照到脸上和照到地板上，带出的故事有什么不同？可从<a href="#baroque-romanticism/study">《宫娥》的两处亮光</a>开始。
           </p>
         </div>
 
         {/* ================================================================
             SECTION 1: 矫饰主义
             ================================================================ */}
-        <h2 className="lesson-section-title">一、矫饰主义——完美之后的焦虑</h2>
+        <h2 className="lesson-section-title">一、矫饰主义的人体比例</h2>
 
         <h3 className="lesson-subsection-title">1.1 何为矫饰主义？</h3>
 
         <p className="lesson-paragraph">
-          <span className="term">矫饰主义<span className="term-en">Mannerism</span></span>（约1520–1600年）
-          是文艺复兴盛期之后出现的一种艺术风格。"Mannerism"一词源自意大利语<em>maniera</em>，
-          意为"风格"或"手法"——它暗示了一种刻意的、自觉的风格化倾向。如果说文艺复兴盛期的大师们
-          追求的是<b>自然的和谐</b>，那么矫饰主义者们追求的则是<b>人工的优雅</b>。
+          <span className="term">矫饰主义<span className="term-en">Mannerism</span></span>（约 1520–1600 年）作品中常能看到拉长的人体、扭转的姿态和拥挤的空间。先仔细看一幅肖像里的手，手指的长度、弯曲的角度，和你自己的手相差多少？
         </p>
 
         <p className="lesson-paragraph">
-          矫饰主义的出现有着深刻的历史背景。1520年拉斐尔英年早逝，1527年罗马遭到神圣罗马帝国军队
-          的洗劫（<em>Sacco di Roma</em>），意大利的自信与乐观遭受了严重打击。宗教改革的风暴正在北方
-          席卷而来，天主教世界的确定性开始动摇。在这样的氛围中，文艺复兴盛期那种对世界的从容把握
-          已经难以维持——艺术家们开始用<b>拉长的人体、反常的空间、不安的色彩</b>来表达一种新的
-          精神状态。
+          这一时期的意大利经历了战争与宗教冲突，1527 年罗马遭劫，许多艺术家离开了这座城。流动的画家也把各自的画法带到新的宫廷和作坊。
         </p>
 
         <div className="lesson-tip-box">
@@ -140,10 +122,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">2.1 巴洛克的诞生</h3>
 
         <p className="lesson-paragraph">
-          <span className="term">巴洛克<span className="term-en">Baroque</span></span>（约1600–1750年）
-          是西方艺术史上最具戏剧性和感官冲击力的运动之一。"Baroque"一词可能源自葡萄牙语
-          <em>barroco</em>（形状不规则的珍珠），最初是一个贬义词，暗示这种风格过于繁复、
-          夸张。但正是这种"过度"成就了巴洛克的伟大——它要让你<b>感受</b>，而不仅仅是观看。
+          <span className="term">巴洛克<span className="term-en">Baroque</span></span>（约 1600–1750 年）涵盖了很不一样的作品。有些画面上，人物的手臂几乎伸到观众眼前。另一些只在昏暗的屋子里留下一小片亮光，把你引到桌旁。
         </p>
 
         <p className="lesson-paragraph">
@@ -157,12 +136,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
 
         <div className="lesson-info-box">
           <p>
-            <b>巴洛克的核心特征：</b>
-            ① 强烈的<b>明暗对比</b>（<em>chiaroscuro</em>）和戏剧性的光线效果；
-            ② <b>动态构图</b>——对角线、螺旋线取代了文艺复兴的稳定三角形；
-            ③ <b>感官的丰富性</b>——肌肤的质感、织物的光泽、水果的饱满；
-            ④ <b>情感的直接性</b>——人物的痛苦、狂喜和虔诚被毫不保留地呈现；
-            ⑤ <b>空间的流动</b>——绘画、雕塑和建筑融为一体，创造沉浸式体验。
+            <b>追着光看。</b>先找最亮的地方，再顺着人物的手势找下一处亮面。若把这几处连起来，画中正在发生的事能看得更明白吗？
           </p>
         </div>
 
@@ -209,11 +183,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">2.3 伦勃朗——光中的灵魂</h3>
 
         <p className="lesson-paragraph">
-          如果说卡拉瓦乔的光是一把利剑，那么<b>伦勃朗·凡·莱因</b>（Rembrandt van Rijn，
-          1606–1669）的光则是一团温暖的火焰。这位荷兰黄金时代的巨匠将卡拉瓦乔的明暗法
-          发展到了更为微妙的境界——他的光线不是从外部打入的聚光灯，而仿佛从人物的灵魂内部
-          向外发散。伦勃朗的伟大在于他对<b>人性的深刻洞察</b>：在他笔下，无论是圣经人物、
-          荷兰市民还是他自己，都拥有一种令人动容的心理深度。
+          看<b>伦勃朗·凡·莱因</b>（Rembrandt van Rijn，1606–1669）的肖像，留意眼窝。额头很亮，眉骨下却沉在暗处。凑近些，暗里还藏着多少层深浅？
         </p>
 
         <div className="artwork-example">
@@ -420,10 +390,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
         <h3 className="lesson-subsection-title">3.4 洛可可的衰落</h3>
 
         <p className="lesson-paragraph">
-          洛可可的衰落并非突然发生，而是被启蒙运动的理性浪潮逐渐侵蚀。百科全书派的核心人物
-          <b>德尼·狄德罗</b>（Denis Diderot）在其著名的《沙龙评论》中猛烈抨击了布歇的绘画，
-          认为它"只有色彩和构图的技巧，没有真理和道德"。狄德罗呼唤一种服务于美德和公民责任的
-          严肃艺术——这为新古典主义的到来铺平了道路。
+          十八世纪法国的沙龙评论里，狄德罗曾批评布歇的题材和画法，对夏尔丹笔下的日常生活却颇为赞赏。把两人的作品并排看，便能明白，当时的观众对什么值得入画也有分歧。
         </p>
 
         <div className="lesson-warning-box">
@@ -555,12 +522,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
         </p>
 
         <p className="lesson-paragraph">
-          浪漫主义不仅是一种艺术运动，更是一种全面的文化态度——它同时席卷了文学（雨果、拜伦、雪莱）、
-          音乐（贝多芬、肖邦、舒伯特）和哲学（谢林、黑格尔）。其核心概念是
-          <span className="term">崇高<span className="term-en">Sublime</span></span>——
-          面对超出人类控制的力量（风暴、深渊、无穷的星空）时产生的那种混合了恐惧与敬畏的
-          强烈情感。崇高是美的对立面：美令人愉悦，崇高令人震撼；美是有限的和谐，
-          崇高是无限的压倒。
+          读浪漫主义时期的艺术，可以从一位背朝我们的看风景的人入手。他站得离我们很近，面前的山海却伸得很远。画里为什么还要留着这个人？
         </p>
 
         <h3 className="lesson-subsection-title">5.2 德拉克洛瓦——色彩的解放</h3>
@@ -898,36 +860,26 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
         {/* ================================================================
             SECTION 7: 时代精神与艺术演变
             ================================================================ */}
-        <h2 className="lesson-section-title">七、时代精神与艺术演变——三百年的钟摆</h2>
+        <h2 className="lesson-section-title">七、把同时代的画放在一起看</h2>
 
-        <h3 className="lesson-subsection-title">7.1 反叛的逻辑</h3>
-
-        <p className="lesson-paragraph">
-          回顾这三百年的艺术史，一个清晰的模式浮现出来：<b>每一个运动都是对前一个运动的反叛</b>。
-          矫饰主义反叛文艺复兴的完美均衡；巴洛克将矫饰主义的不安转化为宏大的戏剧性；
-          洛可可将巴洛克的沉重转化为轻盈的愉悦；新古典主义以理性的严肃回击洛可可的轻浮；
-          浪漫主义以情感的激烈回击新古典主义的冰冷；写实主义则以现实的平凡回击浪漫主义的幻想。
-        </p>
+        <h3 className="lesson-subsection-title">7.1 同一间屋子里的光</h3>
 
         <p className="lesson-paragraph">
-          这个钟摆运动可以被概括为几对核心张力的反复交替：
+          十七世纪，维米尔画过光从侧窗照进来的屋子，委拉斯开兹也画过。两处室内都有明暗的层次，但桌边一人的安静和满屋人物彼此照应的情景很不相同。
         </p>
+
+        <p className="lesson-paragraph">并排看两幅室内画，可以从这几处下手。</p>
 
         <ul className="lesson-list">
-          <li><b>理性 ↔ 感性</b>：新古典主义（理性）→ 浪漫主义（感性）→ 写实主义（理性的另一种形式——实证）</li>
-          <li><b>理想 ↔ 现实</b>：巴洛克（理想化的戏剧）→ 洛可可（理想化的享乐）→ 新古典主义（理想化的美德）→ 写实主义（直面现实）</li>
-          <li><b>线条 ↔ 色彩</b>：新古典主义/安格尔（线条）→ 浪漫主义/德拉克洛瓦（色彩）→ 印象派将进一步解放色彩</li>
-          <li><b>宏大 ↔ 日常</b>：巴洛克的宏大叙事 → 维米尔的日常诗意 → 新古典主义的英雄史诗 → 写实主义的日常现实</li>
+          <li>窗在哪里？若窗在画外，从哪一处投影能猜出它的方向？</li>
+          <li>光照到几个人？哪张脸几乎全在暗处？</li>
+          <li>前景挡住了多少地面？能从哪里一直望到后墙？</li>
         </ul>
 
-        <h3 className="lesson-subsection-title">7.2 艺术是社会的镜子</h3>
+        <h3 className="lesson-subsection-title">7.2 画给谁看</h3>
 
         <p className="lesson-paragraph">
-          这些风格的更替并非纯粹的美学游戏——它们深深植根于社会、政治和哲学的变革之中。
-          巴洛克与反宗教改革和绝对君主制相伴；洛可可反映了旧制度末期贵族的享乐主义；
-          新古典主义与启蒙运动和法国大革命同步；浪漫主义是工业革命时代对机器文明的抗议；
-          写实主义则是工人阶级兴起和实证主义哲学的艺术回响。
-          <b>理解一幅画，不仅要看它画了什么，还要问它为什么在那个时刻被画出来。</b>
+          祭坛画往往要隔着一段距离仰看，挂在家里的小画则可以走近细看。画家给人物留多大的位置，细节画到哪一步，都与悬挂的地方有关。再查查是谁请他画的，哪些人有机会站到画前。
         </p>
 
         <h3 className="lesson-subsection-title">7.3 三百年艺术运动总览</h3>
@@ -940,7 +892,7 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
                 <th>时期</th>
                 <th>核心特征</th>
                 <th>代表艺术家</th>
-                <th>反叛对象</th>
+                <th>看图时留意</th>
               </tr>
             </thead>
             <tbody>
@@ -949,75 +901,57 @@ export const BaroqueToRomanticismLesson: React.FC = () => {
                 <td>约1520–1600</td>
                 <td>拉长变形、不安色彩、复杂空间</td>
                 <td>帕尔米贾尼诺、埃尔·格列柯</td>
-                <td>文艺复兴的完美均衡</td>
+                <td>手指与颈项的长度</td>
               </tr>
               <tr>
                 <td>巴洛克</td>
                 <td>约1600–1750</td>
                 <td>戏剧性光影、运动感、情感强度</td>
                 <td>卡拉瓦乔、伦勃朗、维米尔、鲁本斯、委拉斯开兹、贝尼尼</td>
-                <td>矫饰主义的知性游戏</td>
+                <td>亮处与暗处的接续</td>
               </tr>
               <tr>
                 <td>洛可可</td>
                 <td>约1720–1780</td>
                 <td>轻盈、粉嫩、装饰性、感官愉悦</td>
                 <td>华托、布歇、弗拉戈纳尔</td>
-                <td>巴洛克的沉重与庄严</td>
+                <td>衣褶和树枝的曲线</td>
               </tr>
               <tr>
                 <td>新古典主义</td>
                 <td>约1760–1830</td>
                 <td>线条至上、古典题材、道德严肃</td>
                 <td>大卫、安格尔</td>
-                <td>洛可可的轻浮与享乐</td>
+                <td>人物轮廓与姿态</td>
               </tr>
               <tr>
                 <td>浪漫主义</td>
                 <td>约1790–1850</td>
                 <td>情感、崇高、色彩、个人表达</td>
                 <td>德拉克洛瓦、弗里德里希、透纳、席里柯、戈雅</td>
-                <td>新古典主义的理性克制</td>
+                <td>人物与景物的尺度</td>
               </tr>
               <tr>
                 <td>写实主义</td>
                 <td>约1840–1880</td>
                 <td>日常题材、社会关注、反理想化</td>
                 <td>库尔贝、米勒、杜米埃</td>
-                <td>浪漫主义的幻想逃避</td>
+                <td>日常人物占了多大画幅</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <h3 className="lesson-subsection-title">7.4 走向现代——未完的故事</h3>
+        <h3 className="lesson-subsection-title">7.4 从人物转向户外的光</h3>
 
         <p className="lesson-paragraph">
-          到19世纪中叶，写实主义将艺术带回了对日常现实的直接面对。但下一个问题已经在酝酿：
-          如果绘画的目的是忠实地再现眼前的世界，那么刚刚发明的<b>照相术</b>（1839年）
-          不是能够做得更好吗？这个挑战将推动艺术走上一条全新的道路——
-          从<span className="term">印象派<span className="term-en">Impressionism</span></span>
-          开始，艺术将不再以"再现"为最高目标，而是探索色彩、光线、形式和观看本身的
-          无穷可能。这将是下一章的故事。
+          在米勒的《拾穗者》里，先看弯腰的人，再看她们身后，田野和远处的麦垛比衣裙亮多少。若只画这一片田野，云影移过来，哪些颜色要重新调？
         </p>
 
         <div className="lesson-info-box">
           <p>
-            <b>章末思考：</b>在这三百年间，从矫饰主义到写实主义，艺术经历了一个巨大的循环。
-            它从文艺复兴的完美出发，经过各种变形、爆发、收缩和转向，最终在写实主义中
-            回到了对"眼前所见"的忠实——但此时的"忠实"已经与文艺复兴完全不同。
-            文艺复兴的忠实是理想化的，写实主义的忠实是社会性的。
-            这个差异暗示了一个深刻的真理：<b>我们永远无法"客观地"看世界——
-            我们总是透过自己时代的精神棱镜在观看。</b>
+            <b>做一张三色小稿。</b>选本章一幅画，只用纸白、浅灰和深灰。画完对照原图，若主角淹没在人群里，先看他身后的灰色是深了还是浅了。
           </p>
-        </div>
-
-        <div className="lesson-quote">
-          <p>
-            "每一代人都必须重新从自己的经验出发，去理解艺术的意义。
-            没有任何传统可以被不加反思地继承。"
-          </p>
-          <div className="lesson-quote-source">—— 恩斯特·贡布里希《艺术的故事》</div>
         </div>
 
       </div>

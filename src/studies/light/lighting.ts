@@ -19,6 +19,31 @@ const eyeY = Math.sin(18 * rad)
 const eyeZ = Math.cos(18 * rad)
 const radius = 1 / 6
 const centreY = 0.44
+export const sphere = { x: 500, y: 500 * centreY, r: 1000 * radius }
+
+// Project the sphere along rays from the lamp centre. On the table the
+// silhouette is an ellipse with radii 1 and 1/sin(elevation). Only its part
+// outside the visible disk belongs on the drawing.
+export function shadowEdge(light: LightSettings) {
+  const a = light.azimuth * rad, e = light.elevation * rad
+  const sin = Math.sin(a), cos = Math.cos(a)
+  let path = '', drawing = false, cropped = false
+  for (let i = 0; i <= 360; i++) {
+    const t = i * Math.PI / 180
+    const along = (Math.sin(t) - Math.cos(e)) / Math.sin(e)
+    const x = sin * along + cos * Math.cos(t)
+    const y = eyeZ + eyeY * (cos * along - sin * Math.cos(t))
+    if (x*x + y*y <= 1 + 1e-9) {
+      drawing = false
+      continue
+    }
+    const px = sphere.x + x * sphere.r, py = sphere.y + y * sphere.r
+    cropped ||= px < 0 || px > 1000 || py < 0 || py > 500
+    path += (drawing ? 'L' : 'M') + px.toFixed(2) + ' ' + py.toFixed(2)
+    drawing = true
+  }
+  return { path, cropped }
+}
 
 function direction({ azimuth, elevation }: LightSettings) {
   const cos = Math.cos(elevation * rad)

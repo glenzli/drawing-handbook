@@ -94,7 +94,7 @@ function Trunk({ pose }: { pose: Pose }) {
   </>
 }
 
-function Lines({ pose, guides }: { pose: Pose, guides: Guides }) {
+export function Lines({ pose, guides }: { pose: Pose, guides: Guides }) {
   const { shoulder, hip, notch, shoulderAngle, hipAngle, lean } = pose
   const leg = lean * (2 - Math.abs(lean))
   return <g fill="none" strokeLinecap="round">

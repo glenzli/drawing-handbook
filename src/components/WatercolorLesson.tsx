@@ -7,60 +7,36 @@ export const WatercolorLesson: React.FC = () => {
     <div className="lesson-container">
       <div className="lesson-content">
         <h1 className="lesson-title">水彩</h1>
-        <div className="lesson-title-en">Watercolor — The Art of Transparency, Water, and Light</div>
+        <div className="lesson-title-en">Watercolor</div>
 
         <p className="lesson-paragraph">
-          水彩是所有传统画种中最具<b>不可逆性</b>与<b>偶然性</b>的媒介。它的核心媒介不是颜料，而是<b>水</b>——
-          水携带色素在纸面上流动、沉积、蒸发，留下的痕迹既有画家的意图，也有自然的馈赠。
-          与油画可以层层覆盖不同，水彩的每一笔都暴露在最终画面中；与丙烯的快速固化不同，
-          水彩的干燥过程本身就是创作的一部分。正是这种<b>透明性</b>（Transparency）与<b>不可完全控制性</b>，
-          赋予了水彩独特的诗意气质——它要求画家既有精确的预判能力，又有放手让水与色自由交融的勇气。
+          在纸上刷一道清水，让它慢慢干。趁纸面还泛着光，点一笔蓝。等水光收尽，在旁边再点一笔。看这两笔的边缘，便知道画远山和屋檐该在什么时候下笔。
         </p>
-
-        <blockquote className="lesson-quote">
-          <p>水彩的秘密在于：你必须知道何时停手，让水替你完成剩下的工作。</p>
-          <div className="lesson-quote-source">—— 约翰·辛格·萨金特 (John Singer Sargent)</div>
-        </blockquote>
 
         {/* ==================== 1. 水彩的特性与魅力 ==================== */}
-        <h2 className="lesson-section-title">一、水彩的特性与魅力 (The Nature and Allure of Watercolor)</h2>
+        <h2 className="lesson-section-title">一、水彩的纸白与水痕 (Paper and Water)</h2>
 
-        <h3 className="lesson-subsection-title">1.1 透明性——水彩的灵魂</h3>
+        <h3 className="lesson-subsection-title">1.1 透明的色层</h3>
         <p className="lesson-paragraph">
-          水彩区别于其他所有画种的<b>最本质特征</b>是<span className="term">透明性<span className="term-en">Transparency</span></span>。
-          水彩颜料的色素颗粒极细，被<b>阿拉伯树胶</b>（Gum Arabic）作为粘合剂悬浮于水中。当颜料干燥后，
-          色素层极其薄透，光线可以穿透颜料层抵达纸面，再从白色纸面反射回观者的眼睛。
-          这意味着<b>水彩的"白色"来自纸面本身，而非白色颜料</b>——这是理解水彩一切技法的基石。
+          用同一支蓝色，从浓到淡画几格。越往淡处，纸的底色越显。薄涂时，一部分光穿过色层，在纸面散射，再透过色层回到眼中。颜料的<span className="term">透明性<span className="term-en">Transparency</span></span>也可以这样观察。
         </p>
         <p className="lesson-paragraph">
-          正因如此，水彩画的<b>明度最高点永远是未涂色的白纸</b>。油画家可以在暗底上堆叠白色颜料制造高光，
-          而水彩画家必须在落笔之前就<b>预先规划</b>好所有需要保留的亮部——这既是水彩最大的技术挑战，
-          也是其独特魅力的来源。一幅优秀的水彩作品，那些"呼吸"着的留白区域往往是最动人的部分。
+          画白墙时，先留出日光照到的一面，给背光面铺一点冷灰。两面挨在一起，原来空着的纸就成了亮墙。若整面墙已铺过色，想洗回同样的白，便要看颜料染纸有多深。
         </p>
 
         <div className="lesson-info-box">
-          <p><b>核心原理：光的路径</b></p>
+          <p><b>试一试自己的颜料</b></p>
           <p>
-            油画：光 → 颜料表面反射 → 眼睛（颜料本身决定色彩）<br />
-            水彩：光 → 穿透颜料层 → 白纸反射 → 再次穿透颜料层 → 眼睛（颜料层被"点亮"）<br />
-            这就是水彩拥有独特<b>内发光感</b>（Luminosity）的物理原因。每增加一层颜料，
-            光的穿透量就减少一些，色彩也就变得更沉。这就是为什么水彩不宜叠加过多层次——
-            <b>三层通常是安全上限</b>。
+            用防水墨画一条黑线，等它干透。把每种颜色横跨黑线薄涂一遍，干后看哪些遮住了线，哪些仍清楚透出。再罩一层，比一比。纸和颜料各有差别，能叠几遍，试过再定。
           </p>
         </div>
 
-        <h3 className="lesson-subsection-title">1.2 "美丽的意外"——拥抱不可预测性</h3>
+        <h3 className="lesson-subsection-title">1.2 让水带着颜色走</h3>
         <p className="lesson-paragraph">
-          水在纸面上的流动遵循物理规律——重力、表面张力、毛细作用——但这些力的微妙交互使得
-          最终效果难以100%预测。水彩画家将这种特质称为<span className="term">快乐的意外<span className="term-en">Happy Accident</span></span>。
-          颜色在湿润纸面上的自由流动会产生任何人工手段都无法复制的柔和渐变与自然肌理。
-          初学者常把这视为"失控"，而成熟的水彩画家则学会了<b>引导而非控制</b>水的流动——
-          设定好条件（纸面湿度、颜料浓度、画板倾斜角度），然后让物理法则完成创作。
+          把纸板一头垫高，刷水后在高处落色。注意颜色向下移时，底边会积起一道水珠。接下一笔时，笔尖碰到这道水珠，色块就连起来了。
         </p>
         <p className="lesson-paragraph">
-          当然，"拥抱意外"并不意味着放弃控制。恰恰相反，水彩大师对水分的掌控近乎直觉——
-          他们能精确判断纸面的湿度状态，知道在何种时机加入颜料会产生何种效果。
-          这种看似随意实则精准的控制力，需要大量的练习和对材料的深刻理解。
+          画天空，趁下缘还湿，一笔接一笔往下铺。想留一片有硬边的云，就绕开那一块干纸。若觉得时机难拿准，先在<a href="#watercolor/study">湿度与边缘</a>里看看不同的水痕。
         </p>
 
         <h3 className="lesson-subsection-title">1.3 简史：从丢勒到当代</h3>
@@ -273,7 +249,7 @@ export const WatercolorLesson: React.FC = () => {
         </div>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 限色调色板推荐</div>
+          <div className="tip-label">限色调色板推荐</div>
           <p>
             初学者不要贪多。一个<b>六色限色调色板</b>足以覆盖绝大多数题材：
           </p>
@@ -289,9 +265,7 @@ export const WatercolorLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">2.2 纸张 (Paper)</h3>
         <p className="lesson-paragraph">
-          <b>纸张是水彩画最重要的材料——比颜料更重要。</b>
-          好纸可以让学生颜料表现出色，但差纸会让专业颜料也无法发挥。
-          选纸需要关注三个核心参数：<b>纤维材质</b>、<b>克重</b>、<b>表面纹理</b>。
+          把一笔平涂分别画在两种纸上。干后再轻轻洗过一角，看看哪张纸的底色平匀，哪张容易起毛。常要洗改或反复罩染时，这个差别很要紧。
         </p>
 
         <h4 className="lesson-h4">纤维材质：棉 vs. 木浆</h4>
@@ -355,7 +329,7 @@ export const WatercolorLesson: React.FC = () => {
         </div>
 
         <div className="lesson-warning-box">
-          <p><b>⚠️ 纸张选择的常见陷阱</b></p>
+          <p><b>纸张选择的常见陷阱</b></p>
           <p>
             初学者常犯的最大错误是在劣质纸上练习然后怀疑自己的技术。木浆素描纸、打印纸绝对不能用于水彩——
             它们不耐水，颜料会浮在表面或渗透不均，水痕无法控制。哪怕是练习，也请至少使用
@@ -379,7 +353,7 @@ export const WatercolorLesson: React.FC = () => {
         </ul>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 最小画笔配置</div>
+          <div className="tip-label">最小画笔配置</div>
           <p>
             起步阶段只需三支笔：<b>大号圆头（10-14号）</b>铺色打底、<b>中号圆头（6-8号）</b>主要描绘、
             <b>小号圆头（2-4号）</b>精细细节。一支<b>排刷</b>湿纸用。随着经验积累再逐步添加特殊笔型。
@@ -395,12 +369,10 @@ export const WatercolorLesson: React.FC = () => {
         </p>
 
         {/* ==================== 3. 水分控制 ==================== */}
-        <h2 className="lesson-section-title">三、水分控制 (Water Control) — 核心中的核心</h2>
+        <h2 className="lesson-section-title">三、水分控制 (Water Control)</h2>
 
         <p className="lesson-paragraph">
-          如果说油画的核心技能是<em>色彩混合</em>，素描的核心技能是<em>观察</em>，
-          那么水彩的核心技能毫无疑问是<span className="term">水分控制<span className="term-en">Water Control</span></span>。
-          水彩中几乎所有的效果——柔和的过渡、锐利的边缘、斑驳的肌理——都取决于<b>纸面湿度</b>与<b>笔中水量</b>的相互关系。
+          练习<span className="term">水分控制<span className="term-en">Water Control</span></span>，要同时看纸和笔。纸面已经半干，笔腹却饱含清水，一笔下去就可能把原来的颜色向外推，干后留下一圈深边。
         </p>
 
         <h3 className="lesson-subsection-title">3.1 水与颜料的比例谱</h3>
@@ -480,7 +452,7 @@ export const WatercolorLesson: React.FC = () => {
         </ol>
 
         <div className="lesson-info-box">
-          <p><b>核心法则：湿度匹配原则</b></p>
+          <p><b>半干时，先试一笔</b></p>
           <p>
             水彩的水分控制可以归结为一条简单的规则：<b>在半干色层上想避免回流，可先吸去笔腹多余的水</b>。
             当笔比纸湿时，多余的水会向干燥区域流动并推挤色素，造成不可控的水痕（Bloom）。
@@ -509,7 +481,7 @@ export const WatercolorLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 实用技巧：水分控制练习</div>
+          <div className="tip-label">实用技巧：水分控制练习</div>
           <p>
             在一张水彩纸上画一个长条色块，然后在不同干燥阶段（镜面→缎面→哑光→全干）分别滴入一滴颜料，
             观察扩散程度的差异。反复进行这个练习直到你能凭肉眼判断纸面处于哪个阶段。
@@ -598,14 +570,10 @@ export const WatercolorLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">4.6 罩染 / 叠加 (Glazing)</h3>
         <p className="lesson-paragraph">
-          <span className="term">罩染<span className="term-en">Glazing</span></span>是在完全干燥的底色上叠加一层透明的薄彩。
-          底色与覆盖色在视觉上产生<b>光学混合</b>——两种颜色并未在调色盘上物理混合，
-          而是在观者眼中叠加混合。这种混色方式比物理混色产生的色彩更加清透、明亮。
+          <span className="term">罩染<span className="term-en">Glazing</span></span>是在干透的底色上薄薄加一层透明色。先铺一片淡黄，干后用蓝罩住一半。等蓝也干了，在旁边调一块近似的绿，比较两种绿的明度和冷暖。
         </p>
         <p className="lesson-paragraph">
-          罩染的关键：使用<b>透明度高</b>的颜料、确保底层<b>彻底干燥</b>、
-          下笔果断<b>不要来回涂抹</b>（否则会扰动底层颜料导致浑浊）。
-          一笔覆盖，不要犹豫。如果使用着色色（Staining），底层即使被刷过也不会被洗掉。
+          罩染时先备足颜色，笔从一头带到另一头。若笔尖沾起底色，就先停一停，等纸干了再补。来回揉擦容易把下层带起。
         </p>
 
         <h3 className="lesson-subsection-title">4.7 洗色 / 提色 (Lifting)</h3>
@@ -756,7 +724,7 @@ export const WatercolorLesson: React.FC = () => {
         </p>
 
         <div className="lesson-warning-box">
-          <p><b>⚠️ 水彩画家的第一纪律</b></p>
+          <p><b>水彩画家的第一纪律</b></p>
           <p>
             在拿起水彩笔之前，先问自己三个问题：<b>1) 光从哪里来？2) 最亮的白在哪里？3) 最暗的暗在哪里？</b>
             如果这三个问题没有明确答案，请先画一个明度草稿。
@@ -821,7 +789,7 @@ export const WatercolorLesson: React.FC = () => {
         </p>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 特殊效果的使用原则</div>
+          <div className="tip-label">特殊效果的使用原则</div>
           <p>
             每种特殊效果都应该<b>先在废纸上反复实验</b>，确认你能稳定重现效果后，
             再应用到正式作品中。同一幅画中不宜使用超过 1-2 种特殊效果——
@@ -1041,9 +1009,7 @@ export const WatercolorLesson: React.FC = () => {
         <h2 className="lesson-section-title">九、从练习到创作 (From Practice to Creation)</h2>
 
         <p className="lesson-paragraph">
-          水彩的学习曲线前期较陡——它不像铅笔素描那样可以随时擦改，
-          也不像油画那样可以层层覆盖。但一旦度过了最初的"水分控制焦虑期"，
-          水彩会成为你最快速、最便携、最令人愉悦的创作媒介。以下是一条经过验证的学习路径。
+          头一张练习只用一种颜色。遇到一块不合意的水痕，留在纸上，在旁边再画一块。第二次只改笔里的水量，等干透后一起看。
         </p>
 
         <h3 className="lesson-subsection-title">9.1 从单色明度习作开始</h3>
@@ -1060,10 +1026,8 @@ export const WatercolorLesson: React.FC = () => {
           <li><b>第四周</b>：将干画法和湿画法结合，完成一幅完整的单色小品。</li>
         </ul>
 
-        <h3 className="lesson-subsection-title">9.2 渐进式技法升级</h3>
-        <p className="lesson-paragraph">
-          掌握单色练习后，按以下顺序逐步引入更多技法和色彩：
-        </p>
+        <h3 className="lesson-subsection-title">9.2 从单色到几种颜色</h3>
+        <p className="lesson-paragraph">能用一种颜色分出远近以后，可以按下面的次序练习。</p>
         <ol className="lesson-list">
           <li><b>限色双色</b>：用一暖一冷两种颜色（如 Burnt Sienna + Ultramarine Blue）画完整的画面。两色混合可以产生灰色和棕色，足以表现丰富的色调变化。</li>
           <li><b>三原色练习</b>：用一红一黄一蓝三色，学习在调色盘上混合出所有需要的颜色。</li>
@@ -1084,14 +1048,11 @@ export const WatercolorLesson: React.FC = () => {
           <li>大师临摹的小缩略图和心得笔记。</li>
         </ul>
         <p className="lesson-paragraph">
-          水彩日志的目的不是创作"完成品"，而是<b>降低心理门槛，增加练习频率</b>。
-          比起一个月画一张大作，每天画一个10分钟的小速写进步会快得多。
+          每张小稿旁记一两句就够了。例如「远山等纸面全干才画，边太齐。下次趁纸还有潮气试试。」下回翻开本子，就知道先改哪一笔。
         </p>
 
         <h3 className="lesson-subsection-title">9.4 二十分钟水彩速写训练 (The 20-Minute Discipline)</h3>
-        <p className="lesson-paragraph">
-          给自己设定<b>严格的20分钟时限</b>完成一幅水彩速写。这个练习的价值在于：
-        </p>
+        <p className="lesson-paragraph">给一张小稿留二十分钟。时间短，得先想好哪些地方值得画细，哪些可以一笔带过。</p>
         <ul className="lesson-list">
           <li><b>逼迫简化</b>：20分钟内不可能画出所有细节，你被迫学会抓住最核心的形状和色彩关系。</li>
           <li><b>培养果断</b>：没有时间犹豫和反复修改，你必须做出快速的判断和果断的用笔。</li>
@@ -1100,7 +1061,7 @@ export const WatercolorLesson: React.FC = () => {
         </ul>
 
         <div className="lesson-tip-box">
-          <div className="tip-label">💡 20分钟速写的时间分配建议</div>
+          <div className="tip-label">20分钟速写的时间分配建议</div>
           <p>
             <b>0-3分钟</b>：观察、构思、用铅笔轻轻勾勒主要轮廓和留白区域。<br />
             <b>3-8分钟</b>：铺大色块——天空、背景、最大面积的色彩区域。趁湿接湿完成主要的色彩关系。<br />
@@ -1110,22 +1071,10 @@ export const WatercolorLesson: React.FC = () => {
           </p>
         </div>
 
-        <blockquote className="lesson-quote">
-          <p>
-            一幅水彩画的魅力，往往不在于画家画了什么，而在于画家有勇气不画什么。
-            最高明的水彩是那些恰好在"还不够"和"已经太多"之间停住的作品。
-          </p>
-          <div className="lesson-quote-source">—— 阿尔瓦罗·卡斯塔涅 (Alvaro Castagnet)</div>
-        </blockquote>
-
         <div className="lesson-info-box">
-          <p><b>本章小结</b></p>
+          <p><b>再画一遍开头的两笔</b></p>
           <p>
-            水彩是一门关于<b>水</b>、<b>光</b>和<b>克制</b>的艺术。它的核心技能不是精细的笔触或华丽的色彩，
-            而是对<b>水分的掌控</b>、对<b>留白的规划</b>、以及<b>适时停手的判断力</b>。
-            从单色明度练习开始，循序渐进地掌握基本技法；通过水彩日志和20分钟速写保持高频率的练习；
-            大量观摩大师作品建立审美标准。当你能够自如地控制水分、果断地落笔、并在恰到好处的时刻停手时——
-            你就已经掌握了水彩的精髓。
+            这回换个次序。先画一条清楚的屋脊，再在远处添一片边缘柔和的山。若山和屋脊一样抢眼，下一张先把远山所在的纸面润湿些。
           </p>
         </div>
 

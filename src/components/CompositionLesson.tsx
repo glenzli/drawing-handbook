@@ -7,59 +7,34 @@ export const CompositionLesson: React.FC = () => {
     <div className="lesson-container">
       <div className="lesson-content">
         <h1 className="lesson-title">构图法则</h1>
-        <div className="lesson-title-en">Rules of Composition — Orchestrating the Visual Stage</div>
+        <div className="lesson-title-en">Composition</div>
 
         <p className="lesson-paragraph">
-          如果把绘画比作一场交响乐，那么色彩是音色，明暗是力度，线条是旋律，而<b>构图</b>就是指挥——
-          它决定了所有视觉元素何时出场、在哪里站位、以什么姿态与观者对话。
-          一幅画的主题可以平庸，技法可以朴素，但如果构图精妙，它依然能牢牢抓住观者的目光。
-          反之，再精湛的笔法、再华丽的色彩，若放置在混乱的构图中，也会沦为一盘散沙。
-          本章将系统讲解从古典到现代的核心构图法则，帮助你建立"导演画面"的能力。
+          两手的拇指和食指围成一个方框，对着窗外看。慢慢往右挪，直到一棵树贴近左边框。树没动，树旁边却多出一大片天。再把框竖起来，哪一段枝条被截掉了？
         </p>
 
-        <blockquote className="lesson-quote">
-          <p>构图是绘画中最重要的要素。一个不懂得构图的画家，就像一个不懂得将词语组合成句子的诗人。</p>
-          <div className="lesson-quote-source">—— 埃德加·德加 (Edgar Degas)</div>
-        </blockquote>
-
         {/* ==================== 1. 构图的定义与重要性 ==================== */}
-        <h2 className="lesson-section-title">一、构图的定义与重要性 (Definition & Importance of Composition)</h2>
+        <h2 className="lesson-section-title">一、画框里留下什么 (Composition)</h2>
 
         <h3 className="lesson-subsection-title">1.1 什么是构图</h3>
         <p className="lesson-paragraph">
-          <span className="term">构图<span className="term-en">Composition</span></span>，
-          源自拉丁语 <em>componere</em>，意为"将各部分组合在一起"。在视觉艺术中，构图指的是
-          <b>艺术家在画面的有限空间内，对形状、线条、色彩、明暗、纹理等视觉元素进行有意识的组织和安排</b>。
-          它不是一个单独的技法，而是一种贯穿创作始终的<b>结构性思维</b>。
+          <span className="term">构图<span className="term-en">Composition</span></span>说的是画面里各部分的位置、大小和相互关系。画框一落定，连空出来的地方也有了形状。
         </p>
-        <p className="lesson-paragraph">
-          构图的本质是<b>选择与取舍</b>。面对无限丰富的现实世界，画家必须决定：
-          画什么、不画什么；什么放在中心、什么退到边缘；哪里密集、哪里留白；
-          观者的视线从哪里进入、沿什么路径流动、最终停留在哪里。
-          每一个决定都在塑造观者的视觉体验。
-        </p>
+        <p className="lesson-paragraph">把刚才看到的树和天各涂成一块黑白分明的形状。暂时省下树叶和云彩，先把树干到边框的距离画准。</p>
 
         <div className="lesson-info-box">
           <p><b>构图 vs 主题 vs 技法</b></p>
           <p>
-            初学者常把"画什么"（主题）和"怎么画"（技法）看得最重要，却忽略了"如何安排"（构图）。
-            事实上，同一个苹果，放在画面正中央是一种感觉，放在右下角靠近边缘又是完全不同的意境。
-            <b>构图是主题与技法之间的桥梁</b>——它决定了主题如何被呈现、技法如何被感知。
+            同一个苹果，用同一支笔画两遍。一遍放在正中，另一遍挪到右下角。两张纸并排放。第二张左上角的空处，看起来像是还能放进什么？
           </p>
         </div>
 
-        <h3 className="lesson-subsection-title">1.2 构图为什么比技法更重要</h3>
+        <h3 className="lesson-subsection-title">1.2 把画缩小看</h3>
         <p className="lesson-paragraph">
-          摄影大师<b>亨利·卡蒂埃-布列松</b>（Henri Cartier-Bresson）曾说："构图是最先消失的东西。"
-          他的意思是，在观看一张照片时，观者首先被构图引导的视觉路径所吸引——
-          这个过程是无意识的、瞬间完成的。只有当构图成功地将视线引导到画面的核心，
-          观者才会开始注意细节、色彩和技法。如果构图失败了，观者的目光会在画面中游移不定，
-          找不到重点，进而失去兴趣。
+          在画上蒙一张薄纸，描下最重的两三块颜色。揭起纸，走远几步。两块深色若连到一起，原画中隔开它们的那条亮缝就值得再看。
         </p>
         <p className="lesson-paragraph">
-          日本浮世绘大师<b>葛饰北斋</b>晚年作品技法日益精简，但构图的力量却愈发强大——
-          《神奈川冲浪里》仅用几根弧线和一个锥形的富士山就创造了永恒的视觉张力。
-          这说明<b>伟大的构图可以超越技法的限制</b>。
+          在北斋的<a href="#japanese-art/study">《神奈川冲浪里》</a>中，浪头和富士山都带着白色的尖顶。把山遮住，单凭浪花和船，还能看出浪有多高吗？
         </p>
 
         <h3 className="lesson-subsection-title">1.3 主题与构图的区别</h3>
@@ -87,16 +62,10 @@ export const CompositionLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">2.1 三分法网格与趣味点</h3>
         <p className="lesson-paragraph">
-          <span className="term">三分法<span className="term-en">Rule of Thirds</span></span>是最广为人知、
-          也是最实用的构图法则之一。它的规则极为简洁：用两条等距的水平线和两条等距的垂直线
-          将画面分为 <b>3×3 = 9 个等面积的格子</b>。四条线产生了<b>四个交叉点</b>，
-          这些交叉点被称为<span className="term">趣味点<span className="term-en">Power Points</span></span>或
-          <span className="term">视觉焦点<span className="term-en">Points of Interest</span></span>。
+          在长方形里横、竖各画两条等距的分割线，把画面分成九格。这就是<span className="term">三分法<span className="term-en">Rule of Thirds</span></span>常用的网格。四个交叉处常被叫作<span className="term">趣味点<span className="term-en">Points of Interest</span></span>。
         </p>
         <p className="lesson-paragraph">
-          三分法的核心原则是：<b>将画面中最重要的元素放置在四个趣味点之一上，或沿着四条分割线排列</b>。
-          例如，风景画中将地平线放在上方三分之一处（强调地面）或下方三分之一处（强调天空），
-          而非正中央。肖像画中将人物的眼睛对齐上方三分之一横线。
+          把地平线分别放在上、下两条横线上。第一张能多画些地面，第二张给天空留下更多余地。再试一张对半分的，有水面倒影时，居中也许更合适。
         </p>
 
         <div className="lesson-info-box">
@@ -215,19 +184,15 @@ export const CompositionLesson: React.FC = () => {
         </ul>
 
         <div className="lesson-warning-box">
-          <p><b>警惕"黄金比例万能论"</b></p>
+          <p><b>先定好量哪一段</b></p>
           <p>
-            黄金比例是一个优美的数学概念，也是有用的构图参考工具——但它不是魔法。
-            不要陷入"所有好作品都遵循黄金比例"的迷思，也不要刻板地在每幅画中强行套用螺旋线。
-            <b>理解其原理，灵活运用，用眼睛和直觉去判断</b>——这才是成熟画家的态度。
+            先在原画上标出你要比较的两个位置，再叠加网格。倘若量到眉毛差一点，改量眼睛才正好对上，就把两次结果都记下来。一次吻合还不足以说明画家当初用过这张网格。
           </p>
         </div>
 
-        <h3 className="lesson-subsection-title">3.5 互动：构图叠加分析工具</h3>
+        <h3 className="lesson-subsection-title">3.5 在肖像上试一试</h3>
         <p className="lesson-paragraph">
-          使用下面的互动工具，在达芬奇的《蒙娜丽莎》上叠加不同的构图辅助线。
-          切换"三分法"、"黄金分割"、"黄金螺旋"等模式，观察画面元素与构图线的对应关系。
-          注意蒙娜丽莎的眼睛、双手和画面的金字塔结构如何与这些几何图式互动。
+          打开「自己试画」，先凭眼睛记下两眼和双手的位置。画过再叠上三分线。取下网格，看看哪几条衣褶把视线从脸引向手。
         </p>
 
         <CompositionOverlay />
@@ -770,12 +735,7 @@ export const CompositionLesson: React.FC = () => {
         <div className="lesson-info-box">
           <p><b>"马一角夏半边"的美学意义</b></p>
           <p>
-            马远和夏圭的边角构图不仅是形式创新，更反映了南宋特有的时代心理：
-            偏安江南的朝廷、山河破碎的国运、文人内心的忧郁与超脱——
-            这些复杂的情感在"以偏概全"的构图中找到了完美的视觉隐喻。
-            画面中被留出的空白，既是物理的虚空，也是心灵的留白，
-            邀请观者在空处"填入"自己的想象和情感。
-            这种理念深刻影响了后世的日本水墨画、禅画，乃至现代极简主义设计。
+            读马远、夏圭的小幅山水，先找岸边最重的一笔，再找远处最轻的一点。两处之间有多远？用两张白纸从左右向内遮去些空处，看看水面还显不显得宽。
           </p>
         </div>
 
@@ -808,41 +768,25 @@ export const CompositionLesson: React.FC = () => {
           </div>
         </div>
 
-        <blockquote className="lesson-quote">
-          <p>我看到许多画家在画面中填满了各种元素，却没有一个画家敢于在画面中留出空白。</p>
-          <div className="lesson-quote-source">—— 齐白石</div>
-        </blockquote>
-
         {/* ==================== 总结 ==================== */}
-        <h2 className="lesson-section-title">总结：构图的心法</h2>
+        <h2 className="lesson-section-title">收笔前，试着裁一刀</h2>
 
         <p className="lesson-paragraph">
-          构图法则不是限制，而是<b>自由的基础</b>。正如音乐家必须先学会和声与对位法
-          才能自如地即兴演奏，画家必须先内化构图的基本原则，
-          才能在创作中做出自信的、有意识的选择。
+          找两张硬纸片，裁成直角，搭成能移动的取景框。选一张画得有些散的小稿，先从一边往里收，收到刚好碰到主体为止。
         </p>
 
         <div className="lesson-info-box">
-          <p><b>构图核心心法</b></p>
+          <p><b>比较三个位置</b></p>
           <ol className="lesson-list">
-            <li><b>先减后加</b>：优秀的构图是做减法的艺术。问自己"这个元素可以去掉吗？"——如果去掉之后画面更好，就去掉。</li>
-            <li><b>制造层次</b>：每幅画应有一个明确的视觉焦点（Primary）、一到两个次要关注点（Secondary）和背景（Background）。</li>
-            <li><b>设计路径</b>：用引导线和视觉重量控制观者的目光在画面中的行走路线。</li>
-            <li><b>控制边缘</b>：画面边框不是事后的裁切线，而是构图的组成部分。注意物体与边框的关系。</li>
-            <li><b>拥抱留白</b>：空白不是"没画"，而是与实体同等重要的视觉元素。</li>
-            <li><b>用缩略图试错</b>：在小尺寸上快速实验，比在大画布上犹豫要高效得多。</li>
+            <li>退回一点，给主体留一道窄缝。它和画框还挤在一起吗？</li>
+            <li>再退远一点。空处大了，视线会不会转到别的东西上？</li>
+            <li>让边框切进主体。截去这一小段，能不能看出形体还在向外延伸？</li>
           </ol>
         </div>
 
         <div className="lesson-tip-box">
           <span className="tip-label">进阶练习</span>
-          <p>
-            找一幅你喜欢的大师作品，用半透明纸蒙在上面，只描出主要形状的轮廓和明暗分块。
-            忽略所有细节，只看大结构。然后分析：画面的视觉焦点在哪里？
-            你的目光是沿什么路径移动的？使用了哪种构图形式？
-            平衡是对称的还是不对称的？留白扮演了什么角色？
-            做这个练习 20 次，你的构图直觉会发生质的飞跃。
-          </p>
+          <p>换一幅画做同样的练习。把原来的边框和你选的边框都画在描图纸上，用铅笔标出那块最舍不得裁掉的空白。</p>
         </div>
 
       </div>

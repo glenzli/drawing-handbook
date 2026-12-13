@@ -18,28 +18,14 @@ export const JapaneseArtLesson: React.FC = () => {
     <div className="lesson-container">
       <div className="lesson-content">
         <h1 className="lesson-title">日本美术与东西方交汇</h1>
-        <div className="lesson-title-en">
-          Japanese Art &amp; East-West Exchange — From Yamato-e to Japonisme
-        </div>
+        <div className="lesson-title-en">Japanese Art and Cultural Exchange</div>
 
         <p className="lesson-paragraph">
-          日本美术在世界艺术史上占据着独特而关键的位置——它既是<b>中国文化的忠实学生</b>，
-          又是<b>大胆的本土创新者</b>，最终更成为<b>改变西方现代艺术走向的催化剂</b>。
-          从绳纹时代的火焰土器到江户时代的浮世绘版画，日本艺术家在吸收大陆传统的同时，
-          不断发展出独特的审美语言——<em>物の哀れ</em>（物哀）、<em>わび・さび</em>（侘寂）、
-          <em>粋</em>（粹）——这些美学概念不仅定义了日本艺术的灵魂，
-          也深刻地影响了十九世纪末以来的西方艺术变革。
+          先找富士山。在葛饰北斋的《神奈川冲浪里》，它就在浪下，小得很容易看漏。等你找到它，再顺着大浪的弧线看一遍，远山和近浪之间隔着几层水？
         </p>
 
-        <blockquote className="lesson-quote">
-          <p>日本的美术乃是一面镜子，既映照出亚洲大陆文明的光辉，也折射出岛国自身独特的光芒。</p>
-          <div className="lesson-quote-source">—— 冈仓天心《东洋的理想》(The Ideals of the East, 1903)</div>
-        </blockquote>
-
         <p className="lesson-paragraph">
-          本章将追踪日本美术从史前到当代的演变轨迹，重点解析浮世绘如何跨越太平洋与大西洋，
-          在巴黎的画室中引发一场视觉革命，以及这条<b>中国→日本→欧洲→亚洲</b>的循环影响之路
-          如何塑造了我们今天所理解的"世界艺术"。
+          在<a href="#japanese-art/study">这张版画</a>上试着换一换取景。海浪越过画框的地方、船头被截住的地方，都值得记下来。到后面看欧洲画家的构图时，再翻回来比较。
         </p>
 
         {/* ================================================================
@@ -48,8 +34,7 @@ export const JapaneseArtLesson: React.FC = () => {
         <h2 className="lesson-section-title">一、日本绘画传统概览</h2>
 
         <p className="lesson-paragraph">
-          日本列岛的艺术传统可以追溯到一万年前。在漫长的历史中，日本美术经历了数次
-          关键性的文化转折，每一次都与<b>大陆文化的传入</b>和<b>本土意识的觉醒</b>交替进行。
+          读日本绘画史，会遇到寺院壁画、绘卷、屏风和木版画。同样一段山水，画在手里一点点展开的卷子上，和画在可以折起的屏风上，取景有什么不同？
         </p>
 
         <h3 className="lesson-subsection-title">1.1 绳纹时代（Jōmon Period, 约前14000—前300）</h3>
@@ -139,13 +124,7 @@ export const JapaneseArtLesson: React.FC = () => {
           时间在空间中展开，故事随画面流动。
         </p>
         <p className="lesson-paragraph">
-          日本现存最伟大的绘卷当属
-          <b>《源氏物语绘卷》</b>（Genji Monogatari Emaki, 约1130年代）。
-          这部作品以紫式部的长篇小说《源氏物语》为蓝本，
-          描绘了光源氏及其后人的宫廷生活与爱情故事。
-          绘卷采用了大和绘特有的
-          <span className="term">吹抜屋台<span className="term-en">Fukinuki Yatai — Blown-off Roof</span></span>
-          技法——去除建筑屋顶，让观者能俯瞰室内场景，如同上帝之眼般洞察人物的隐秘世界。
+          《源氏物语绘卷》（Genji Monogatari Emaki）把小说中的片段画在卷上。房屋的屋顶像被揭开了一样，观者能从斜上方看到室内，隔扇和帘子又把一些人遮住。
         </p>
 
         <div className="artwork-example">
@@ -212,10 +191,7 @@ export const JapaneseArtLesson: React.FC = () => {
         <div className="lesson-tip-box">
           <span className="tip-label">观看要点</span>
           <p>
-            欣赏日本绘卷时，请注意它与中国长卷的区别：中国长卷多以<b>山水风景</b>为主体，
-            追求"可行、可望、可游、可居"的空间体验；日本绘卷则以<b>人物故事</b>为核心，
-            追求"可读、可感、可叹"的叙事体验。这一差异反映了两种文化不同的艺术优先级：
-            中国重"自然"，日本重"人情"。
+            把《源氏物语绘卷》与<a href="#chinese-art-history/study">《清明上河图》</a>并排看。前者常用室内的隔扇和帘幕分开人物，后者在街道和桥上把人聚在一起。慢慢展卷，留意上一段里的人如何从视线中消失。
           </p>
         </div>
 
@@ -273,20 +249,12 @@ export const JapaneseArtLesson: React.FC = () => {
           </div>
         </div>
 
-        <h3 className="lesson-subsection-title">3.3 侘寂：不完美之美</h3>
+        <h3 className="lesson-subsection-title">3.3 枯笔与余白</h3>
         <p className="lesson-paragraph">
-          日本水墨画的美学核心是
-          <span className="term">侘寂<span className="term-en">Wabi-Sabi</span></span>——
-          一种在<b>简素、不完美、无常</b>中发现深刻之美的审美观。
-          <b>侘</b>（Wabi）原意为"孤寂中的清贫之美"，<b>寂</b>（Sabi）原意为
-          "时间流逝留下的痕迹之美"。侘寂不追求华丽、完美与永恒，
-          而在枯枝、裂缝、褪色、残缺中感受生命的真实与时间的尊严。
+          <span className="term">侘寂<span className="term-en">Wabi-Sabi</span></span>常用来谈简素的器物和岁月留下的痕迹。用这个词描述一幅水墨画时，最好也指出画上具体的地方，例如一笔干墨里断续露出的纸纹。
         </p>
         <p className="lesson-paragraph">
-          侘寂美学深刻影响了日本水墨画的表现方式：画面追求<b>留白</b>而非填满，
-          笔触追求<b>枯涩</b>而非润泽，形象追求<b>暗示</b>而非明示。
-          一棵歪斜的老松、一片残雪中的枯草、一座破损的茶碗——
-          这些在西方审美中可能被视为"不美"的事物，在侘寂的视角下却蕴含着最深沉的美。
+          试着把一根枯枝旁的空白遮掉一半。枝条原来伸向哪里？画幅变窄以后，枝梢和纸边的距离变了，疏朗的感觉还在吗？
         </p>
 
         <div className="lesson-info-box">
@@ -337,11 +305,7 @@ export const JapaneseArtLesson: React.FC = () => {
         <h2 className="lesson-section-title">四、琳派 (Rinpa)</h2>
 
         <p className="lesson-paragraph">
-          <span className="term">琳派<span className="term-en">Rinpa School</span></span>
-          是日本美术史上最具装饰性和设计感的流派，诞生于17世纪初的京都。
-          与其他画派不同，琳派不是通过师徒传承的连续谱系来维系的，
-          而是<b>跨越时空的"精神共鸣"</b>——后世的艺术家通过自发地学习、致敬前人的作品
-          来延续琳派的生命力。"琳"字取自第二代大师<b>尾形光琳</b>（Ogata Kōrin）的名字。
+          <span className="term">琳派<span className="term-en">Rinpa</span></span>的画家常在屏风上安排花木、水流和云气。看一对屏风，先找相互照应的两处形状，再看看中间的金地隔开了多远。
         </p>
 
         <h3 className="lesson-subsection-title">4.1 俵屋宗达：琳派的开创者</h3>
@@ -423,14 +387,6 @@ export const JapaneseArtLesson: React.FC = () => {
           </li>
         </ul>
 
-        <blockquote className="lesson-quote">
-          <p>
-            琳派是日本对世界设计最伟大的贡献。它在三百年前就实现了现代设计师梦寐以求的目标：
-            让装饰与绘画浑然一体，让艺术走进日常生活的每个角落。
-          </p>
-          <div className="lesson-quote-source">—— 辻惟雄《日本美術の歴史》</div>
-        </blockquote>
-
         {/* ================================================================
             SECTION 5 — 浮世绘 (Ukiyo-e) — KEY SECTION
             ================================================================ */}
@@ -444,11 +400,7 @@ export const JapaneseArtLesson: React.FC = () => {
           四季风景与名所名胜，共同构成了浮世绘描绘的"浮世"百态。
         </p>
         <p className="lesson-paragraph">
-          浮世绘的革命性在于它是<b>世界上最早的大规模"复制艺术"</b>。
-          与西方一幅油画只存在一件原作不同，浮世绘使用
-          <span className="term">木版印刷<span className="term-en">Woodblock Printing / Mokuhanga</span></span>
-          技术，一版可以印刷数百甚至数千张——这意味着普通町人（市民）也能以低廉的价格拥有
-          一流艺术家的作品。浮世绘是一种<b>真正的大众艺术</b>。
+          浮世绘版画可以用同一套版印出许多张。同一题材流传到不同地方，靠的是画师、刻工、印工和出版者的合作。比较同一张版的不同印本，套色的位置和颜色的浓淡也会有出入。
         </p>
 
         <h3 className="lesson-subsection-title">5.1 木版画的制作流程</h3>
@@ -632,7 +584,7 @@ export const JapaneseArtLesson: React.FC = () => {
         {/* ================================================================
             SECTION 6 — Japonisme
             ================================================================ */}
-        <h2 className="lesson-section-title">六、Japonisme — 浮世绘对西方的冲击</h2>
+        <h2 className="lesson-section-title">六、日本版画在欧洲 (Japonisme)</h2>
 
         <p className="lesson-paragraph">
           <span className="term">日本主义<span className="term-en">Japonisme</span></span>
@@ -664,12 +616,7 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <h4 className="lesson-h4">莫奈 (Claude Monet)</h4>
         <p className="lesson-paragraph">
-          莫奈是最狂热的浮世绘收藏家之一，在吉维尼的家中收藏了231幅日本版画。
-          他甚至在花园中建造了一座<b>日本式拱桥</b>，种满了睡莲——
-          这个花园成为了他晚年最伟大的系列作品《睡莲》的灵感来源。
-          浮世绘对莫奈的影响体现在：<b>对瞬间光影效果的捕捉</b>（如广重的雨雪系列）、
-          <b>系列化的创作方法</b>（如北斋的"三十六景"启发了莫奈画同一干草堆在不同时刻的变化）、
-          以及<b>去除传统透视深度、强调平面装饰性</b>的构图方式。
+          莫奈在吉维尼家中收藏了许多日本版画，花园里还架起了一座弧形小桥。看他画的桥，先注意桥面在画幅里有多高，桥下留了多少水面，再去找桥的两头。
         </p>
 
         <h4 className="lesson-h4">德加 (Edgar Degas)</h4>
@@ -923,36 +870,19 @@ export const JapaneseArtLesson: React.FC = () => {
         {/* ================================================================
             SECTION 8 — 东西方美术的对话与融合
             ================================================================ */}
-        <h2 className="lesson-section-title">八、东西方美术的对话与融合</h2>
+        <h2 className="lesson-section-title">八、画家之间怎样借鉴</h2>
 
         <p className="lesson-paragraph">
-          纵观本章所述的日本美术史，我们可以清晰地看到一条<b>跨文化影响的环形链</b>：
-          中国的书画艺术传入日本，在日本被吸收、转化并发展出独特的本土风格（大和绘、浮世绘），
-          然后浮世绘跨越海洋传入欧洲，催化了印象派和现代艺术的诞生，
-          而西方现代艺术又反过来影响了二十世纪的亚洲艺术——形成了一个完美的<b>文化回旋</b>。
+          两幅画看起来相像，可能是画家见过对方的作品，也可能只是碰巧用了相近的办法。要判断它们的联系，临本、藏品、书信和展览记录各能提供一些线索。
         </p>
 
-        <h3 className="lesson-subsection-title">8.1 循环影响的四个阶段</h3>
+        <h3 className="lesson-subsection-title">8.1 一幅画怎样传到别处</h3>
         <div className="lesson-info-box">
-          <p><b>东西方美术的循环影响之路</b></p>
+          <p><b>从作品找线索</b></p>
           <ol className="lesson-list">
-            <li>
-              <b>中国→日本</b>（6—14世纪）：佛教美术、水墨画、书法从中国传入日本，
-              构成日本艺术的"地基"
-            </li>
-            <li>
-              <b>日本本土化</b>（10—19世纪）：大和绘、琳派、浮世绘——
-              日本在吸收中国传统的基础上发展出独特的平面化、装饰化视觉语言
-            </li>
-            <li>
-              <b>日本→欧洲</b>（1860—1910年代）：Japonisme——浮世绘催化了
-              印象派、后印象派和Art Nouveau，动摇了西方文艺复兴以来的视觉传统
-            </li>
-            <li>
-              <b>欧洲→亚洲</b>（20世纪至今）：西方现代主义反过来影响亚洲——
-              日本的Yōga（西洋画）、中国的油画运动、韩国的Dansaekhwa（单色画）
-              等都是这一反向影响的产物
-            </li>
+            <li>哪一件作品曾被另一位画家临摹过？</li>
+            <li>画家的收藏里有原作、印本，还是翻印的图版？</li>
+            <li>两人相隔很远时，作品可能通过哪一次展览或出版传到对方手上？</li>
           </ol>
         </div>
 
@@ -1035,72 +965,24 @@ export const JapaneseArtLesson: React.FC = () => {
 
         <h3 className="lesson-subsection-title">8.4 书道与抽象表现主义</h3>
         <p className="lesson-paragraph">
-          东西方美术的对话在二十世纪中期迎来了另一个重要交汇点：
-          日本<b>书道</b>（Shodō, 书法）对美国
-          <span className="term">抽象表现主义<span className="term-en">Abstract Expressionism</span></span>
-          的影响。弗朗茨·克莱恩（Franz Kline）的黑白大幅抽象画——
-          粗壮有力的黑色笔触在白色画布上横扫——经常被评论家与日本书法相比较，
-          尽管克莱恩本人否认了这种直接影响。
+          弗朗茨·克莱恩（Franz Kline）的大幅黑白抽象画常被拿来与日本书法比较。他本人否认过这种直接影响。看两者并置时，除了黑白和笔势，还要留意白色部分是怎么形成的。
         </p>
         <p className="lesson-paragraph">
-          更直接的交流发生在日本<b>具体美术协会</b>（Gutai）与纽约画派之间。
-          具体派艺术家如<b>白髪一雄</b>（Shiraga Kazuo）以身体直接在画布上创作——
-          他用脚踩着颜料在画布上滑行——这种"行动绘画"（Action Painting）
-          与杰克逊·波洛克的滴画法遥相呼应，但其根源可以追溯到日本书法中
-          <b>以身体运动书写</b>的传统。
+          具体美术协会（Gutai）的白髪一雄曾用脚带动颜料在画布上滑行。把他的画和杰克逊·波洛克的滴画并排看，线的宽窄、转弯处颜料积起的厚度，能让人推测出不同的动作。
         </p>
 
-        <h3 className="lesson-subsection-title">8.5 融合的未来：从"东西对立"到"世界艺术"</h3>
+        <h3 className="lesson-subsection-title">8.5 看一幅临本</h3>
         <p className="lesson-paragraph">
-          在全球化的今天，"东方艺术"与"西方艺术"的二元对立正在逐渐消融。
-          日本当代艺术家<b>奈良美智</b>（Nara Yoshitomo）笔下那些大眼睛的"坏女孩"
-          既有浮世绘大首绘的构图基因，也有朋克摇滚的反叛精神；
-          <b>草间弥生</b>（Kusama Yayoi）的无限圆点网络既回应了"无限"（Infinity）
-          这一禅宗式的东方概念，也与西方极简主义和波普艺术并肩而立。
+          梵高临过歌川广重的版画。找来原作和临本，先遮住画幅两边，只看雨丝和桥的斜度。哪些地方贴近原图，哪些地方多了油画笔触的起伏？
         </p>
-        <p className="lesson-paragraph">
-          日本美术的故事告诉我们：<b>最深刻的创新往往来自跨文化的碰撞</b>。
-          大和绘诞生于对唐风的消化与超越，浮世绘诞生于城市市民文化的蓬勃发展，
-          Japonisme诞生于东西方的首次正面相遇，超扁平诞生于全球文化混血的当代。
-          在未来，随着文化交流的进一步深化，新的艺术形式必将在东西方传统的
-          更深层融合中不断涌现。
-        </p>
-
-        <blockquote className="lesson-quote">
-          <p>
-            亚洲是一体的。虽然喜马拉雅山脉将两个伟大的文明——中国文明与印度文明——
-            分隔开来，但那道雪的屏障也未能阻断终极之爱的广袤，
-            它是所有亚洲民族共同的思想遗产。
-          </p>
-          <div className="lesson-quote-source">
-            —— 冈仓天心《东洋的理想》开篇 (1903)
-          </div>
-        </blockquote>
+        <p className="lesson-paragraph">再回到北斋的大浪。画两张小稿，一张照原图，一张把富士山移到正中并放大。山和浪谁显得更高了？</p>
 
         <div className="lesson-info-box">
-          <p><b>本章核心要点回顾</b></p>
+          <p><b>给两幅画写一则对照笔记</b></p>
           <ul className="lesson-list">
-            <li>
-              日本美术的演变遵循<b>"学习—内化—创新"</b>的循环模式，
-              从全面学习唐朝到发展大和绘，从引入宋元水墨到创造浮世绘
-            </li>
-            <li>
-              <b>侘寂</b>（Wabi-Sabi）和<b>物哀</b>（Mono no Aware）是日本美学的两大核心概念，
-              深刻影响了日本各时期的艺术表现
-            </li>
-            <li>
-              <b>浮世绘</b>是日本对世界艺术史最具影响力的贡献——
-              它的平面构图、色彩平涂、不对称裁切和日常题材
-              直接催化了印象派和后印象派的视觉革命
-            </li>
-            <li>
-              <b>Japonisme</b>不是简单的异国趣味，而是对西方文艺复兴以来
-              "正确观看方式"的根本质疑
-            </li>
-            <li>
-              从<b>中国→日本→欧洲→亚洲</b>的文化循环影响链，
-              证明了伟大的艺术创新往往诞生于跨文化碰撞的交汇点
-            </li>
+            <li>先写自己能看见的相似之处，标出画上的位置。</li>
+            <li>另起一行记下查到的往来、收藏或临摹记录。</li>
+            <li>若只知道两幅画都截去了近景的一部分，写到这里就可以了。</li>
           </ul>
         </div>
 

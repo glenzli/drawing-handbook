@@ -1,16 +1,38 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { rgbToLuminance } from '../lib/colorEngine';
 import { BeforeAfter } from './BeforeAfter';
+import { DrawFirst } from '../studies/atelier/DrawFirst';
 import '../studies/atelier/atelier.css';
 
 const painting = import.meta.env.BASE_URL + 'images/downloads/1280px-The_Night_Watch_-_HD.jpg';
 const modes = [[0,'原作'],[256,'灰度'],[2,'二值'],[3,'三值'],[5,'五值']] as const;
 
+type Values = { data: Uint8Array; width: number; height: number };
+
+function Highlights({values,cut}:{values:Values;cut:number}) {
+  const canvas=useRef<HTMLCanvasElement>(null);
+  useEffect(()=>{
+    const ctx=canvas.current!.getContext('2d')!;
+    const layer=ctx.createImageData(values.width,values.height);
+    // Skip the gilt rim of this reproduction when comparing the figures.
+    const {width,height} = values;
+    const margin = Math.round(width * .035);
+    for(let y=margin;y<height-margin;y++) {
+      for(let x=margin;x<width-margin;x++) {
+        const i=y*width+x;
+        if(values.data[i]>=cut) layer.data.set([219,142,28,215],4*i);
+      }
+    }
+    ctx.putImageData(layer,0,0);
+  },[values,cut]);
+  return <canvas ref={canvas} width={values.width} height={values.height} aria-hidden/>;
+}
+
 export function ValueAnalyzer() {
-  const [levels, setLevels] = useState(3);
+  const [levels, setLevels] = useState(0);
   const [boundary, setBoundary] = useState(95);
   const [compare, setCompare] = useState(true);
-  const [values, setValues] = useState<{ data: Uint8Array; width: number; height: number }>();
+  const [values, setValues] = useState<Values>();
   const [failed, setFailed] = useState(false);
   const canvas = useRef<HTMLCanvasElement>(null);
 
@@ -59,7 +81,15 @@ export function ValueAnalyzer() {
     aria-label={'夜巡 · ' + modes.find(([n])=>n===levels)?.[1]} />;
   return <figure className="study-plate atelier value-study" data-study="">
     <header className="study-head"><span className="study-kicker">明度归纳</span><h4>《夜巡》里，哪几处光把人群连在一起？</h4>
-      <p>先选原作，在纸上圈出三块亮色。再切回三值，左右拖动分界线，检验自己的判断。</p>
+      <p>眯起眼看。先圈出几处最亮的地方，再切换到三值图，看看哪些小亮点并进了同一块灰。</p>
+      {values&&<DrawFirst id="night" title="《夜巡》的几处亮光" width={800} height={670} subject={original}
+        task="先画三个小圈，记下最先抓住目光的亮处。把它们之间的暗部涂一涂，看看哪两处靠得近。"
+        checks={[
+          {label:'最亮处',hint:'金色标出画框内灰度达到 135 的地方。看看黄衣的褶子、女孩的衣裙和零星的反光，哪些落在圈外？',
+            guide:<Highlights values={values} cut={135}/>},
+          {label:'连成片',hint:'把界限降到 95，半明的衣纹和脸也显出来了。看看人群中间还有哪条暗缝把亮部隔开。',
+            guide:<Highlights values={values} cut={95}/>}
+        ]}/>}
     </header>
     <div className="value-picture">
       {!levels || !values ? original : compare ? <BeforeAfter original={original}>{study}</BeforeAfter> : study}

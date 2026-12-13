@@ -1,7 +1,9 @@
 import { useRef, useState } from 'react'
 import { RotateCcw } from 'lucide-react'
-import { Arcade } from '../studies/perspective/Arcade'
-import { HEIGHT, WIDTH, projectView, type View } from '../studies/perspective/projection'
+import { Arcade, Box, Guides } from '../studies/perspective/Arcade'
+import { A, B, H, HEIGHT, WIDTH, projectView, type View } from '../studies/perspective/projection'
+import { DrawFirst } from '../studies/atelier/DrawFirst'
+import { readScene } from '../studies/atelier/scene'
 import '../studies/perspective/perspective.css'
 
 const views = [
@@ -19,8 +21,11 @@ const sliders = [
 const plate = `0 0 ${WIDTH} ${HEIGHT}`
 
 export function PerspectiveOverlay() {
-  const [camera, setCamera] = useState<View>(views[1])
-  const [guides, setGuides] = useState(true)
+  const [camera, setCamera] = useState<View>(() => {
+    const saved=readScene('arcade',[[0,65],[-18,18],[0.5,6]])
+    return saved ? {yaw:saved[0],pitch:saved[1],eye:saved[2]} : views[1]
+  })
+  const [guides, setGuides] = useState(false)
   const [simple, setSimple] = useState(false)
   const drag = useRef<{ start: number; yaw: number } | null>(null)
   const view = projectView(camera)
@@ -39,7 +44,24 @@ export function PerspectiveOverlay() {
       <div className="study-head">
         <div className="study-kicker">透视写生</div>
         <strong>绕着一座门廊看</strong>
-        <p>左右拖动画面，或使用下方的滑杆。每次只改变一项，看哪组线跟着变。</p>
+        <p>左右拖动门廊挑个角度。先画屋檐和墙脚，再把线延长，看它们会在哪里相交。</p>
+        <DrawFirst id="arcade" title="门廊的棱线" width={WIDTH} height={HEIGHT} scene={[yaw,pitch,eye]} ruler
+          task="从两个小点起笔，连出墙角，再画屋檐和墙脚。添一条你判断的视平线。勾着「直线」时，拖动就能拉出直线。"
+          subject={<svg viewBox={plate} role="img" aria-label="刚才角度下的门廊"><Arcade view={view} guides={false} simple={simple}/></svg>}
+          anchors={<svg viewBox={plate} aria-hidden>{[0,H].map(y=>{
+            const [x,v]=view.point(-A,y,-B)
+            return <circle key={y} cx={x} cy={v} r="4" fill="#8e482d" stroke="#fff9ef" strokeWidth="2"/>
+          })}</svg>}
+          checks={[
+            {label:'视平线',hint: pitch===0?'平视时，视平线从画幅正中横过。看看它切过门柱的哪一段。':
+              pitch>0?'抬头看，视平线降到了画幅中心以下。':'低头看，视平线升到了画幅中心以上。',
+             guide:<svg viewBox={plate} className="trial-rule" aria-hidden><path strokeDasharray="7 4" d={`M0 ${view.horizon}H${WIDTH}`}/></svg>},
+            {label:'灭点',hint: (!yaw?'正面的檐口保持水平。顺着地砖缝找纵深方向的灭点。':'沿两面墙各挑一对上下边，往同一侧延长。箭头指向画外的灭点。')+
+              (pitch?'再查竖棱的倾斜方向。':'平视时各根立柱互相平行。'),
+             guide:<svg viewBox={plate} aria-hidden><Guides view={view}/></svg>},
+            {label:'结构',hint:'先比两端的高度，再沿屋檐往回找画偏的角。虚线画出背后的棱，改完可以把它们省去。',
+             guide:<svg viewBox={plate} className="trial-box" aria-hidden><Box view={view}/></svg>}
+          ]}/>
       </div>
       <div className="ps-presets" role="group" aria-label="取景预设">
         {views.map(setting => (
@@ -75,7 +97,7 @@ export function PerspectiveOverlay() {
           只看结构
         </label>
         <span>{guides ? '横虚线为视平线，箭头指向画外灭点' : '先目测，再打开辅助线核对'}</span>
-        <button type="button" onClick={() => { setCamera(views[1]); setGuides(true); setSimple(false) }}>
+        <button type="button" onClick={() => { setCamera(views[1]); setGuides(false); setSimple(false) }}>
           <RotateCcw size={14} aria-hidden="true" />复位
         </button>
       </div>
@@ -127,18 +149,32 @@ const marks = [[334, 1, 0.33], [959, 1, 0.33], [151, 71, 0.55], [1128, 67, 0.55]
 export function SupperStudy() {
   const [stage, setStage] = useState(0)
   const [vx, vy] = [638, 316]
+  const original = <img
+    src={import.meta.env.BASE_URL + 'images/downloads/1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg'}
+    width="1280" height="640" loading="lazy" alt="达·芬奇《最后的晚餐》，长桌后的人物和食堂的格架天花"
+  />
   return (
     <figure className="study-plate perspective-study" data-study="supper" id="supper-study">
       <div className="study-head">
         <div className="study-kicker">名作读图</div>
         <strong>《最后的晚餐》中的隐线</strong>
         <p>列奥纳多·达·芬奇 · 约 1495—1498 年 · 米兰圣母感恩教堂</p>
+        <DrawFirst id="supper" title="从天花板找到灭点" width={1000} height={500} ruler
+          task="从天花板两侧各取一条边，在纸上把它们向室内延长。在交点画个十字，再画一条水平线。"
+          subject={original}
+          checks={[
+            {label:'边线',hint:'看看你选的线是否都朝后墙伸去。再沿壁毯上缘试一遍，它和天花板的边应当朝同一处收拢。',
+              guide:<svg viewBox="0 0 1280 640" className="trial-rule" aria-hidden>{marks.map(([x,y,extent])=><path key={x} d={`M${x} ${y}L${x+extent*(vx-x)} ${y+extent*(vy-y)}`}/>)}</svg>},
+            {label:'交点',hint:'几条线在基督头部附近相遇。这里按复制图估计位置。若交点偏得远，先检查靠近画框的那一端。',
+              guide:<svg viewBox="0 0 1280 640" className="trial-rule" aria-hidden>
+                {marks.map(([x,y])=><path key={x} d={`M${x} ${y}L${vx} ${vy}`}/>)}
+                <path d={`M0 ${vy}H1280`} strokeDasharray="6 4" />
+                <circle cx={vx} cy={vy} r="14" fill="#faf3cf"/>
+              </svg>}
+          ]}/>
       </div>
       <div className="ps-fresco">
-        <img
-          src={import.meta.env.BASE_URL + 'images/downloads/1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg'}
-          width="1280" height="640" loading="lazy" alt="达·芬奇《最后的晚餐》，长桌后的人物和食堂的格架天花"
-        />
+        {original}
         <svg viewBox="0 0 1280 640" aria-hidden="true">
           {stage > 0 && marks.map(([x, y, extent], i) => {
             const end = `${x + extent * (vx - x)} ${y + extent * (vy - y)}`

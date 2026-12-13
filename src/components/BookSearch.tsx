@@ -1,7 +1,7 @@
 import { createPortal } from 'react-dom';
 import { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, Search, X } from 'lucide-react';
-import { filters, matchItems, type Filter, type SearchItem } from '../lib/search';
+import { ArrowUpRight, PencilLine, Search, X } from 'lucide-react';
+import { filters, matchItems, practiceOnly, type Filter, type SearchItem } from '../lib/search';
 import { practiceLinks } from '../lib/reader';
 import './search.css';
 
@@ -40,7 +40,7 @@ export function BookSearch({ onRepeat }: { onRepeat?: (section: string) => void 
   function choose(selected: Filter) {
     setFilter(selected);
     reset();
-    if (selected !== '画室' && !index) {
+    if (!practiceOnly(selected) && !index) {
       setFailed(false);
       import('virtual:handbook-search').then(
         (module) => setIndex(module.default),
@@ -50,11 +50,11 @@ export function BookSearch({ onRepeat }: { onRepeat?: (section: string) => void 
   }
 
   function open(selected: Filter) {
-    if (selected === '画室') setQuery('');
+    if (practiceOnly(selected)) setQuery('');
     setOpened(true);
     choose(selected);
     modal.current!.showModal();
-    if (selected !== '画室') {
+    if (!practiceOnly(selected)) {
       input.current?.focus();
       input.current?.select();
     } else input.current?.blur();
@@ -85,7 +85,7 @@ export function BookSearch({ onRepeat }: { onRepeat?: (section: string) => void 
     results.current!.scrollTop = 0;
   }
   const hits = opened ? matchItems(index ?? [], filter, query) : [];
-  const loading = !index && !failed && filter !== '画室' && (query.trim() || filter !== '全部');
+  const loading = !index && !failed && !practiceOnly(filter) && (query.trim() || filter !== '全部');
   return (
     <div className="book-search">
       <button
@@ -99,9 +99,14 @@ export function BookSearch({ onRepeat }: { onRepeat?: (section: string) => void 
         <span>搜索全书</span>
       </button>
       {!onRepeat && (
-        <button className="all-practice" onClick={() => open('画室')}>
-          查看全部 {practiceLinks.length - 1} 项练习 <ArrowUpRight />
-        </button>
+        <>
+          <button className="all-drawing" onClick={() => open('试画')}>
+            <PencilLine /> 自己试画
+          </button>
+          <button className="all-practice" onClick={() => open('画室')}>
+            全部 {practiceLinks.length - 1} 项 <ArrowUpRight />
+          </button>
+        </>
       )}
       {createPortal(
         <dialog
@@ -120,7 +125,7 @@ export function BookSearch({ onRepeat }: { onRepeat?: (section: string) => void 
                 ref={input}
                 type="search"
                 aria-label="在书中查找"
-                placeholder="搜章节、画作、技法或英文术语"
+                placeholder={practiceOnly(filter) ? '搜练习或章名' : '搜章节、画作、技法或英文术语'}
                 value={query}
                 onChange={(e) => {
                   setQuery(e.target.value);
@@ -148,13 +153,15 @@ export function BookSearch({ onRepeat }: { onRepeat?: (section: string) => void 
               ))}
             </div>
             <div className="search-summary" role="status">
-              {failed && filter !== '画室'
+              {failed && !practiceOnly(filter)
                 ? '正文索引暂未载入，可以先找画室练习或章名。'
                 : loading
                   ? '正在检索…'
                   : !query.trim() && filter === '全部'
                     ? '画室练习与术语检索'
-                    : '找到 ' + hits.length + ' 处'}
+                    : filter === '试画' && !query.trim()
+                      ? hits.length + ' 项练习 · 选一幅，点「自己试画」，画过再核对。'
+                      : '找到 ' + hits.length + ' 处'}
             </div>
             <div
               ref={results}
@@ -170,7 +177,7 @@ export function BookSearch({ onRepeat }: { onRepeat?: (section: string) => void 
                 }
               }}
             >
-              {hits.slice(0, limit).map(({ slug, part, chapter, text, type, offset }) => (
+              {hits.slice(0, limit).map(({ slug, part, chapter, text, type, offset, drawFirst }) => (
                 <a
                   key={slug + '/' + part}
                   href={'#' + slug + (part ? '/' + part : '')}
@@ -181,7 +188,7 @@ export function BookSearch({ onRepeat }: { onRepeat?: (section: string) => void 
                   }}
                 >
                   <small>
-                    第 {chapter.number} 章 · {chapter.title} · {type}
+                    第 {chapter.number} 章 · {chapter.title} · {drawFirst ? '自己试画' : type}
                   </small>
                   <div>
                     <Snippet text={text} offset={offset} length={query.trim().length} />

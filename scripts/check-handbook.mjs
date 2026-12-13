@@ -40,6 +40,11 @@ for (const [slug, count] of sections) {
   for (let i = 1; i <= count; i++) assert.ok(links.has(slug + '/s' + i), 'Not indexed ' + slug + '/s' + i);
 }
 assert.equal(matchItems(index, '画室', '').length, practiceLinks.length - 1);
+const paper = matchItems([], '试画', '');
+assert.equal(paper.length, 8);
+const route = (item) => item.slug + '/' + item.part;
+assert.deepEqual(paper.map(route), matchItems([], '画室', '自己试画').map(route));
+assert.deepEqual(matchItems([], '试画', '透视').map((item) => item.part), ['study', 'supper']);
 assert.equal(matchItems(index, '全部', '  hAtcHinG ')[0].slug, 'glossary');
 const waterLilies = matchItems(index, '作品', '睡莲');
 assert.ok(waterLilies.length && waterLilies.every((hit) => hit.part.startsWith('a')));
