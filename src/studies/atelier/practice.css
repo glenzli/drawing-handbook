@@ -11,7 +11,7 @@
 .practice button svg { width:17px; height:17px; }
 .practice button:enabled:hover { border-color:var(--accent); }
 .practice button.practice-primary { background:var(--text-primary); color:var(--bg-root); }
-.practice button[aria-pressed=true] { background:var(--accent-glow); color:var(--accent-dim); border-color:var(--accent); }
+.practice button[aria-pressed=true] { background:var(--accent); color:var(--on-accent); border-color:var(--accent); }
 .practice-top, .practice-step, .practice-tools, .practice label, .practice-edits, .practice-segments {
   display:flex; gap:8px; align-items:center; flex-wrap:wrap;
 }

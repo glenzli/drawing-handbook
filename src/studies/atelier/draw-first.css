@@ -14,16 +14,16 @@
   gap: 6px;
   align-items: center;
   justify-content: center;
-  border: 1px solid #799f96;
+  border: 1px solid var(--accent);
   border-radius: 6px;
   background: #fff;
   padding: 6px 12px;
-  color: #28584e;
+  color: var(--accent-dim);
   min-height: 38px;
   font: 500 14px/1.5 var(--font-sans);
 }
 .study-plate .study-head .draw-first:hover {
-  background: #eff6f1;
+  background: var(--accent-glow);
 }
 .trial-options {
   display: flex;

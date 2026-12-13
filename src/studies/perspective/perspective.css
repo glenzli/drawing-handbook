@@ -27,15 +27,15 @@
 }
 
 .perspective-study :is(button, input):focus-visible {
-  outline: 2px solid #9c4a31;
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
-.perspective-study button:hover { background: #f6f1e6; }
+.perspective-study button:hover { background: var(--accent-glow); }
 .perspective-study button[aria-pressed="true"] {
-  background: #3e655e;
+  background: var(--accent);
   color: #fff;
-  border-color: #3e655e;
+  border-color: var(--accent);
 }
 
 .ps-presets,
@@ -71,7 +71,7 @@
 .ps-legend label { min-height: 38px; cursor: pointer; }
 .ps-legend input { width: 17px; height: 17px; }
 .ps-legend span { font-size: 0.85rem; color: #655c50; }
-.perspective-study input { accent-color: #3e655e; cursor: pointer; }
+.perspective-study input { cursor: pointer; }
 .perspective-study .ps-sliders {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -84,7 +84,7 @@
   align-items: center;
 }
 .ps-sliders span:last-child {
-  color: #9c4a31;
+  color: var(--accent);
   justify-self: end;
 }
 .ps-sliders input {

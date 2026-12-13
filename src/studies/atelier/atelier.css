@@ -6,8 +6,12 @@
   background:white; border:1px solid #dfdad0; border-radius:6px; min-height:36px; font-size:14px;
 }
 .atelier .study-controls button svg { width:16px; height:16px; }
-.atelier .study-controls button:is(:hover,[aria-pressed="true"]) { background:#f6f1e6; border-color:#b69373; color:#863e24; }
-.atelier .study-controls button.primary { color:white; background:#3e655e; border-color:#3e655e; }
+.atelier .study-controls button:enabled:hover { background:var(--accent-glow); border-color:var(--accent); color:var(--accent-dim); }
+.atelier .study-controls button.primary { color:var(--accent-dim); background:var(--accent-glow); border-color:#b69373; }
+.atelier .study-controls button[aria-pressed="true"],
+.atelier .study-controls button[aria-pressed="true"]:hover {
+  color:var(--on-accent); background:var(--accent); border-color:var(--accent);
+}
 .atelier .study-controls { font-size:14px; gap:8px; }
 .atelier label { display:flex; align-items:center; gap:7px; }
 .atelier input[type="range"] { flex:1 1 110px; height:32px; cursor:ew-resize; }
@@ -15,7 +19,7 @@
 .atelier .steps button { flex:auto; }
 .atelier .process a { margin-left:auto; }
 .atelier input[type="checkbox"] { width:16px; height:16px; }
-.atelier .study-note b { color:#3e655e; }
+.atelier .study-note b { color:var(--accent-dim); }
 .process-sheet { position:relative; }
 .swap-subject {
   position:absolute; right:12px; top:12px; padding:6px 12px; border-radius:6px;

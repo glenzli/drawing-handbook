@@ -9,8 +9,9 @@
     <script>
       // The hosting gallery can change this preference while the reader is open.
       function reflectGalleryTheme(theme) {
-        document.documentElement.style.colorScheme =
-          theme === 'dark' || theme === 'light' ? theme : 'light dark';
+        const root = document.documentElement;
+        if (theme === 'dark' || theme === 'light') root.dataset.galleryTheme = theme;
+        else delete root.dataset.galleryTheme;
       }
       try { reflectGalleryTheme(localStorage.getItem('glen-gallery-theme')); } catch {}
       addEventListener('storage', event => {

@@ -6,8 +6,8 @@
   font-size:14px; border:none; gap:5px; padding:8px; background:none; color:var(--text-muted); border-radius:5px;
 }
 .studio-header button svg { width:16px; height:16px; }
-.studio-header button.all-practice { color:var(--accent-dim); }
-.studio-header button.all-drawing { color:var(--info); }
+.studio-header button.all-practice { color:var(--text-secondary); }
+.studio-header button.all-drawing { color:var(--accent-dim); font-weight:600; }
 .studio-header button:hover { background:var(--bg-elevated); }
 .search-dialog {
   padding:0; margin:auto; width:min(680px,94vw); color:var(--text-primary); background:var(--bg-surface);
@@ -27,7 +27,7 @@
   display:inline-flex; align-items:center; justify-content:center; min-height:34px; font-size:14px; padding:5px 10px;
 }
 .search-panel button:hover { background:var(--bg-elevated); }
-.search-panel button[aria-pressed=true] { background:var(--accent-glow); color:var(--accent-dim); }
+.search-panel button[aria-pressed=true] { background:var(--accent); color:var(--on-accent); }
 .search-summary { font-size:13px; color:var(--text-muted); padding:0 22px 10px; border-bottom:1px solid var(--border-subtle); }
 .search-results { overflow-y:auto; flex:1; padding-bottom:14px; overscroll-behavior:contain; }
 .search-results a {

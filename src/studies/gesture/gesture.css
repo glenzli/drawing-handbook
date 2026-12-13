@@ -39,15 +39,14 @@
   color: inherit;
   font: inherit;
 }
-.gesture-study button:hover { background: #f6f1e6; }
-.gesture-study button[aria-pressed="true"] { color: #fff; background: #3e655e; border-color: #3e655e; }
+.gesture-study button:hover { background: var(--accent-glow); }
+.gesture-study button[aria-pressed="true"] { color: #fff; background: var(--accent); border-color: var(--accent); }
 .gesture-layers { flex-wrap: wrap; gap: 2px 20px; }
 .gesture-layers label { cursor: pointer; min-height: 36px; }
-.gesture-study input { accent-color: #205e57; }
-.gesture-layers input { width: 17px; height: 17px; cursor: pointer; }
+.gesture-layers input { accent-color: #205e57; width: 17px; height: 17px; cursor: pointer; }
 .gesture-layers .guide-plumb input { accent-color: #943920; }
 .gesture-layers .guide-gesture input { accent-color: #a05710; }
-.gesture-study :focus-visible { outline: 2px solid #9c4a31; outline-offset: 3px; }
+.gesture-study :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 @container gesture (max-width: 460px) {
   .gesture-shift { flex-wrap: wrap; gap: 5px; }
   .gesture-shift label { flex-basis: 100%; }

@@ -1,6 +1,5 @@
 .pigment-study {
   color: #302e28;
-  --study-ink: #3e655e;
   --paper-edge: #cfc6b4;
   --plate-gutter: clamp(14px, 3vw, 24px);
   container-type: inline-size;
@@ -47,17 +46,17 @@
 
 .pigment-buttons button:hover,
 .pigment-choices select:hover {
-  border-color: var(--study-ink);
+  border-color: var(--accent);
 }
 
 .pigment-buttons button[aria-pressed="true"] {
-  border-color: var(--study-ink);
-  background: var(--study-ink);
+  border-color: var(--accent);
+  background: var(--accent);
   color: white;
 }
 
 .pigment-study :is(input, select, button):focus-visible {
-  outline: 3px solid #9c4a31;
+  outline: 3px solid var(--accent);
   outline-offset: 2px;
 }
 
@@ -78,7 +77,6 @@
 .pigment-range input {
   width: 100%;
   min-width: 0;
-  accent-color: var(--study-ink);
   cursor: ew-resize;
   min-height: 34px;
 }

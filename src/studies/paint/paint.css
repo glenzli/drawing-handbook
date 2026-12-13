@@ -37,12 +37,12 @@
   border-radius: 6px;
 }
 .paint-study button svg { width: 16px; height: 16px; }
-.paint-study button:enabled:hover { background: #f6f1e6; }
+.paint-study button:enabled:hover { background: var(--accent-glow); }
 .paint-study button[aria-pressed="true"],
 .paint-study button[aria-pressed="true"]:hover {
   color: white;
-  border-color: #3e655e;
-  background: #3e655e;
+  border-color: var(--accent);
+  background: var(--accent);
 }
 .paint-scrub {
   display: grid;
@@ -54,7 +54,7 @@
 }
 .paint-scrub span { text-align: right; }
 .paint-time { grid-template-columns: auto auto minmax(0,1fr) 3.5em; }
-.paint-scrub input { width: 100%; height: 36px; accent-color: #3e655e; cursor: pointer; }
+.paint-scrub input { width: 100%; height: 36px; cursor: pointer; }
 .paint-scrub input:disabled { cursor: default; }
 .paint-compare { position: relative; }
 .paint-compare[data-active="true"] { cursor: ew-resize; touch-action: pan-y pinch-zoom; user-select: none; }

@@ -25,7 +25,7 @@ svg.lucide { flex: none; stroke-width: 1.65; }
 .book-eyebrow { letter-spacing: .15em; text-transform: uppercase; font-size: 11px; font-weight: 650; color: var(--accent-dim); }
 .dashboard h1 { font: 700 clamp(32px,5.2vw,48px)/1.3 var(--font-serif); margin: 10px 0 12px; letter-spacing: .02em; }
 .dashboard-hero p { max-width: 21em; color: var(--text-secondary); font-size: 15px; line-height: 1.85; text-wrap:balance; }
-.dashboard-hero a { width: fit-content; margin-top: 23px; padding: 8px 16px; background: var(--text-primary); color: var(--bg-root); border-radius: 6px; font-size: 14px; }
+.dashboard-hero a { width: fit-content; margin-top: 23px; padding: 9px 16px; background: var(--accent); color: var(--on-accent); border-radius: 6px; font-size: 14px; font-weight: 550; }
 .dashboard-hero a:hover { background: var(--accent-dim); }
 .editorial-note { margin-top:12px; color:var(--text-muted); font-size:14px; line-height:1.8; }
 .editorial-note span { display:inline-block; max-width:100%; }
@@ -83,8 +83,11 @@ svg.lucide { flex: none; stroke-width: 1.65; }
 .chapter-toc a { min-height:38px; padding:8px 12px; border-radius:6px; color:var(--text-muted); line-height:1.5; }
 .chapter-toc a:first-child { color:var(--text-primary); font-weight:650; }
 .chapter-toc a.study-jump { color:var(--accent-dim); }
-.chapter-toc a:hover, .chapter-toc a[aria-current] { background:var(--bg-elevated); color:var(--text-primary); }
-.chapter-toc a[aria-current] { box-shadow:inset 2px 0 var(--accent); }
+.chapter-toc a:hover { background:var(--bg-elevated); color:var(--text-primary); }
+.chapter-toc a[aria-current] {
+  color:var(--accent-dim); font-weight:600; background:var(--accent-glow);
+  box-shadow:inset 3px 0 var(--accent);
+}
 .lesson-title-en { font-size: .93rem; }
 .lesson-paragraph, .lesson-list li { line-height:1.95; font-size:1.045rem; }
 .lesson-content .lesson-section-title { border-color: var(--border-default); }
@@ -99,11 +102,11 @@ svg.lucide { flex: none; stroke-width: 1.65; }
 /* The plate is always viewed on neutral, light paper, including in dark mode. */
 .study-plate {
   color-scheme: light; margin:32px 0; color:#302e28; background:white; border:1px solid #e0dbd2;
-  border-radius:12px; overflow:clip; --accent:#9c4a31; --accent-dim:#833f29; --text-primary:#302e28;
+  border-radius:12px; overflow:clip; --text-primary:#302e28;
   --text-secondary:#474843; --text-muted:#67645b; --bg-elevated:#f6f4ee; --border-default:#dedad0;
 }
 .study-head { padding: 20px 24px 16px; }
-.study-kicker { font:600 12px/1.6 var(--font-sans); color:#9c4a31; letter-spacing:.1em; }
+.study-kicker { font:600 12px/1.6 var(--font-sans); color:var(--accent); letter-spacing:.1em; }
 .study-controls { display:flex; gap:10px; flex-wrap:wrap; align-items:center; padding:16px 24px; }
 .study-note { padding:14px 24px; font-size:14px; color:#5a554b; line-height:1.8; background:#faf9f6; }
 .study-plate canvas, .study-plate img { display:block; max-width:100%; }

@@ -33,13 +33,13 @@
   cursor: pointer;
 }
 
-.light-study button:enabled:hover { background: #f6f1e6; }
+.light-study button:enabled:hover { background: var(--accent-glow); }
 .light-study button:disabled { opacity: 0.5; cursor: default; }
 .light-study button[aria-pressed="true"],
 .light-study button[aria-pressed="true"]:hover {
   color: #fff;
-  background: #3e655e;
-  border-color: #3e655e;
+  background: var(--accent);
+  border-color: var(--accent);
 }
 
 .light-static { display: block; margin-inline: auto; width: min(100%, 500px); }
@@ -100,7 +100,7 @@
 .light-dial:active, .light-scene canvas:active { cursor: grabbing; }
 
 .light-study .light-tools { display: grid; grid-template-columns: 100%; gap: 0.7rem; }
-.light-study input { cursor: pointer; accent-color: #3e655e; }
+.light-study input { cursor: pointer; }
 .light-options { gap: 1.1rem; }
 .light-options label { cursor: pointer; min-height: 36px; }
 .light-options input { width: 17px; height: 17px; }
@@ -115,10 +115,10 @@
   align-items: center;
   font-variant-numeric: tabular-nums;
 }
-.light-sliders label span + span { text-align: right; color: #9c4a31; }
+.light-sliders label span + span { text-align: right; color: var(--accent); }
 .light-sliders input { grid-column: 1 / -1; width: 100%; height: 28px; }
 .light-guide { font-size: 0.87rem; color: #645e52; line-height: 1.65; }
-.light-study :focus-visible { outline: 2px solid #9c4a31; outline-offset: 3px; }
+.light-study :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
 @container sphere (max-width: 540px) {
   .light-study .light-tools { gap: 0.5rem; }

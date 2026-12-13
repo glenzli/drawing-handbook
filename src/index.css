@@ -11,11 +11,6 @@
   --text-muted: light-dark(#64676e, #a6aab4);
   --border-subtle: light-dark(#eceef2, #22252b);
   --border-default: light-dark(#e1e4e9, #30343a);
-  --accent: light-dark(#c94a29, #e88264);
-  --accent-dim: light-dark(#a43b20, #efa48e);
-  --accent-bright: var(--accent-dim);
-  --accent-glow: light-dark(#fff1ec, #2b1a16);
-  --accent-glow-strong: light-dark(#ffdece, #632d1e);
   --info: light-dark(#315b58, #97c8c2);
   --warning: light-dark(#87501d, #eab378);
   --font-sans: ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
@@ -49,6 +44,20 @@
 
   /* --- Layout --- */
   --max-content: 900px;
+}
+
+/* Let the built stylesheet resolve the gallery override as well as the system setting. */
+:root[data-gallery-theme="light"] { color-scheme: light; }
+:root[data-gallery-theme="dark"] { color-scheme: dark; }
+
+/* Resolve these colors on the paper too. It stays light inside a dark reader. */
+:root, .study-plate {
+  --accent: light-dark(#965037, #e6a784);
+  --on-accent: light-dark(#fff, #281913);
+  --accent-dim: light-dark(#813f29, #efb799);
+  --accent-bright: var(--accent-dim);
+  --accent-glow: light-dark(#f9efe9, #33241e);
+  --accent-glow-strong: light-dark(#f4daca, #603927);
 }
 
 /* ===== Reset & Base ===== */
@@ -356,8 +365,6 @@ body {
 .term {
   color: var(--accent-bright);
   font-weight: 600;
-  border-bottom: 1px dashed var(--accent-dim);
-
 }
 
 .term-en {
@@ -365,7 +372,8 @@ body {
   font-size: 0.9em;
   color: var(--text-muted);
   font-style: normal;
-  margin-left: 2px;
+  font-weight: 400;
+  margin-inline-start: 0.35em;
 }
 
 /* --- Quote / citation --- */
