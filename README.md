@@ -6,7 +6,9 @@
 
 全书共六篇二十章。可以顺着章节读，也可以从首页的 27 项练习中选一项动手试。浏览器会在本机记下最近读到的一节，回到目录可点「接着读」。
 
-[在线阅读](https://glenzli.com/apps/drawing-handbook) · 线上版本随站点发布更新。体验这份源码请按下方说明在本机运行。
+[项目介绍](https://glenzli.com/box/drawing-handbook/) · [在线阅读](https://glenzli.com/apps/drawing-handbook/)
+
+线上版本随站点发布更新。体验这份源码请按下方说明在本机运行。
 
 ![从白纸逐笔画出石膏球和墨竹](public/images/studies/drawing-studies.gif)
 
