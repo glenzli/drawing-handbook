@@ -27,9 +27,14 @@ svg.lucide { flex: none; stroke-width: 1.65; }
 .dashboard-hero p { max-width: 21em; color: var(--text-secondary); font-size: 15px; line-height: 1.85; text-wrap:balance; }
 .dashboard-hero a { width: fit-content; margin-top: 23px; padding: 8px 16px; background: var(--text-primary); color: var(--bg-root); border-radius: 6px; font-size: 14px; }
 .dashboard-hero a:hover { background: var(--accent-dim); }
+.editorial-note { margin-top:12px; color:var(--text-muted); font-size:14px; line-height:1.8; }
+.editorial-note span { display:inline-block; max-width:100%; }
+.editorial-note a { display:inline-flex; gap:2px; color:var(--accent-dim); white-space:nowrap; }
+.editorial-note a:hover { text-decoration:underline; }
 .dashboard .resume { flex-wrap: wrap; margin-top: 14px; color: var(--accent-dim); font-size: 14px; }
 .resume span { color: var(--text-muted); }
-.studio-nav, .part-section { margin-top: 42px; }
+.studio-nav { margin-top: 28px; }
+.part-section { margin-top: 42px; }
 .dashboard h2 { font-size: 21px; font-weight: 680; }
 .studio-nav nav { display: grid; gap: 8px; grid-template-columns: repeat(3,minmax(0,1fr)); margin-top: 16px; }
 .studio-nav nav a { font-size: 14px; border: 1px solid var(--border-subtle); padding: 7px 12px 7px 7px; border-radius: 8px; gap: 12px; }

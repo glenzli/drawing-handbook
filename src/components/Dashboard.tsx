@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef, useState } from 'react';
-import { ArrowRight, Bookmark } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Bookmark } from 'lucide-react';
 import { BookSearch } from './BookSearch';
 import { CURRICULUM } from '../lib/curriculum';
 import { chapters, featured, readBookmark, studies, trackReadingPosition } from '../lib/reader';
@@ -26,6 +26,15 @@ export function Dashboard() {
           </a>
         </div>
       </header>
+      <p className="editorial-note">
+        本手册的内容与结构主要由 AI 生成，
+        <span>
+          未经系统性的专业审校。
+          <a href="https://github.com/glenzli/drawing-handbook/issues" target="_blank" rel="noreferrer">
+            勘误与反馈 <ArrowUpRight size={14} aria-hidden />
+          </a>
+        </span>
+      </p>
       {previous && last && (
         <a className="resume" href={'#' + last.id + (last.section ? '/' + last.section : '')}>
           <Bookmark size={16} /> 接着读{' '}
